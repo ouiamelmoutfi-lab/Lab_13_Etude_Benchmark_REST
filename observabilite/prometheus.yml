@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 15s
+scrape_configs:
+  - job_name: benchmark-rest
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ['127.0.0.1:8193']
+  - job_name: hotel-java
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ['127.0.0.1:8120', '127.0.0.1:8121', '127.0.0.1:8123']
+  - job_name: hotel-apollo
+    metrics_path: /metrics
+    static_configs:
+      - targets: ['127.0.0.1:8122']

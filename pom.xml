@@ -1,0 +1,20 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.3.13</version>
+    <relativePath/>
+  </parent>
+  <groupId>ma.ensmarrakech.benchmark</groupId>
+  <artifactId>benchmark-rest</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <properties><java.version>21</java.version></properties>
+  <modules>
+    <module>catalogue</module>
+    <module>variante-a-jersey</module>
+    <module>variante-c-mvc</module>
+    <module>variante-d-data-rest</module>
+  </modules>
+</project>

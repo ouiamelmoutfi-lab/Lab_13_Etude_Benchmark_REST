@@ -1,0 +1,19 @@
+apiVersion: 1
+datasources:
+  - name: Prometheus
+    uid: prometheus-labs
+    type: prometheus
+    access: proxy
+    url: http://127.0.0.1:19090
+    isDefault: true
+  - name: JMeter InfluxDB
+    uid: influx-labs
+    type: influxdb
+    access: proxy
+    url: http://127.0.0.1:18086
+    jsonData:
+      version: Flux
+      organization: perf
+      defaultBucket: jmeter
+    secureJsonData:
+      token: ${INFLUX_TOKEN}

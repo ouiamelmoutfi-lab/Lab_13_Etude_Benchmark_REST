@@ -1,0 +1,1078 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797956200918,37,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,37,0,0
+1797956200900,57,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,57,0,0
+1797956200902,55,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/750,55,0,0
+1797956200917,67,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/755,67,0,0
+1797956200892,75,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/748,75,0,0
+1797956200931,85,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/758,85,0,0
+1797956200926,97,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,97,0,0
+1797956200944,94,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,94,0,0
+1797956200928,112,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/754,112,0,0
+1797956200946,98,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/762,98,0,0
+1797956200952,93,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,93,0,0
+1797956200953,96,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,96,0,0
+1797956200947,103,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,103,0,0
+1797956200890,176,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,176,0,0
+1797956200998,71,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/772,71,0,0
+1797956200994,157,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/770,157,0,0
+1797956201052,96,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/787,96,0,0
+1797956200906,246,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/752,246,0,0
+1797956201056,97,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,97,0,0
+1797956201054,104,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,104,0,0
+1797956201054,115,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/789,105,0,0
+1797956201078,100,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,97,0,0
+1797956201064,115,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/791,115,0,0
+1797956200992,211,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956200958,247,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,247,0,0
+1797956200989,218,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,218,0,0
+1797956201157,52,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/804,52,0,0
+1797956200990,224,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/771,224,0,0
+1797956201160,55,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/808,55,0,0
+1797956201154,65,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,65,0,0
+1797956201153,76,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,76,0,0
+1797956201045,206,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,206,0,0
+1797956201017,234,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,234,0,0
+1797956201206,45,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/818,45,0,0
+1797956201041,211,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/777,211,0,0
+1797956201039,216,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/778,216,0,0
+1797956201020,237,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/775,236,0,0
+1797956200998,260,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/763,260,0,0
+1797956201167,91,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/811,91,0,0
+1797956201048,211,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956201044,217,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/780,217,0,0
+1797956201044,218,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/779,218,0,0
+1797956201219,48,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,48,0,0
+1797956201051,219,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,219,0,0
+1797956201209,68,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/820,68,0,0
+1797956200891,400,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/746,400,0,0
+1797956201083,206,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/796,206,0,0
+1797956201071,220,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/793,220,0,0
+1797956201087,204,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/792,204,0,0
+1797956201078,225,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/795,225,0,0
+1797956201254,50,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956201254,50,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956201108,199,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,199,0,0
+1797956201253,60,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,60,0,0
+1797956201259,67,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,67,0,0
+1797956201259,68,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/834,68,0,0
+1797956200987,342,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,342,0,0
+1797956201260,70,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,70,0,0
+1797956200893,439,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,439,0,0
+1797956201258,88,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/838,88,0,0
+1797956201252,96,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/831,96,0,0
+1797956201168,180,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,180,0,0
+1797956201265,93,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,93,0,0
+1797956201189,172,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/816,172,0,0
+1797956201270,96,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/844,96,0,0
+1797956201258,107,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,107,0,0
+1797956201331,46,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,46,0,0
+1797956201301,77,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/850,77,0,0
+1797956201168,215,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,215,0,0
+1797956201170,214,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,214,0,0
+1797956201282,104,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,104,0,0
+1797956201045,346,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,346,0,0
+1797956201043,352,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/781,352,0,0
+1797956200966,436,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/757,436,0,0
+1797956201234,169,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956201331,69,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956201328,76,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/861,76,0,0
+1797956201211,195,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/823,195,0,0
+1797956201222,186,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/822,186,0,0
+1797956201215,193,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,193,0,0
+1797956201220,191,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/828,191,0,0
+1797956201217,195,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,195,0,0
+1797956201046,378,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/784,378,0,0
+1797956201160,274,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/807,274,0,0
+1797956200986,457,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/767,457,0,0
+1797956200993,452,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/774,452,0,0
+1797956200997,449,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/766,449,0,0
+1797956201275,173,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/845,173,0,0
+1797956201397,52,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/871,52,0,0
+1797956201379,65,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,65,0,0
+1797956201181,270,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,270,0,0
+1797956201268,191,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/843,191,0,0
+1797956201221,247,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/825,247,0,0
+1797956201258,213,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/836,213,0,0
+1797956201259,215,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/840,215,0,0
+1797956201378,97,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/869,97,0,0
+1797956201412,64,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,64,0,0
+1797956201153,330,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/801,330,0,0
+1797956201164,319,mise à jour article lourd,200,,heavy-body 1-6,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/810,319,0,0
+1797956201111,374,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/798,374,0,0
+1797956201169,324,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/800,324,0,0
+1797956201188,309,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,309,0,0
+1797956201300,209,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/853,209,0,0
+1797956201472,36,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,36,0,0
+1797956201216,293,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,293,0,0
+1797956201294,211,mise à jour article lourd,200,,heavy-body 1-29,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/852,211,0,0
+1797956201299,205,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,205,0,0
+1797956201292,214,création article lourd,201,,heavy-body 1-46,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,213,0,0
+1797956201331,184,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,184,0,0
+1797956201453,65,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/890,55,0,0
+1797956201309,211,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956201306,217,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,217,0,0
+1797956201333,192,mise à jour article lourd,200,,heavy-body 1-34,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/864,192,0,0
+1797956201300,223,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/849,223,0,0
+1797956201457,75,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/891,74,0,0
+1797956201315,220,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/859,220,0,0
+1797956201206,333,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,333,0,0
+1797956201299,247,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/851,247,0,0
+1797956201348,204,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/865,203,0,0
+1797956201220,335,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,335,0,0
+1797956201350,206,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,206,0,0
+1797956201115,437,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/799,437,0,0
+1797956201378,181,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,181,0,0
+1797956201392,165,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,164,0,0
+1797956201353,210,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,203,0,0
+1797956201511,52,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/908,52,0,0
+1797956201162,403,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/809,403,0,0
+1797956201517,48,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,48,0,0
+1797956201519,46,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/912,46,0,0
+1797956201521,52,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,52,0,0
+1797956201384,191,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956201379,197,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/873,197,0,0
+1797956201512,57,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,57,0,0
+1797956201413,193,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/886,193,0,0
+1797956201434,170,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/888,170,0,0
+1797956201524,85,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/916,85,0,0
+1797956201542,75,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/919,75,0,0
+1797956201451,179,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/894,179,0,0
+1797956201409,222,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,222,0,0
+1797956201455,176,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,176,0,0
+1797956201543,89,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/921,89,0,0
+1797956201556,77,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956201435,199,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/880,199,0,0
+1797956201558,77,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956201541,95,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/920,95,0,0
+1797956201449,189,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/892,189,0,0
+1797956201566,74,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/933,74,0,0
+1797956201564,77,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/931,77,0,0
+1797956201330,311,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,311,0,0
+1797956201457,185,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,185,0,0
+1797956201467,178,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/893,178,0,0
+1797956201435,210,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,210,0,0
+1797956201308,359,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,359,0,0
+1797956201487,183,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,183,0,0
+1797956201498,174,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,174,0,0
+1797956201490,183,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,183,0,0
+1797956201478,198,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,198,0,0
+1797956201627,50,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956201489,190,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,190,0,0
+1797956201499,181,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/907,181,0,0
+1797956201470,211,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956201405,283,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,283,0,0
+1797956201499,199,mise à jour article lourd,200,,heavy-body 1-6,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/904,199,0,0
+1797956201405,300,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/882,300,0,0
+1797956201489,217,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/900,217,0,0
+1797956201409,303,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,303,0,0
+1797956201631,83,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,83,0,0
+1797956201668,49,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,49,0,0
+1797956201633,85,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,85,0,0
+1797956201649,71,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,71,0,0
+1797956201535,188,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,188,0,0
+1797956201413,333,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/885,333,0,0
+1797956201399,350,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/877,350,0,0
+1797956201460,290,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,290,0,0
+1797956201539,218,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/917,218,0,0
+1797956201400,359,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,359,0,0
+1797956201675,87,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,87,0,0
+1797956201678,87,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,87,0,0
+1797956201687,79,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/964,79,0,0
+1797956201415,351,création article lourd,201,,heavy-body 1-36,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,351,0,0
+1797956201439,329,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/883,329,0,0
+1797956201547,222,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,222,0,0
+1797956201713,57,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/971,57,0,0
+1797956201681,90,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/965,90,0,0
+1797956201715,63,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956201575,204,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/935,203,0,0
+1797956201719,64,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/974,64,0,0
+1797956201540,248,mise à jour article lourd,200,,heavy-body 1-45,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/922,248,0,0
+1797956201572,221,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,221,0,0
+1797956201382,417,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/868,417,0,0
+1797956201577,229,création article lourd,201,,heavy-body 1-20,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,229,0,0
+1797956201763,45,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,45,0,0
+1797956201624,184,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,184,0,0
+1797956201608,202,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,202,0,0
+1797956201608,203,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,203,0,0
+1797956201518,295,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,295,0,0
+1797956201715,101,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,101,0,0
+1797956201577,240,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,240,0,0
+1797956201640,215,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,215,0,0
+1797956201633,228,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,228,0,0
+1797956201751,114,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,114,0,0
+1797956201777,86,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,86,0,0
+1797956201665,221,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/951,221,0,0
+1797956201658,230,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/952,230,0,0
+1797956201529,375,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,375,0,0
+1797956201232,670,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,670,0,0
+1797956201767,133,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,133,0,0
+1797956201659,236,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/950,236,0,0
+1797956201655,259,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/956,259,0,0
+1797956201798,118,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,118,0,0
+1797956201655,239,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,239,0,0
+1797956201814,71,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1001,71,0,0
+1797956201660,229,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,229,0,0
+1797956201557,389,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/926,389,0,0
+1797956201777,170,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/985,170,0,0
+1797956201676,271,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,271,0,0
+1797956201716,232,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/970,232,0,0
+1797956201306,643,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,643,0,0
+1797956201682,269,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/966,269,0,0
+1797956201678,275,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,275,0,0
+1797956201576,384,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/936,384,0,0
+1797956201690,276,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/967,271,0,0
+1797956201916,55,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,55,0,0
+1797956201908,63,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956201518,453,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,453,0,0
+1797956201721,251,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/975,251,0,0
+1797956201917,55,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,55,0,0
+1797956201916,58,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,58,0,0
+1797956201573,403,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,403,0,0
+1797956201767,220,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,220,0,0
+1797956201566,423,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/924,423,0,0
+1797956201568,424,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/928,424,0,0
+1797956201907,88,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1011,88,0,0
+1797956201782,216,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/987,215,0,0
+1797956201683,315,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/963,315,0,0
+1797956201922,76,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1017,76,0,0
+1797956201658,340,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,340,0,0
+1797956201160,842,création article lourd,201,,heavy-body 1-41,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,841,0,0
+1797956201948,54,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1021,54,0,0
+1797956201777,227,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,227,0,0
+1797956201923,84,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1016,83,0,0
+1797956201721,286,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,286,0,0
+1797956201888,121,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1008,121,0,0
+1797956201780,240,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,240,0,0
+1797956201659,395,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,395,0,0
+1797956201780,274,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/991,274,0,0
+1797956201968,89,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1027,89,0,0
+1797956201812,246,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,246,0,0
+1797956201984,75,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1033,75,0,0
+1797956201816,251,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/998,251,0,0
+1797956201813,262,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/999,262,0,0
+1797956201993,91,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,91,0,0
+1797956201983,105,mise à jour article lourd,200,,heavy-body 1-29,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1030,105,0,0
+1797956201866,223,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1006,223,0,0
+1797956201986,103,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1034,102,0,0
+1797956201820,278,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/996,278,0,0
+1797956201991,107,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1028,107,0,0
+1797956201785,316,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/992,316,0,0
+1797956201812,287,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1000,287,0,0
+1797956201571,535,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/934,531,0,0
+1797956201815,294,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/997,294,0,0
+1797956201758,352,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/980,351,0,0
+1797956201863,252,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1005,252,0,0
+1797956201721,402,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,402,0,0
+1797956201917,212,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,212,0,0
+1797956201578,554,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,554,0,0
+1797956201867,266,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1007,266,0,0
+1797956202102,60,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1063,60,0,0
+1797956201751,414,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,414,0,0
+1797956201924,245,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1018,245,0,0
+1797956201954,220,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1024,220,0,0
+1797956201915,250,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,250,0,0
+1797956201949,226,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,226,0,0
+1797956202100,77,mise à jour article lourd,200,,heavy-body 1-29,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1058,77,0,0
+1797956202090,70,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1057,70,0,0
+1797956202092,94,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1060,93,0,0
+1797956201977,209,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1031,209,0,0
+1797956201769,417,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/986,417,0,0
+1797956202108,81,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,81,0,0
+1797956201730,462,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/976,462,0,0
+1797956201632,562,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,562,0,0
+1797956202126,73,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1067,72,0,0
+1797956202000,200,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,200,0,0
+1797956202105,95,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1064,95,0,0
+1797956201976,226,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1029,226,0,0
+1797956202003,199,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1044,199,0,0
+1797956202001,210,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1039,210,0,0
+1797956201824,388,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1003,388,0,0
+1797956201790,424,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,424,0,0
+1797956201660,555,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/949,555,0,0
+1797956201976,240,mise à jour article lourd,200,,heavy-body 1-34,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1032,240,0,0
+1797956201857,359,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,359,0,0
+1797956202176,46,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1078,35,0,0
+1797956201818,415,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1002,414,0,0
+1797956202000,235,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1042,235,0,0
+1797956202176,60,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1077,60,0,0
+1797956202008,239,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1046,239,0,0
+1797956202173,80,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,80,0,0
+1797956202187,69,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956202078,188,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1055,188,0,0
+1797956202186,80,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,80,0,0
+1797956202022,244,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1049,244,0,0
+1797956202187,82,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,82,0,0
+1797956202058,212,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,212,0,0
+1797956202193,80,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1085,80,0,0
+1797956202220,53,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,53,0,0
+1797956202056,218,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,217,0,0
+1797956202010,263,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,263,0,0
+1797956201956,319,création article lourd,201,,heavy-body 1-36,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,319,0,0
+1797956202064,215,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1053,209,0,0
+1797956202234,39,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,39,0,0
+1797956202213,81,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,81,0,0
+1797956202212,82,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1090,82,0,0
+1797956201768,525,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5312,5302,60,60,http://127.0.0.1:8093/items/977,525,0,0
+1797956202117,189,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,189,0,0
+1797956202100,206,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1061,206,0,0
+1797956201951,355,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,354,0,0
+1797956202131,183,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1070,183,0,0
+1797956202135,180,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1072,180,0,0
+1797956201976,342,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,342,0,0
+1797956202133,186,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1071,186,0,0
+1797956202274,41,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,40,0,0
+1797956201776,546,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,546,0,0
+1797956201949,375,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,375,0,0
+1797956202178,150,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,150,0,0
+1797956202290,39,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,39,0,0
+1797956202190,146,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,146,0,0
+1797956202128,208,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,208,0,0
+1797956202006,330,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1036,330,0,0
+1797956202005,332,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1045,332,0,0
+1797956202267,71,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,71,0,0
+1797956202184,159,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,159,0,0
+1797956202195,163,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1083,163,0,0
+1797956202008,357,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1047,357,0,0
+1797956202168,200,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,199,0,0
+1797956202008,361,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1040,357,0,0
+1797956202253,127,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,127,0,0
+1797956202321,61,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,61,0,0
+1797956202009,374,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,374,0,0
+1797956202186,198,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1075,197,0,0
+1797956202326,61,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1127,61,0,0
+1797956202337,52,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,48,0,0
+1797956202319,73,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1125,73,0,0
+1797956202116,283,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1068,283,0,0
+1797956202323,80,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1128,80,0,0
+1797956202201,205,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1089,205,0,0
+1797956202315,93,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1121,93,0,0
+1797956202318,96,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1118,96,0,0
+1797956202074,340,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1051,340,0,0
+1797956202363,50,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1138,50,0,0
+1797956202224,191,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956202217,208,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,208,0,0
+1797956202381,52,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,52,0,0
+1797956202371,63,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956201954,479,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,479,0,0
+1797956202384,54,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,54,0,0
+1797956202390,44,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,44,0,0
+1797956202267,173,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1106,167,0,0
+1797956202201,245,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1088,245,0,0
+1797956202238,211,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1101,211,0,0
+1797956202003,457,création article lourd,201,,heavy-body 1-41,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,457,0,0
+1797956202282,181,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,181,0,0
+1797956202280,185,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,185,0,0
+1797956202274,197,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,197,0,0
+1797956202127,344,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1065,344,0,0
+1797956202421,50,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1156,50,0,0
+1797956202310,162,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1122,162,0,0
+1797956202435,38,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,38,0,0
+1797956202196,280,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1086,280,0,0
+1797956202398,80,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1143,80,0,0
+1797956202282,190,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1113,190,0,0
+1797956202267,222,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1107,222,0,0
+1797956202420,73,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1154,72,0,0
+1797956202331,162,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,162,0,0
+1797956202415,59,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,59,0,0
+1797956202319,179,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1124,179,0,0
+1797956202444,54,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1161,54,0,0
+1797956202429,63,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956202437,63,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956202442,65,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,65,0,0
+1797956202337,194,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1132,194,0,0
+1797956202213,318,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,318,0,0
+1797956202217,317,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,317,0,0
+1797956202339,215,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1131,215,0,0
+1797956202222,332,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,332,0,0
+1797956202486,69,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1173,69,0,0
+1797956202377,178,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1140,178,0,0
+1797956202347,208,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,207,0,0
+1797956202341,217,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1134,217,0,0
+1797956202339,219,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,219,0,0
+1797956202477,81,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1174,81,0,0
+1797956202448,114,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,114,0,0
+1797956202078,484,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,484,0,0
+1797956202450,114,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1165,114,0,0
+1797956202367,198,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1139,198,0,0
+1797956202241,341,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,341,0,0
+1797956202254,351,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,351,0,0
+1797956202090,517,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1059,517,0,0
+1797956202416,195,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1153,195,0,0
+1797956202273,339,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,339,0,0
+1797956202258,355,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,355,0,0
+1797956202401,214,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,210,0,0
+1797956201989,626,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1035,626,0,0
+1797956202395,221,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,221,0,0
+1797956202204,412,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1091,412,0,0
+1797956202296,321,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1112,321,0,0
+1797956202395,223,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,223,0,0
+1797956202530,88,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,88,0,0
+1797956202278,342,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1114,341,0,0
+1797956202557,66,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1192,66,0,0
+1797956202304,327,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1117,327,0,0
+1797956202574,60,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1193,60,0,0
+1797956202440,196,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1162,196,0,0
+1797956202060,577,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,577,0,0
+1797956202472,180,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1171,180,0,0
+1797956202209,444,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1087,444,0,0
+1797956202490,164,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,164,0,0
+1797956202464,191,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956202466,191,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1168,191,0,0
+1797956202443,217,création article lourd,201,,heavy-body 1-20,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,202,0,0
+1797956202476,184,mise à jour article lourd,200,,heavy-body 1-45,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1169,184,0,0
+1797956202321,339,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1126,339,0,0
+1797956202345,316,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,316,0,0
+1797956202633,30,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,30,0,0
+1797956202614,50,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1206,46,0,0
+1797956202465,202,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1166,202,0,0
+1797956202624,45,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,45,0,0
+1797956202438,232,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1160,232,0,0
+1797956202335,342,mise à jour article lourd,200,,heavy-body 1-29,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1130,342,0,0
+1797956202607,67,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1202,67,0,0
+1797956202630,57,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1208,57,0,0
+1797956202496,191,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956202490,197,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1177,197,0,0
+1797956202496,192,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1180,192,0,0
+1797956202393,298,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1146,294,0,0
+1797956202655,37,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,37,0,0
+1797956202538,154,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,154,0,0
+1797956202533,164,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,164,0,0
+1797956202500,201,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,201,0,0
+1797956202654,47,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,47,0,0
+1797956202540,165,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1186,165,0,0
+1797956202536,171,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,171,0,0
+1797956202405,303,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1150,303,0,0
+1797956202661,54,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,54,0,0
+1797956202539,179,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1182,179,0,0
+1797956202563,172,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1196,172,0,0
+1797956202569,169,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,169,0,0
+1797956202435,305,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,305,0,0
+1797956202569,169,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,169,0,0
+1797956202570,199,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,199,0,0
+1797956202569,200,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1191,200,0,0
+1797956202706,62,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1246,62,0,0
+1797956202696,74,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1241,74,0,0
+1797956202689,82,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,82,0,0
+1797956202565,202,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,202,0,0
+1797956202583,192,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,192,0,0
+1797956202699,77,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956202694,84,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1242,84,0,0
+1797956202670,108,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1232,108,0,0
+1797956202690,90,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,90,0,0
+1797956202702,81,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1244,81,0,0
+1797956202739,46,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,46,0,0
+1797956202619,168,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956202619,172,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1213,172,0,0
+1797956202620,175,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1204,175,0,0
+1797956202493,306,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1176,306,0,0
+1797956202345,461,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,461,0,0
+1797956202484,324,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1175,324,0,0
+1797956202536,273,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1181,273,0,0
+1797956202776,33,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,33,0,0
+1797956202626,180,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,180,0,0
+1797956202638,180,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1217,180,0,0
+1797956202659,159,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,159,0,0
+1797956202472,346,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1170,346,0,0
+1797956202639,180,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1219,180,0,0
+1797956202771,49,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,49,0,0
+1797956202625,197,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1215,197,0,0
+1797956202776,46,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,46,0,0
+1797956202773,55,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1257,55,0,0
+1797956202784,49,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1266,49,0,0
+1797956202811,38,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1274,38,0,0
+1797956202664,184,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1223,184,0,0
+1797956202786,64,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1265,64,0,0
+1797956202815,36,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,36,0,0
+1797956202560,292,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,292,0,0
+1797956202563,290,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,290,0,0
+1797956202792,63,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1269,63,0,0
+1797956202783,79,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,79,0,0
+1797956202318,545,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1123,545,0,0
+1797956202786,79,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1267,79,0,0
+1797956202800,66,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1271,65,0,0
+1797956202567,306,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,306,0,0
+1797956202563,312,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1198,312,0,0
+1797956202793,86,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,86,0,0
+1797956202820,61,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,61,0,0
+1797956202816,69,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1276,69,0,0
+1797956202619,267,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,267,0,0
+1797956202702,187,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1245,187,0,0
+1797956202850,41,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1286,41,0,0
+1797956202712,179,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,179,0,0
+1797956202617,275,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,275,0,0
+1797956202835,60,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,60,0,0
+1797956202838,48,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,48,0,0
+1797956202866,31,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,31,0,0
+1797956202720,168,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956202740,147,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,147,0,0
+1797956202854,80,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,80,0,0
+1797956202851,86,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,86,0,0
+1797956202866,73,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,73,0,0
+1797956202854,84,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1290,84,0,0
+1797956202776,165,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1260,165,0,0
+1797956202664,292,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,292,0,0
+1797956202779,178,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,178,0,0
+1797956202667,293,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,293,0,0
+1797956202661,300,mise à jour article lourd,200,,heavy-body 1-45,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1226,300,0,0
+1797956202780,182,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,182,0,0
+1797956202670,292,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,292,0,0
+1797956202773,191,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956202883,77,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956202640,328,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,328,0,0
+1797956202796,181,création article lourd,201,,heavy-body 1-51,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,181,0,0
+1797956202664,316,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1228,316,0,0
+1797956202678,304,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,304,0,0
+1797956202680,303,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,303,0,0
+1797956202807,178,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1272,178,0,0
+1797956202820,170,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,170,0,0
+1797956202675,318,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1231,318,0,0
+1797956202692,302,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,302,0,0
+1797956202821,174,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,174,0,0
+1797956202892,98,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,98,0,0
+1797956202951,47,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,47,0,0
+1797956202671,330,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1233,330,0,0
+1797956202691,311,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,311,0,0
+1797956202821,184,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1281,184,0,0
+1797956202957,52,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,52,0,0
+1797956202818,192,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,192,0,0
+1797956202708,318,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,318,0,0
+1797956202972,69,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956202504,550,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,550,0,0
+1797956202614,441,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1203,441,0,0
+1797956202970,84,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,84,0,0
+1797956202995,79,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,79,0,0
+1797956202880,195,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,195,0,0
+1797956202757,319,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,319,0,0
+1797956202741,337,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,337,0,0
+1797956202984,96,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1329,96,0,0
+1797956202877,205,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,205,0,0
+1797956202621,462,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1209,462,0,0
+1797956202991,100,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1331,100,0,0
+1797956202856,231,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,231,0,0
+1797956202851,246,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,246,0,0
+1797956202994,104,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1332,104,0,0
+1797956202981,120,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1327,120,0,0
+1797956202876,226,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,226,0,0
+1797956202891,216,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,216,0,0
+1797956202939,179,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1312,179,0,0
+1797956202898,220,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,220,0,0
+1797956202893,227,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,227,0,0
+1797956203080,40,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1350,40,0,0
+1797956202661,461,création article lourd,201,,heavy-body 1-20,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,461,0,0
+1797956202942,185,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,185,0,0
+1797956202616,511,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1207,511,0,0
+1797956202932,197,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,197,0,0
+1797956202777,352,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1262,352,0,0
+1797956202892,237,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1305,237,0,0
+1797956203075,54,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1347,54,0,0
+1797956203098,43,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,43,0,0
+1797956202962,179,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,179,0,0
+1797956202710,432,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,432,0,0
+1797956203082,64,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1348,64,0,0
+1797956202897,259,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1302,259,0,0
+1797956203099,57,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,57,0,0
+1797956202896,265,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,265,0,0
+1797956202965,196,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,196,0,0
+1797956202963,198,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,198,0,0
+1797956202968,195,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1324,195,0,0
+1797956202819,355,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1279,355,0,0
+1797956202852,326,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,326,0,0
+1797956203131,49,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,49,0,0
+1797956202963,221,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1322,221,0,0
+1797956203123,65,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1365,65,0,0
+1797956203123,64,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,64,0,0
+1797956203130,60,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1371,60,0,0
+1797956202987,202,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1330,202,0,0
+1797956203130,66,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1370,66,0,0
+1797956203003,193,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1338,193,0,0
+1797956203128,69,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956203111,86,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,86,0,0
+1797956203006,217,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,217,0,0
+1797956203011,213,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,213,0,0
+1797956203157,71,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1377,71,0,0
+1797956203014,214,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,214,0,0
+1797956203148,82,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1375,82,0,0
+1797956203128,76,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1366,76,0,0
+1797956203179,62,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,62,0,0
+1797956203059,182,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1346,182,0,0
+1797956203063,179,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1345,179,0,0
+1797956202999,243,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1336,243,0,0
+1797956203194,50,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1389,50,0,0
+1797956203166,78,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,78,0,0
+1797956202899,354,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1309,354,0,0
+1797956203085,166,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,166,0,0
+1797956203057,198,mise à jour article lourd,200,,heavy-body 1-34,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1344,198,0,0
+1797956203178,83,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,83,0,0
+1797956202927,337,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1310,337,0,0
+1797956203220,44,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,44,0,0
+1797956202890,375,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1301,375,0,0
+1797956203095,195,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1355,195,0,0
+1797956203099,193,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1357,192,0,0
+1797956203092,208,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,208,0,0
+1797956202823,478,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1282,478,0,0
+1797956203232,77,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956202946,374,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1315,374,0,0
+1797956203230,91,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,91,0,0
+1797956203107,215,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,215,0,0
+1797956203248,75,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1402,75,0,0
+1797956203250,76,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,76,0,0
+1797956202985,341,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1326,341,0,0
+1797956203303,26,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1416,26,0,0
+1797956203225,106,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,106,0,0
+1797956203238,95,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1394,95,0,0
+1797956203246,89,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1405,89,0,0
+1797956203129,207,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1368,207,0,0
+1797956202823,513,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1283,513,0,0
+1797956203135,204,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,204,0,0
+1797956203146,193,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,193,0,0
+1797956203265,75,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,75,0,0
+1797956203147,218,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1363,218,0,0
+1797956203162,209,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,209,0,0
+1797956203170,202,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,202,0,0
+1797956203334,43,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1424,42,0,0
+1797956203142,233,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,233,0,0
+1797956203175,205,création article lourd,201,,heavy-body 1-46,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,205,0,0
+1797956203328,53,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1419,53,0,0
+1797956203042,340,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1343,340,0,0
+1797956203029,353,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1342,353,0,0
+1797956203190,187,création article lourd,201,,heavy-body 1-20,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,187,0,0
+1797956203077,311,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,311,0,0
+1797956203334,54,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,54,0,0
+1797956203212,181,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,181,0,0
+1797956203005,389,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1335,389,0,0
+1797956203011,384,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,384,0,0
+1797956202878,518,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,518,0,0
+1797956203157,241,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1376,241,0,0
+1797956203201,211,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956203203,213,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1388,213,0,0
+1797956203217,212,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,199,0,0
+1797956203382,53,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,53,0,0
+1797956203104,332,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,332,0,0
+1797956202943,494,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1314,494,0,0
+1797956203379,60,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,60,0,0
+1797956203379,59,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1437,59,0,0
+1797956203381,60,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1435,57,0,0
+1797956202961,481,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,481,0,0
+1797956203378,66,création article lourd,201,,heavy-body 1-36,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,66,0,0
+1797956203249,196,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1401,196,0,0
+1797956203382,63,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956203229,226,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,226,0,0
+1797956203384,71,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,71,0,0
+1797956203250,213,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,213,0,0
+1797956203373,104,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1434,104,0,0
+1797956202996,499,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,499,0,0
+1797956203266,230,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1412,229,0,0
+1797956203182,316,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,316,0,0
+1797956203306,191,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1415,191,0,0
+1797956203327,174,création article lourd,201,,heavy-body 1-51,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,174,0,0
+1797956203265,237,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1410,237,0,0
+1797956203396,111,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1447,111,0,0
+1797956203292,217,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1413,217,0,0
+1797956203142,370,mise à jour article lourd,200,,heavy-body 1-45,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1373,370,0,0
+1797956203264,237,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,237,0,0
+1797956203442,84,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1458,84,0,0
+1797956203439,96,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,96,0,0
+1797956203256,281,mise à jour article lourd,200,,heavy-body 1-34,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1408,281,0,0
+1797956203443,101,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1459,101,0,0
+1797956203297,253,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1414,253,0,0
+1797956203195,355,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,354,0,0
+1797956203496,67,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1468,67,0,0
+1797956203336,230,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1427,230,0,0
+1797956203340,226,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,226,0,0
+1797956203478,91,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1466,91,0,0
+1797956203471,100,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,100,0,0
+1797956203461,112,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,112,0,0
+1797956203341,232,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1432,232,0,0
+1797956203456,117,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1463,117,0,0
+1797956203541,47,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,47,0,0
+1797956203496,92,mise à jour article lourd,200,,heavy-body 1-32,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1467,92,0,0
+1797956203242,349,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1400,349,0,0
+1797956203341,252,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1430,252,0,0
+1797956202719,876,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1250,876,0,0
+1797956203090,509,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,509,0,0
+1797956202983,616,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,616,0,0
+1797956203254,353,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1406,353,0,0
+1797956202869,745,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1293,745,0,0
+1797956203570,42,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,42,0,0
+1797956203392,220,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,220,0,0
+1797956203382,247,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1438,247,0,0
+1797956203395,235,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1446,235,0,0
+1797956203421,209,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,209,0,0
+1797956203576,57,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1489,57,0,0
+1797956203567,62,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,62,0,0
+1797956203397,238,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,237,0,0
+1797956203229,407,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,407,0,0
+1797956203567,69,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1485,69,0,0
+1797956203387,255,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1442,255,0,0
+1797956203330,313,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,313,0,0
+1797956203583,65,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1490,65,0,0
+1797956203397,259,création article lourd,201,,heavy-body 1-59,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,259,0,0
+1797956203445,220,création article lourd,201,,heavy-body 1-36,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,220,0,0
+1797956203206,460,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1390,460,0,0
+1797956203616,50,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956203612,53,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,53,0,0
+1797956203334,339,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1421,338,0,0
+1797956203338,335,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1425,335,0,0
+1797956203341,334,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1431,334,0,0
+1797956203630,47,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1502,47,0,0
+1797956203450,228,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1456,228,0,0
+1797956203499,181,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,181,0,0
+1797956203446,235,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,235,0,0
+1797956203608,74,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1498,74,0,0
+1797956203323,360,création article lourd,201,,heavy-body 1-1,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,360,0,0
+1797956203326,358,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1420,358,0,0
+1797956203594,100,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,100,0,0
+1797956203449,258,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1454,258,0,0
+1797956203513,208,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,208,0,0
+1797956203132,589,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1367,589,0,0
+1797956203653,69,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956203667,55,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1516,55,0,0
+1797956203667,56,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1515,56,0,0
+1797956203527,199,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1477,199,0,0
+1797956203511,215,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,215,0,0
+1797956203553,178,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,178,0,0
+1797956203536,205,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1478,205,0,0
+1797956203503,237,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1472,237,0,0
+1797956203672,72,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,72,0,0
+1797956203262,483,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,483,0,0
+1797956203551,199,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1481,199,0,0
+1797956203506,247,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1471,247,0,0
+1797956203574,183,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,183,0,0
+1797956203398,360,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,360,0,0
+1797956203415,344,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,344,0,0
+1797956203395,349,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1445,349,0,0
+1797956203685,77,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,61,0,0
+1797956203446,317,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1462,317,0,0
+1797956203589,176,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,176,0,0
+1797956203441,325,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1455,325,0,0
+1797956203619,148,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,148,0,0
+1797956203631,139,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,139,0,0
+1797956203331,445,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1417,445,0,0
+1797956203572,204,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1487,204,0,0
+1797956203441,335,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,335,0,0
+1797956203446,333,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1461,333,0,0
+1797956203595,185,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,185,0,0
+1797956203745,39,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,39,0,0
+1797956203589,195,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,195,0,0
+1797956203610,175,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,175,0,0
+1797956203760,34,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,34,0,0
+1797956203729,65,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1535,64,0,0
+1797956203747,47,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,47,0,0
+1797956203751,47,création article lourd,201,,heavy-body 1-41,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,47,0,0
+1797956203754,44,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1543,44,0,0
+1797956203759,39,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,38,0,0
+1797956203337,456,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1429,456,0,0
+1797956203767,33,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,30,0,0
+1797956203767,40,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,40,0,0
+1797956203763,52,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1548,52,0,0
+1797956203513,304,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,300,0,0
+1797956203762,60,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1547,59,0,0
+1797956203781,42,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1558,42,0,0
+1797956203650,193,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1512,193,0,0
+1797956203680,165,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,165,0,0
+1797956203674,172,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,172,0,0
+1797956203515,333,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1476,333,0,0
+1797956203681,168,création article lourd,201,,heavy-body 1-36,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956203802,48,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1565,48,0,0
+1797956203683,167,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1525,167,0,0
+1797956203791,62,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1554,62,0,0
+1797956203791,68,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,68,0,0
+1797956203817,43,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1571,43,0,0
+1797956203801,60,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,60,0,0
+1797956203677,189,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1521,189,0,0
+1797956203696,174,création article lourd,201,,heavy-body 1-40,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,174,0,0
+1797956203680,190,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,190,0,0
+1797956203725,160,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,160,0,0
+1797956203723,162,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1532,162,0,0
+1797956203795,91,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1562,91,0,0
+1797956203846,42,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1576,42,0,0
+1797956203849,40,création article lourd,201,,heavy-body 1-37,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,40,0,0
+1797956203727,162,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1536,162,0,0
+1797956203722,168,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956203847,50,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956203729,170,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,170,0,0
+1797956203508,393,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1473,393,0,0
+1797956203860,41,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,41,0,0
+1797956203734,169,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1537,169,0,0
+1797956203633,271,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,271,0,0
+1797956203635,273,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,273,0,0
+1797956203633,277,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1504,277,0,0
+1797956203637,276,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1508,275,0,0
+1797956203886,28,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1590,28,0,0
+1797956203861,56,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1583,56,0,0
+1797956203845,80,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1575,80,0,0
+1797956203638,292,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1499,292,0,0
+1797956203764,172,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,172,0,0
+1797956203782,156,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,156,0,0
+1797956203771,168,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,168,0,0
+1797956203552,388,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1482,388,0,0
+1797956203905,35,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1601,35,0,0
+1797956203891,52,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1594,52,0,0
+1797956203572,372,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1483,372,0,0
+1797956203682,264,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,264,0,0
+1797956203785,162,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,162,0,0
+1797956203915,37,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1603,37,0,0
+1797956203905,50,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1599,50,0,0
+1797956203766,184,mise à jour article lourd,200,,heavy-body 1-34,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1550,184,0,0
+1797956203909,51,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,51,0,0
+1797956203887,75,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,75,0,0
+1797956203777,187,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,187,0,0
+1797956203886,63,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956203818,178,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,178,0,0
+1797956203701,294,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,294,0,0
+1797956203917,79,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1604,79,0,0
+1797956203723,272,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,272,0,0
+1797956203939,55,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,55,0,0
+1797956203823,177,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,177,0,0
+1797956203931,74,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1608,74,0,0
+1797956203942,65,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1613,65,0,0
+1797956203947,84,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,84,0,0
+1797956203941,91,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,91,0,0
+1797956203809,226,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,226,0,0
+1797956203709,327,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1529,327,0,0
+1797956203876,164,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,164,0,0
+1797956203862,178,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1584,178,0,0
+1797956203871,168,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1587,168,0,0
+1797956203998,45,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,45,0,0
+1797956203965,89,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,89,0,0
+1797956203799,255,création article lourd,201,,heavy-body 1-51,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,255,0,0
+1797956203926,129,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1607,129,0,0
+1797956203828,228,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,228,0,0
+1797956203785,272,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,272,0,0
+1797956203863,194,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1585,194,0,0
+1797956203864,194,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,194,0,0
+1797956203867,172,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1586,172,0,0
+1797956203764,296,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,296,0,0
+1797956203865,195,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1579,195,0,0
+1797956203743,295,création article lourd,201,,heavy-body 1-39,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,295,0,0
+1797956203891,181,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1595,181,0,0
+1797956203909,162,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,162,0,0
+1797956203890,182,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1592,182,0,0
+1797956203657,425,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1513,425,0,0
+1797956203683,419,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1526,419,0,0
+1797956203801,337,création article lourd,201,,heavy-body 1-55,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,337,0,0
+1797956203803,338,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1567,338,0,0
+1797956203904,238,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,238,0,0
+1797956203900,243,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1597,243,0,0
+1797956203676,467,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1520,467,0,0
+1797956204042,98,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,96,0,0
+1797956203902,255,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,255,0,0
+1797956203915,247,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1605,247,0,0
+1797956203786,380,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1561,380,0,0
+1797956204036,136,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,136,0,0
+1797956204079,122,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,122,0,0
+1797956203799,404,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,404,0,0
+1797956203939,275,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1610,275,0,0
+1797956203745,475,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,475,0,0
+1797956203600,621,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,621,0,0
+1797956203804,431,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1569,430,0,0
+1797956203951,286,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,286,0,0
+1797956203953,285,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1618,285,0,0
+1797956203963,275,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,275,0,0
+1797956204163,80,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1664,80,0,0
+1797956203956,287,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1612,287,0,0
+1797956203956,289,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1619,289,0,0
+1797956203637,608,création article lourd,201,,heavy-body 1-22,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,608,0,0
+1797956203946,301,création article lourd,201,,heavy-body 1-35,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,301,0,0
+1797956204142,109,création article lourd,201,,heavy-body 1-24,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,109,0,0
+1797956204004,255,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,255,0,0
+1797956204202,57,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1667,57,0,0
+1797956204004,252,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1628,252,0,0
+1797956204149,114,mise à jour article lourd,200,,heavy-body 1-9,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1660,114,0,0
+1797956203645,617,mise à jour article lourd,200,,heavy-body 1-20,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1510,617,0,0
+1797956203862,399,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1580,399,0,0
+1797956203967,294,création article lourd,201,,heavy-body 1-19,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,294,0,0
+1797956204224,50,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,50,0,0
+1797956204236,52,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1672,52,0,0
+1797956204055,241,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,241,0,0
+1797956204239,58,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,58,0,0
+1797956204239,59,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1675,59,0,0
+1797956204244,55,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,55,0,0
+1797956203920,379,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,379,0,0
+1797956204043,250,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1633,250,0,0
+1797956204239,63,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,63,0,0
+1797956204055,248,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1643,248,0,0
+1797956204252,55,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1681,55,0,0
+1797956204060,254,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1639,254,0,0
+1797956204246,74,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1679,74,0,0
+1797956204246,86,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,86,0,0
+1797956204006,328,mise à jour article lourd,200,,heavy-body 1-45,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1625,328,0,0
+1797956204060,276,création article lourd,201,,heavy-body 1-46,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,276,0,0
+1797956204266,97,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1683,97,0,0
+1797956204059,320,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1644,320,0,0
+1797956204151,234,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,234,0,0
+1797956204078,307,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1652,307,0,0
+1797956204066,319,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1640,319,0,0
+1797956203634,750,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1506,750,0,0
+1797956204080,305,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,305,0,0
+1797956203961,427,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,427,0,0
+1797956204039,351,création article lourd,201,,heavy-body 1-49,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,351,0,0
+1797956204083,301,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1655,300,0,0
+1797956204275,124,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,124,0,0
+1797956204301,100,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1693,100,0,0
+1797956204037,367,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1636,367,0,0
+1797956204307,91,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1694,89,0,0
+1797956204274,143,création article lourd,201,,heavy-body 1-41,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,143,0,0
+1797956204365,53,mise à jour article lourd,200,,heavy-body 1-18,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1705,53,0,0
+1797956204150,269,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1661,269,0,0
+1797956204204,224,création article lourd,201,,heavy-body 1-3,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,224,0,0
+1797956204178,254,mise à jour article lourd,200,,heavy-body 1-13,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1666,254,0,0
+1797956204158,275,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1663,275,0,0
+1797956204216,217,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1669,217,0,0
+1797956204008,423,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1629,423,0,0
+1797956204041,394,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,394,0,0
+1797956204387,49,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1706,49,0,0
+1797956203969,469,création article lourd,201,,heavy-body 1-11,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,469,0,0
+1797956204003,443,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,443,0,0
+1797956204008,441,création article lourd,201,,heavy-body 1-31,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,441,0,0
+1797956203971,481,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1622,481,0,0
+1797956204388,71,création article lourd,201,,heavy-body 1-16,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,71,0,0
+1797956204387,72,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,72,0,0
+1797956204167,290,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1665,290,0,0
+1797956204392,67,mise à jour article lourd,200,,heavy-body 1-44,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1709,67,0,0
+1797956204409,55,mise à jour article lourd,200,,heavy-body 1-6,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1710,55,0,0
+1797956204405,65,mise à jour article lourd,200,,heavy-body 1-38,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1717,65,0,0
+1797956204419,53,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1719,53,0,0
+1797956204407,69,mise à jour article lourd,200,,heavy-body 1-26,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1718,66,0,0
+1797956204434,44,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,44,0,0
+1797956204420,61,création article lourd,201,,heavy-body 1-12,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,60,0,0
+1797956204265,218,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1682,218,0,0
+1797956204434,49,création article lourd,201,,heavy-body 1-15,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,49,0,0
+1797956204267,218,mise à jour article lourd,200,,heavy-body 1-27,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1684,218,0,0
+1797956204444,42,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,42,0,0
+1797956204289,198,création article lourd,201,,heavy-body 1-7,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,194,0,0
+1797956204297,191,création article lourd,201,,heavy-body 1-21,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956204300,191,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,191,0,0
+1797956204303,188,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,188,0,0
+1797956204249,245,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1680,245,0,0
+1797956204461,35,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1732,35,0,0
+1797956204448,55,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1726,55,0,0
+1797956204481,31,mise à jour article lourd,200,,heavy-body 1-47,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1741,31,0,0
+1797956204484,29,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1743,29,0,0
+1797956204308,206,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1697,206,0,0
+1797956204153,362,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,362,0,0
+1797956204479,36,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1739,36,0,0
+1797956204392,125,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1714,125,0,0
+1797956204481,39,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1742,39,0,0
+1797956204275,254,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1688,254,0,0
+1797956204308,222,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1699,222,0,0
+1797956204473,57,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,57,0,0
+1797956204330,204,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1700,203,0,0
+1797956204492,43,création article lourd,201,,heavy-body 1-14,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,43,0,0
+1797956204413,124,création article lourd,201,,heavy-body 1-43,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,124,0,0
+1797956204246,296,création article lourd,201,,heavy-body 1-5,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,295,0,0
+1797956204501,42,création article lourd,201,,heavy-body 1-42,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,42,0,0
+1797956204336,209,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,209,0,0
+1797956204055,491,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1642,491,0,0
+1797956204020,527,création article lourd,201,,heavy-body 1-10,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,527,0,0
+1797956204337,211,création article lourd,201,,heavy-body 1-46,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,211,0,0
+1797956204059,487,création article lourd,201,,heavy-body 1-33,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,487,0,0
+1797956204504,45,mise à jour article lourd,200,,heavy-body 1-2,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1753,45,0,0
+1797956204057,497,mise à jour article lourd,200,,heavy-body 1-4,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1646,497,0,0
+1797956204061,504,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1650,504,0,0
+1797956204061,505,création article lourd,201,,heavy-body 1-56,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,505,0,0
+1797956204521,46,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1760,46,0,0
+1797956204517,45,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,45,0,0
+1797956204401,155,mise à jour article lourd,200,,heavy-body 1-8,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1711,155,0,0
+1797956204537,42,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1766,42,0,0
+1797956204103,477,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1656,477,0,0
+1797956204057,527,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,527,0,0
+1797956204443,143,mise à jour article lourd,200,,heavy-body 1-48,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1727,143,0,0
+1797956204520,70,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956204304,287,création article lourd,201,,heavy-body 1-52,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,287,0,0
+1797956204306,297,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1696,297,0,0
+1797956204465,145,mise à jour article lourd,200,,heavy-body 1-6,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1737,144,0,0
+1797956204522,89,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,89,0,0
+1797956204523,89,mise à jour article lourd,200,,heavy-body 1-17,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1755,89,0,0
+1797956204476,139,création article lourd,201,,heavy-body 1-53,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,139,0,0
+1797956204460,156,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1734,156,0,0
+1797956204543,74,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1767,74,0,0
+1797956204465,153,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1733,153,0,0
+1797956204520,99,création article lourd,201,,heavy-body 1-41,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,99,0,0
+1797956204453,175,mise à jour article lourd,200,,heavy-body 1-60,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1730,175,0,0
+1797956204569,66,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,66,0,0
+1797956204465,171,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,171,0,0
+1797956204486,147,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,147,0,0
+1797956204333,306,création article lourd,201,,heavy-body 1-28,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,306,0,0
+1797956204451,184,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1731,184,0,0
+1797956204569,77,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,77,0,0
+1797956204489,178,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1748,178,0,0
+1797956204495,173,création article lourd,201,,heavy-body 1-30,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,173,0,0
+1797956204391,280,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1713,280,0,0
+1797956204612,55,création article lourd,201,,heavy-body 1-57,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,55,0,0
+1797956204606,70,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,69,0,0
+1797956204493,182,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,182,0,0
+1797956204222,450,mise à jour article lourd,200,,heavy-body 1-29,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1671,450,0,0
+1797956204604,71,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,71,0,0
+1797956204601,97,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,97,0,0
+1797956204441,286,mise à jour article lourd,200,,heavy-body 1-25,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1728,286,0,0
+1797956204429,297,mise à jour article lourd,200,,heavy-body 1-3,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1722,297,0,0
+1797956204419,312,création article lourd,201,,heavy-body 1-18,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,312,0,0
+1797956204426,304,création article lourd,201,,heavy-body 1-58,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,304,0,0
+1797956204637,96,mise à jour article lourd,200,,heavy-body 1-54,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1797,96,0,0
+1797956204617,118,création article lourd,201,,heavy-body 1-23,text,true,,5343,5299,60,60,http://127.0.0.1:8093/items,118,0,0
+1797956204599,137,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,60,60,http://127.0.0.1:8093/items/1786,137,0,0
+1797956204531,213,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,59,59,http://127.0.0.1:8093/items/1762,213,0,0
+1797956204442,307,mise à jour article lourd,200,,heavy-body 1-11,text,true,,5313,5303,59,59,http://127.0.0.1:8093/items/1729,307,0,0
+1797956204536,215,mise à jour article lourd,200,,heavy-body 1-14,text,true,,5313,5303,57,57,http://127.0.0.1:8093/items/1765,215,0,0
+1797956204271,488,création article lourd,201,,heavy-body 1-20,text,true,,5343,5299,56,56,http://127.0.0.1:8093/items,488,0,0
+1797956204677,82,création article lourd,201,,heavy-body 1-50,text,true,,5343,5299,56,56,http://127.0.0.1:8093/items,82,0,0
+1797956204676,84,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,55,55,http://127.0.0.1:8093/items/1804,84,0,0
+1797956204549,212,création article lourd,201,,heavy-body 1-51,text,true,,5343,5299,55,55,http://127.0.0.1:8093/items,212,0,0
+1797956204061,701,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5313,5303,55,55,http://127.0.0.1:8093/items/1651,701,0,0
+1797956204531,242,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,55,55,http://127.0.0.1:8093/items,242,0,0
+1797956204555,246,création article lourd,201,,heavy-body 1-4,text,true,,5343,5299,55,55,http://127.0.0.1:8093/items,246,0,0
+1797956204731,85,création article lourd,201,,heavy-body 1-25,text,true,,5343,5299,54,54,http://127.0.0.1:8093/items,85,0,0
+1797956204755,63,mise à jour article lourd,200,,heavy-body 1-52,text,true,,5313,5303,53,53,http://127.0.0.1:8093/items/1817,63,0,0
+1797956204571,247,mise à jour article lourd,200,,heavy-body 1-56,text,true,,5313,5303,53,53,http://127.0.0.1:8093/items/1777,247,0,0
+1797956204770,49,mise à jour article lourd,200,,heavy-body 1-49,text,true,,5313,5303,53,53,http://127.0.0.1:8093/items/1824,49,0,0
+1797956204139,683,mise à jour article lourd,200,,heavy-body 1-55,text,true,,5313,5303,53,53,http://127.0.0.1:8093/items/1657,683,0,0
+1797956204488,335,création article lourd,201,,heavy-body 1-26,text,true,,5343,5299,53,53,http://127.0.0.1:8093/items,335,0,0
+1797956204570,254,mise à jour article lourd,200,,heavy-body 1-19,text,true,,5313,5303,51,51,http://127.0.0.1:8093/items/1761,254,0,0
+1797956204577,253,création article lourd,201,,heavy-body 1-2,text,true,,5343,5299,47,47,http://127.0.0.1:8093/items,253,0,0
+1797956204741,95,mise à jour article lourd,200,,heavy-body 1-23,text,true,,5313,5303,46,46,http://127.0.0.1:8093/items/1815,95,0,0
+1797956204547,290,mise à jour article lourd,200,,heavy-body 1-42,text,true,,5313,5303,45,45,http://127.0.0.1:8093/items/1768,290,0,0
+1797956204558,280,mise à jour article lourd,200,,heavy-body 1-46,text,true,,5313,5303,44,44,http://127.0.0.1:8093/items/1775,280,0,0
+1797956204548,290,mise à jour article lourd,200,,heavy-body 1-10,text,true,,5313,5303,44,44,http://127.0.0.1:8093/items/1771,290,0,0
+1797956204555,286,mise à jour article lourd,200,,heavy-body 1-33,text,true,,5313,5303,42,42,http://127.0.0.1:8093/items/1772,286,0,0
+1797956204760,97,mise à jour article lourd,200,,heavy-body 1-58,text,true,,5313,5303,41,41,http://127.0.0.1:8093/items/1813,97,0,0
+1797956204596,263,mise à jour article lourd,200,,heavy-body 1-36,text,true,,5313,5303,40,40,http://127.0.0.1:8093/items/1776,260,0,0
+1797956204490,372,mise à jour article lourd,200,,heavy-body 1-15,text,true,,5313,5303,39,39,http://127.0.0.1:8093/items/1744,372,0,0
+1797956204639,237,création article lourd,201,,heavy-body 1-6,text,true,,5343,5299,38,38,http://127.0.0.1:8093/items,237,0,0
+1797956204608,269,création article lourd,201,,heavy-body 1-48,text,true,,5343,5299,38,38,http://127.0.0.1:8093/items,269,0,0
+1797956204629,249,création article lourd,201,,heavy-body 1-60,text,true,,5343,5299,38,38,http://127.0.0.1:8093/items,249,0,0
+1797956204626,249,mise à jour article lourd,200,,heavy-body 1-5,text,true,,5313,5303,38,38,http://127.0.0.1:8093/items/1793,249,0,0
+1797956204613,269,création article lourd,201,,heavy-body 1-17,text,true,,5343,5299,38,38,http://127.0.0.1:8093/items,269,0,0
+1797956204389,499,création article lourd,201,,heavy-body 1-34,text,true,,5343,5299,36,36,http://127.0.0.1:8093/items,499,0,0
+1797956204494,394,mise à jour article lourd,200,,heavy-body 1-7,text,true,,5313,5303,36,36,http://127.0.0.1:8093/items/1747,394,0,0
+1797956204616,273,mise à jour article lourd,200,,heavy-body 1-53,text,true,,5313,5303,36,36,http://127.0.0.1:8093/items/1791,273,0,0
+1797956204497,392,mise à jour article lourd,200,,heavy-body 1-35,text,true,,5313,5303,36,36,http://127.0.0.1:8093/items/1751,392,0,0
+1797956204623,267,mise à jour article lourd,200,,heavy-body 1-41,text,true,,5313,5303,36,36,http://127.0.0.1:8093/items/1795,267,0,0
+1797956204641,250,mise à jour article lourd,200,,heavy-body 1-28,text,true,,5313,5303,36,36,http://127.0.0.1:8093/items/1800,250,0,0
+1797956203890,1005,mise à jour article lourd,200,,heavy-body 1-37,text,true,,5313,5303,34,34,http://127.0.0.1:8093/items/1593,1005,0,0
+1797956204519,384,mise à jour article lourd,200,,heavy-body 1-59,text,true,,5313,5303,33,33,http://127.0.0.1:8093/items/1759,384,0,0
+1797956204619,258,mise à jour article lourd,200,,heavy-body 1-16,text,true,,5313,5303,38,38,http://127.0.0.1:8093/items/1794,258,0,0
+1797956204682,230,création article lourd,201,,heavy-body 1-32,text,true,,5343,5299,31,31,http://127.0.0.1:8093/items,230,0,0
+1797956204699,216,création article lourd,201,,heavy-body 1-47,text,true,,5343,5299,29,29,http://127.0.0.1:8093/items,216,0,0
+1797956204640,275,création article lourd,201,,heavy-body 1-27,text,true,,5343,5299,29,29,http://127.0.0.1:8093/items,275,0,0
+1797956204675,237,mise à jour article lourd,200,,heavy-body 1-21,text,true,,5313,5303,31,31,http://127.0.0.1:8093/items/1803,237,0,0
+1797956204537,386,mise à jour article lourd,200,,heavy-body 1-22,text,true,,5313,5303,26,26,http://127.0.0.1:8093/items/1764,386,0,0
+1797956204264,663,création article lourd,201,,heavy-body 1-9,text,true,,5343,5299,25,25,http://127.0.0.1:8093/items,663,0,0
+1797956204641,286,création article lourd,201,,heavy-body 1-44,text,true,,5343,5299,25,25,http://127.0.0.1:8093/items,286,0,0
+1797956204680,249,mise à jour article lourd,200,,heavy-body 1-30,text,true,,5313,5303,24,24,http://127.0.0.1:8093/items/1805,249,0,0
+1797956204677,270,création article lourd,201,,heavy-body 1-13,text,true,,5343,5299,16,16,http://127.0.0.1:8093/items,270,0,0
+1797956204643,306,mise à jour article lourd,200,,heavy-body 1-31,text,true,,5313,5303,15,15,http://127.0.0.1:8093/items/1801,306,0,0
+1797956204683,271,création article lourd,201,,heavy-body 1-29,text,true,,5343,5299,14,14,http://127.0.0.1:8093/items,271,0,0
+1797956204679,287,mise à jour article lourd,200,,heavy-body 1-57,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1806,287,0,0
+1797956204774,194,création article lourd,201,,heavy-body 1-38,text,true,,5343,5299,13,13,http://127.0.0.1:8093/items,194,0,0
+1797956204333,636,mise à jour article lourd,200,,heavy-body 1-40,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1701,636,0,0
+1797956204647,325,création article lourd,201,,heavy-body 1-45,text,true,,5343,5299,13,13,http://127.0.0.1:8093/items,325,0,0
+1797956204579,393,création article lourd,201,,heavy-body 1-8,text,true,,5343,5299,13,13,http://127.0.0.1:8093/items,393,0,0
+1797956204568,406,mise à jour article lourd,200,,heavy-body 1-12,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1778,406,0,0
+1797956204782,193,mise à jour article lourd,200,,heavy-body 1-39,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1826,193,0,0
+1797956204780,195,mise à jour article lourd,200,,heavy-body 1-50,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1823,195,0,0
+1797956204580,403,mise à jour article lourd,200,,heavy-body 1-43,text,true,,5313,5303,13,13,http://127.0.0.1:8093/items/1781,403,0,0
+1797956204580,414,mise à jour article lourd,200,,heavy-body 1-1,text,true,,5313,5303,7,7,http://127.0.0.1:8093/items/1782,414,0,0
+1797956204745,248,mise à jour article lourd,200,,heavy-body 1-24,text,true,,5313,5303,7,7,http://127.0.0.1:8093/items/1819,248,0,0
+1797956204734,267,création article lourd,201,,heavy-body 1-54,text,true,,5343,5299,7,7,http://127.0.0.1:8093/items,267,0,0
+1797956204778,226,mise à jour article lourd,200,,heavy-body 1-51,text,true,,5313,5303,7,7,http://127.0.0.1:8093/items/1825,226,0,0

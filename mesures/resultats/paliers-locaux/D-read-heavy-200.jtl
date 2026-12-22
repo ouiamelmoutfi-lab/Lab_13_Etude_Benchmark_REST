@@ -1,0 +1,1099 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797956276387,153,filtre catégorie,200,,read-heavy 1-59,text,true,,25710,204,200,200,http://127.0.0.1:8093/items?categoryId=59&page=0&size=50,120,0,34
+1797956276377,177,liste articles,200,,read-heavy 1-158,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,162,0,41
+1797956276413,142,articles d’une catégorie,200,,read-heavy 1-82,text,true,,25597,204,200,200,http://127.0.0.1:8093/categories/82/items?page=0&size=50,115,0,5
+1797956276376,183,articles d’une catégorie,200,,read-heavy 1-191,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/191/items?page=0&size=50,168,0,52
+1797956276420,141,filtre catégorie,200,,read-heavy 1-151,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=151&page=0&size=50,122,0,1
+1797956276500,82,articles d’une catégorie,200,,read-heavy 1-186,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/186/items?page=0&size=50,82,0,1
+1797956276375,211,articles d’une catégorie,200,,read-heavy 1-64,text,true,,25588,204,200,200,http://127.0.0.1:8093/categories/64/items?page=0&size=50,211,0,65
+1797956276482,106,articles d’une catégorie,200,,read-heavy 1-147,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/147/items?page=0&size=50,95,0,2
+1797956276383,223,liste articles,200,,read-heavy 1-10,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,193,0,35
+1797956276385,224,liste catégories,200,,read-heavy 1-136,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,219,0,35
+1797956276572,40,liste catégories,200,,read-heavy 1-158,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,38,0,0
+1797956276376,243,liste articles,200,,read-heavy 1-3,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,230,0,64
+1797956276455,183,articles d’une catégorie,200,,read-heavy 1-106,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/106/items?page=0&size=50,177,0,1
+1797956276377,273,liste articles,200,,read-heavy 1-57,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,250,0,51
+1797956276431,239,liste articles,200,,read-heavy 1-169,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,197,0,1
+1797956276460,211,articles d’une catégorie,200,,read-heavy 1-159,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/159/items?page=0&size=50,211,0,1
+1797956276375,298,liste articles,200,,read-heavy 1-146,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,298,0,66
+1797956276449,234,liste articles,200,,read-heavy 1-198,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,194,0,15
+1797956276531,162,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,113,0,1
+1797956276384,313,liste articles,200,,read-heavy 1-139,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,266,0,35
+1797956276508,189,articles d’une catégorie,200,,read-heavy 1-193,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/193/items?page=0&size=50,187,0,1
+1797956276430,270,liste articles,200,,read-heavy 1-160,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,269,0,1
+1797956276409,291,filtre catégorie,200,,read-heavy 1-112,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=112&page=0&size=50,223,0,9
+1797956276425,301,liste articles,200,,read-heavy 1-127,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,260,0,9
+1797956276385,353,liste articles,200,,read-heavy 1-161,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,321,0,34
+1797956276575,164,articles d’une catégorie,200,,read-heavy 1-191,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/205/items?page=0&size=50,160,0,0
+1797956276607,151,liste catégories,200,,read-heavy 1-79,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,139,0,14
+1797956276604,155,liste articles,200,,read-heavy 1-59,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,148,0,0
+1797956276564,205,liste articles,200,,read-heavy 1-145,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,152,0,1
+1797956276620,137,articles d’une catégorie,200,,read-heavy 1-3,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/212/items?page=0&size=50,122,0,0
+1797956276524,257,liste articles,200,,read-heavy 1-77,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,190,0,1
+1797956276474,316,articles d’une catégorie,200,,read-heavy 1-58,text,true,,25535,204,200,200,http://127.0.0.1:8093/categories/58/items?page=0&size=50,251,0,1
+1797956276442,366,liste articles,200,,read-heavy 1-9,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,360,0,1
+1797956276592,225,liste catégories,200,,read-heavy 1-148,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,185,0,1
+1797956276640,177,articles d’une catégorie,200,,read-heavy 1-106,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/213/items?page=0&size=50,164,0,0
+1797956276386,433,articles d’une catégorie,200,,read-heavy 1-97,text,true,,25605,204,200,200,http://127.0.0.1:8093/categories/97/items?page=0&size=50,433,0,33
+1797956276426,399,articles d’une catégorie,200,,read-heavy 1-133,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/133/items?page=0&size=50,399,0,1
+1797956276365,466,articles d’une catégorie,200,,read-heavy 1-40,text,true,,25575,204,200,200,http://127.0.0.1:8093/categories/38/items?page=0&size=50,465,0,58
+1797956276602,243,liste articles,200,,read-heavy 1-138,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,191,0,1
+1797956276643,207,liste articles,200,,read-heavy 1-96,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,192,0,39
+1797956276615,239,liste articles,200,,read-heavy 1-10,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,239,0,0
+1797956276612,255,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,200,0,14
+1797956276628,250,liste articles,200,,read-heavy 1-43,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,232,0,14
+1797956276649,237,liste articles,200,,read-heavy 1-71,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,194,0,48
+1797956276828,59,liste articles,200,,read-heavy 1-106,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,54,0,0
+1797956276639,252,liste articles,200,,read-heavy 1-45,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,233,0,1
+1797956276479,413,filtre catégorie,200,,read-heavy 1-44,text,true,,25702,204,200,200,http://127.0.0.1:8093/items?categoryId=44&page=0&size=50,413,0,10
+1797956276386,514,filtre catégorie,200,,read-heavy 1-37,text,true,,25699,204,200,200,http://127.0.0.1:8093/items?categoryId=37&page=0&size=50,473,0,32
+1797956276622,284,liste articles,200,,read-heavy 1-171,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,270,0,1
+1797956276610,297,liste articles,200,,read-heavy 1-42,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,279,0,14
+1797956276403,520,liste catégories,200,,read-heavy 1-72,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,507,0,447
+1797956276521,428,liste catégories,200,,read-heavy 1-100,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,397,0,1
+1797956276615,340,liste articles,200,,read-heavy 1-46,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,312,0,1
+1797956276724,231,liste articles,200,,read-heavy 1-129,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,192,0,1
+1797956276406,556,liste catégories,200,,read-heavy 1-22,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,556,0,446
+1797956276445,521,liste articles,200,,read-heavy 1-197,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,480,0,1
+1797956276601,389,liste articles,200,,read-heavy 1-64,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,352,0,0
+1797956276764,228,liste articles,200,,read-heavy 1-79,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,178,0,0
+1797956276511,498,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,442,0,15
+1797956276589,526,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,398,0,0
+1797956276400,729,articles d’une catégorie,200,,read-heavy 1-90,text,true,,25601,204,200,200,http://127.0.0.1:8093/categories/90/items?page=0&size=50,725,0,455
+1797956276412,726,liste catégories,200,,read-heavy 1-178,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,702,0,423
+1797956276453,691,liste articles,200,,read-heavy 1-12,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,666,0,1
+1797956276383,765,liste articles,200,,read-heavy 1-113,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,764,0,472
+1797956276888,264,liste articles,200,,read-heavy 1-71,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,263,0,0
+1797956276359,813,liste articles,200,,read-heavy 1-122,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,813,0,620
+1797956276836,332,filtre catégorie,200,,read-heavy 1-133,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=237&page=0&size=50,326,0,0
+1797956276901,274,liste articles,200,,read-heavy 1-37,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,259,0,0
+1797956276411,768,liste articles,200,,read-heavy 1-115,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,711,0,427
+1797956276982,202,articles d’une catégorie,200,,read-heavy 1-192,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/192/items?page=0&size=50,195,0,1
+1797956276889,304,liste articles,200,,read-heavy 1-106,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,304,0,0
+1797956276402,792,liste catégories,200,,read-heavy 1-163,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,774,0,450
+1797956277121,77,filtre catégorie,200,,read-heavy 1-134,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=134&page=0&size=50,72,0,7
+1797956276374,840,liste articles,200,,read-heavy 1-141,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,829,0,578
+1797956276381,845,articles d’une catégorie,200,,read-heavy 1-66,text,true,,25589,204,200,200,http://127.0.0.1:8093/categories/66/items?page=0&size=50,845,0,543
+1797956276893,342,liste articles,200,,read-heavy 1-44,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,286,0,0
+1797956276696,541,articles d’une catégorie,200,,read-heavy 1-51,text,true,,25532,204,200,200,http://127.0.0.1:8093/categories/52/items?page=0&size=50,539,0,12
+1797956276389,860,filtre catégorie,200,,read-heavy 1-5,text,true,,25688,204,200,200,http://127.0.0.1:8093/items?categoryId=15&page=0&size=50,847,0,473
+1797956276956,307,liste articles,200,,read-heavy 1-129,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,298,0,0
+1797956276734,530,filtre catégorie,200,,read-heavy 1-81,text,true,,25721,204,200,200,http://127.0.0.1:8093/items?categoryId=81&page=0&size=50,518,0,1
+1797956276783,485,articles d’une catégorie,200,,read-heavy 1-77,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/231/items?page=0&size=50,472,0,0
+1797956277102,189,articles d’une catégorie,200,,read-heavy 1-143,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/143/items?page=0&size=50,189,0,1
+1797956277052,248,filtre catégorie,200,,read-heavy 1-183,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=183&page=0&size=50,248,0,1
+1797956276908,394,liste articles,200,,read-heavy 1-171,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,347,0,0
+1797956277072,238,articles d’une catégorie,200,,read-heavy 1-78,text,true,,25595,204,200,200,http://127.0.0.1:8093/categories/78/items?page=0&size=50,231,0,1
+1797956277071,253,filtre catégorie,200,,read-heavy 1-126,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=126&page=0&size=50,247,0,1
+1797956276380,952,filtre catégorie,200,,read-heavy 1-74,text,true,,25717,204,200,200,http://127.0.0.1:8093/items?categoryId=74&page=0&size=50,882,0,534
+1797956276863,473,liste articles,200,,read-heavy 1-96,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,461,0,0
+1797956276465,876,filtre catégorie,200,,read-heavy 1-196,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=196&page=0&size=50,876,0,1
+1797956277127,224,filtre catégorie,200,,read-heavy 1-87,text,true,,25724,204,200,200,http://127.0.0.1:8093/items?categoryId=87&page=0&size=50,190,0,2
+1797956277076,283,liste articles,200,,read-heavy 1-102,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,254,0,0
+1797956277121,269,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,269,0,0
+1797956276993,400,liste articles,200,,read-heavy 1-61,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,352,0,1
+1797956276369,1024,liste articles,200,,read-heavy 1-86,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1024,0,652
+1797956277154,240,liste articles,200,,read-heavy 1-110,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,232,0,2
+1797956276832,563,filtre catégorie,200,,read-heavy 1-40,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=238&page=0&size=50,547,0,0
+1797956277124,286,liste articles,200,,read-heavy 1-14,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,269,0,3
+1797956277105,310,liste articles,200,,read-heavy 1-33,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,293,0,1
+1797956276378,1048,filtre catégorie,200,,read-heavy 1-118,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=118&page=0&size=50,1003,0,459
+1797956277202,230,liste articles,200,,read-heavy 1-134,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,227,0,0
+1797956277207,227,filtre catégorie,200,,read-heavy 1-163,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=271&page=0&size=50,219,0,0
+1797956276564,878,liste articles,200,,read-heavy 1-151,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,878,0,0
+1797956276564,889,liste articles,200,,read-heavy 1-82,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,846,0,0
+1797956276685,780,liste articles,200,,read-heavy 1-198,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,765,0,0
+1797956276378,1087,filtre catégorie,200,,read-heavy 1-121,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=121&page=0&size=50,1080,0,464
+1797956276382,1091,filtre catégorie,200,,read-heavy 1-70,text,true,,25715,204,200,200,http://127.0.0.1:8093/items?categoryId=70&page=0&size=50,1091,0,458
+1797956277269,206,liste articles,200,,read-heavy 1-107,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,206,0,1
+1797956276677,811,filtre catégorie,200,,read-heavy 1-76,text,true,,25718,204,200,200,http://127.0.0.1:8093/items?categoryId=76&page=0&size=50,811,0,1
+1797956277215,273,liste catégories,200,,read-heavy 1-141,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,261,0,0
+1797956277247,242,liste articles,200,,read-heavy 1-177,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,242,0,1
+1797956277117,381,liste catégories,200,,read-heavy 1-147,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,380,0,0
+1797956277228,275,liste articles,200,,read-heavy 1-32,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,269,0,14
+1797956277269,235,filtre catégorie,200,,read-heavy 1-77,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=281&page=0&size=50,218,0,0
+1797956277186,343,liste articles,200,,read-heavy 1-192,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,343,0,0
+1797956276389,1141,liste articles,200,,read-heavy 1-167,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1087,0,473
+1797956277254,277,liste articles,200,,read-heavy 1-179,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,241,0,16
+1797956276718,822,articles d’une catégorie,200,,read-heavy 1-48,text,true,,25580,204,200,200,http://127.0.0.1:8093/categories/48/items?page=0&size=50,782,0,1
+1797956277258,282,filtre catégorie,200,,read-heavy 1-39,text,true,,25700,204,200,200,http://127.0.0.1:8093/items?categoryId=39&page=0&size=50,282,0,20
+1797956277435,120,filtre catégorie,200,,read-heavy 1-163,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=301&page=0&size=50,120,0,0
+1797956277353,203,liste articles,200,,read-heavy 1-87,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,200,0,0
+1797956276694,865,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,830,0,0
+1797956276645,918,liste articles,200,,read-heavy 1-88,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,918,0,1
+1797956276728,926,liste articles,200,,read-heavy 1-127,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,911,0,0
+1797956276615,1046,liste catégories,200,,read-heavy 1-136,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1023,0,0
+1797956276699,971,liste articles,200,,read-heavy 1-139,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,958,0,0
+1797956276395,1288,articles d’une catégorie,200,,read-heavy 1-16,text,true,,25564,204,200,200,http://127.0.0.1:8093/categories/16/items?page=0&size=50,1243,0,528
+1797956276689,997,liste articles,200,,read-heavy 1-52,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,967,0,12
+1797956276372,1319,liste articles,200,,read-heavy 1-36,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1299,0,603
+1797956276390,1307,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1306,0,519
+1797956277247,452,liste articles,200,,read-heavy 1-55,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,417,0,25
+1797956276701,999,liste articles,200,,read-heavy 1-112,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,968,0,0
+1797956277434,269,liste articles,200,,read-heavy 1-134,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,250,0,0
+1797956277320,385,liste articles,200,,read-heavy 1-34,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,377,0,1
+1797956277279,431,liste articles,200,,read-heavy 1-187,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,416,0,6
+1797956277350,368,articles d’une catégorie,200,,read-heavy 1-126,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/286/items?page=0&size=50,357,0,0
+1797956276880,838,liste articles,200,,read-heavy 1-43,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,806,0,0
+1797956277355,401,liste catégories,200,,read-heavy 1-4,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,401,0,1
+1797956277264,508,liste articles,200,,read-heavy 1-91,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,465,0,7
+1797956276373,1399,articles d’une catégorie,200,,read-heavy 1-120,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/120/items?page=0&size=50,1378,0,577
+1797956277529,248,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,237,0,0
+1797956276397,1385,liste articles,200,,read-heavy 1-98,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1362,0,533
+1797956277392,392,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,370,0,0
+1797956277490,308,liste articles,200,,read-heavy 1-177,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,296,0,0
+1797956276562,1255,liste catégories,200,,read-heavy 1-75,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1251,0,1
+1797956276747,1073,articles d’une catégorie,200,,read-heavy 1-191,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/226/items?page=0&size=50,1047,0,0
+1797956277289,534,articles d’une catégorie,200,,read-heavy 1-29,text,true,,25571,204,200,200,http://127.0.0.1:8093/categories/29/items?page=0&size=50,510,0,1
+1797956276856,973,filtre catégorie,200,,read-heavy 1-10,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=241&page=0&size=50,973,0,0
+1797956277560,277,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,268,0,0
+1797956277556,282,liste articles,200,,read-heavy 1-163,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,282,0,0
+1797956277482,364,liste articles,200,,read-heavy 1-107,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,341,0,0
+1797956277774,73,liste catégories,200,,read-heavy 1-91,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,63,0,0
+1797956277284,581,liste articles,200,,read-heavy 1-19,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,529,0,5
+1797956277545,327,liste articles,200,,read-heavy 1-48,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,310,0,0
+1797956277337,548,liste articles,200,,read-heavy 1-96,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,527,0,0
+1797956276960,931,liste articles,200,,read-heavy 1-46,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,927,0,0
+1797956276357,1542,liste articles,200,,read-heavy 1-164,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1517,0,604
+1797956276372,1534,liste articles,200,,read-heavy 1-154,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1500,0,602
+1797956277668,253,liste articles,200,,read-heavy 1-136,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,218,0,0
+1797956276786,1145,liste catégories,200,,read-heavy 1-169,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1136,0,0
+1797956276758,1190,liste catégories,200,,read-heavy 1-146,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1135,0,0
+1797956277831,119,articles d’une catégorie,200,,read-heavy 1-10,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/347/items?page=0&size=50,97,0,0
+1797956276908,1046,liste articles,200,,read-heavy 1-42,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1009,0,0
+1797956276391,1566,filtre catégorie,200,,read-heavy 1-114,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=114&page=0&size=50,1521,0,517
+1797956277876,84,articles d’une catégorie,200,,read-heavy 1-48,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/353/items?page=0&size=50,70,0,0
+1797956276980,985,filtre catégorie,200,,read-heavy 1-132,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=132&page=0&size=50,950,0,0
+1797956277782,186,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,172,0,0
+1797956276990,979,liste catégories,200,,read-heavy 1-172,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,979,0,1
+1797956277955,127,liste catégories,200,,read-heavy 1-42,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,127,0,0
+1797956276740,1342,liste articles,200,,read-heavy 1-161,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1342,0,0
+1797956277787,297,liste articles,200,,read-heavy 1-98,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,155,0,0
+1797956276995,1089,liste articles,200,,read-heavy 1-20,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1089,0,1
+1797956276792,1295,articles d’une catégorie,200,,read-heavy 1-186,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/206/items?page=0&size=50,1295,0,0
+1797956276790,1325,articles d’une catégorie,200,,read-heavy 1-145,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/229/items?page=0&size=50,1162,0,0
+1797956276613,1504,articles d’une catégorie,200,,read-heavy 1-158,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/211/items?page=0&size=50,1481,0,0
+1797956276956,1163,liste articles,200,,read-heavy 1-100,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1017,0,0
+1797956277084,1037,liste articles,200,,read-heavy 1-174,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1037,0,1
+1797956277047,1076,liste articles,200,,read-heavy 1-116,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1076,0,2
+1797956276760,1365,filtre catégorie,200,,read-heavy 1-59,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=228&page=0&size=50,1365,0,0
+1797956276392,1737,liste articles,200,,read-heavy 1-47,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1737,0,488
+1797956277822,309,liste articles,200,,read-heavy 1-191,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,132,0,0
+1797956277961,172,liste catégories,200,,read-heavy 1-48,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,172,0,0
+1797956277073,1064,liste catégories,200,,read-heavy 1-1,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1064,0,1
+1797956277939,201,liste articles,200,,read-heavy 1-136,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,201,0,0
+1797956277083,1059,articles d’une catégorie,200,,read-heavy 1-157,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/158/items?page=0&size=50,1059,0,1
+1797956276819,1366,liste articles,200,,read-heavy 1-159,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1323,0,0
+1797956277088,1132,articles d’une catégorie,200,,read-heavy 1-117,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/117/items?page=0&size=50,1119,0,15
+1797956276821,1377,articles d’une catégorie,200,,read-heavy 1-97,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/236/items?page=0&size=50,1376,0,0
+1797956277021,1211,liste articles,200,,read-heavy 1-181,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1190,0,1
+1797956277896,340,liste articles,200,,read-heavy 1-46,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,323,0,0
+1797956277071,1174,liste catégories,200,,read-heavy 1-101,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1148,0,0
+1797956277952,296,liste articles,200,,read-heavy 1-10,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,267,0,0
+1797956277065,1186,liste articles,200,,read-heavy 1-156,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1183,0,1
+1797956276468,1793,articles d’une catégorie,200,,read-heavy 1-199,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/199/items?page=0&size=50,1764,0,2
+1797956277932,335,liste articles,200,,read-heavy 1-169,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,302,0,0
+1797956276387,1890,articles d’une catégorie,200,,read-heavy 1-184,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/184/items?page=0&size=50,1868,0,457
+1797956277118,1167,liste articles,200,,read-heavy 1-83,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1167,0,1
+1797956277035,1255,liste catégories,200,,read-heavy 1-137,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1253,0,1
+1797956278085,220,articles d’une catégorie,200,,read-heavy 1-20,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/371/items?page=0&size=50,211,0,0
+1797956277079,1230,liste articles,200,,read-heavy 1-144,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1224,0,1
+1797956277127,1191,liste articles,200,,read-heavy 1-153,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1174,0,1
+1797956277026,1296,articles d’une catégorie,200,,read-heavy 1-31,text,true,,25572,204,200,200,http://127.0.0.1:8093/categories/31/items?page=0&size=50,1276,0,0
+1797956277045,1279,liste articles,200,,read-heavy 1-68,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1255,0,1
+1797956278083,250,filtre catégorie,200,,read-heavy 1-161,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=369&page=0&size=50,250,0,0
+1797956277240,1094,articles d’une catégorie,200,,read-heavy 1-165,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/165/items?page=0&size=50,1069,0,0
+1797956276823,1513,liste articles,200,,read-heavy 1-148,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1508,0,0
+1797956277089,1255,filtre catégorie,200,,read-heavy 1-84,text,true,,25722,204,200,200,http://127.0.0.1:8093/items?categoryId=84&page=0&size=50,1246,0,30
+1797956276997,1347,filtre catégorie,200,,read-heavy 1-18,text,true,,25689,204,200,200,http://127.0.0.1:8093/items?categoryId=18&page=0&size=50,1347,0,1
+1797956277205,1150,articles d’une catégorie,200,,read-heavy 1-190,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/190/items?page=0&size=50,1139,0,1
+1797956277195,1168,filtre catégorie,200,,read-heavy 1-106,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=270&page=0&size=50,1168,0,0
+1797956277267,1107,filtre catégorie,200,,read-heavy 1-129,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=279&page=0&size=50,1097,0,0
+1797956278126,250,filtre catégorie,200,,read-heavy 1-59,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=378&page=0&size=50,227,0,0
+1797956277149,1236,articles d’une catégorie,200,,read-heavy 1-113,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/264/items?page=0&size=50,1234,0,0
+1797956278118,271,liste articles,200,,read-heavy 1-158,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,271,0,0
+1797956278265,136,articles d’une catégorie,200,,read-heavy 1-101,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/390/items?page=0&size=50,108,0,0
+1797956278232,181,liste catégories,200,,read-heavy 1-117,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,178,0,0
+1797956277131,1299,filtre catégorie,200,,read-heavy 1-54,text,true,,25657,204,200,200,http://127.0.0.1:8093/items?categoryId=54&page=0&size=50,1299,0,7
+1797956277207,1235,articles d’une catégorie,200,,read-heavy 1-95,text,true,,25604,204,200,200,http://127.0.0.1:8093/categories/95/items?page=0&size=50,1223,0,13
+1797956278089,354,filtre catégorie,200,,read-heavy 1-186,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=372&page=0&size=50,354,0,0
+1797956278132,315,articles d’une catégorie,200,,read-heavy 1-191,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/380/items?page=0&size=50,275,0,0
+1797956277249,1205,articles d’une catégorie,200,,read-heavy 1-142,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/142/items?page=0&size=50,1193,0,16
+1797956278287,173,liste articles,200,,read-heavy 1-83,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,156,0,0
+1797956278333,135,filtre catégorie,200,,read-heavy 1-68,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=402&page=0&size=50,134,0,0
+1797956278235,237,filtre catégorie,200,,read-heavy 1-97,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=387&page=0&size=50,224,0,0
+1797956278130,352,filtre catégorie,200,,read-heavy 1-47,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=379&page=0&size=50,308,0,0
+1797956276407,2079,liste articles,200,,read-heavy 1-50,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2052,0,437
+1797956278365,129,filtre catégorie,200,,read-heavy 1-106,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=409&page=0&size=50,129,0,0
+1797956277236,1269,filtre catégorie,200,,read-heavy 1-44,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=276&page=0&size=50,1267,0,0
+1797956278116,391,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,360,0,0
+1797956277173,1340,filtre catégorie,200,,read-heavy 1-168,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=168&page=0&size=50,1338,0,4
+1797956276378,2141,articles d’une catégorie,200,,read-heavy 1-152,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/152/items?page=0&size=50,2129,0,472
+1797956278356,166,liste articles,200,,read-heavy 1-190,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,166,0,0
+1797956277268,1257,filtre catégorie,200,,read-heavy 1-6,text,true,,25626,203,200,200,http://127.0.0.1:8093/items?categoryId=7&page=0&size=50,1237,0,1
+1797956277256,1276,liste articles,200,,read-heavy 1-125,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1249,0,1
+1797956277255,1293,articles d’une catégorie,200,,read-heavy 1-26,text,true,,25569,204,200,200,http://127.0.0.1:8093/categories/26/items?page=0&size=50,1252,0,0
+1797956278390,160,liste articles,200,,read-heavy 1-158,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,133,0,0
+1797956276691,1869,liste articles,200,,read-heavy 1-53,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1869,0,1
+1797956278449,119,articles d’une catégorie,200,,read-heavy 1-95,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/417/items?page=0&size=50,102,0,0
+1797956278385,190,liste articles,200,,read-heavy 1-59,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,178,0,0
+1797956277202,1393,liste articles,200,,read-heavy 1-37,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1393,0,0
+1797956278484,114,liste articles,200,,read-heavy 1-47,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,94,0,0
+1797956278445,157,liste articles,200,,read-heavy 1-186,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,145,0,0
+1797956277174,1431,liste catégories,200,,read-heavy 1-122,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1409,0,0
+1797956277178,1430,articles d’une catégorie,200,,read-heavy 1-94,text,true,,25603,204,200,200,http://127.0.0.1:8093/categories/93/items?page=0&size=50,1407,0,2
+1797956276379,2235,liste articles,200,,read-heavy 1-195,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2215,0,464
+1797956277212,1457,articles d’une catégorie,200,,read-heavy 1-56,text,true,,25534,204,200,200,http://127.0.0.1:8093/categories/56/items?page=0&size=50,1399,0,1
+1797956277231,1440,liste articles,200,,read-heavy 1-111,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1388,0,1
+1797956278597,82,articles d’une catégorie,200,,read-heavy 1-37,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/439/items?page=0&size=50,77,0,0
+1797956278465,217,liste articles,200,,read-heavy 1-142,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,154,0,0
+1797956277205,1486,articles d’une catégorie,200,,read-heavy 1-149,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/149/items?page=0&size=50,1486,0,6
+1797956278506,187,filtre catégorie,200,,read-heavy 1-44,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=427&page=0&size=50,187,0,0
+1797956278524,169,articles d’une catégorie,200,,read-heavy 1-190,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/431/items?page=0&size=50,92,0,0
+1797956278508,187,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,160,0,0
+1797956278569,145,liste articles,200,,read-heavy 1-95,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,122,0,0
+1797956278560,164,liste articles,200,,read-heavy 1-26,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,164,0,0
+1797956278499,235,liste articles,200,,read-heavy 1-106,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,235,0,0
+1797956278600,138,liste catégories,200,,read-heavy 1-47,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,135,0,0
+1797956278672,76,liste catégories,200,,read-heavy 1-111,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,66,0,0
+1797956277241,1510,filtre catégorie,200,,read-heavy 1-35,text,true,,25698,204,200,200,http://127.0.0.1:8093/items?categoryId=35&page=0&size=50,1509,0,1
+1797956276363,2395,filtre catégorie,200,,read-heavy 1-182,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=182&page=0&size=50,2372,0,486
+1797956277304,1456,filtre catégorie,200,,read-heavy 1-171,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=284&page=0&size=50,1454,0,0
+1797956277417,1344,liste articles,200,,read-heavy 1-33,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1344,0,0
+1797956278694,69,filtre catégorie,200,,read-heavy 1-190,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=451&page=0&size=50,69,0,0
+1797956277252,1517,liste articles,200,,read-heavy 1-200,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1496,0,15
+1797956276391,2381,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2353,0,469
+1797956277198,1582,liste articles,200,,read-heavy 1-104,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1533,0,1
+1797956278603,181,articles d’une catégorie,200,,read-heavy 1-186,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/441/items?page=0&size=50,152,0,0
+1797956276936,1858,liste articles,200,,read-heavy 1-72,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1855,0,0
+1797956278681,116,filtre catégorie,200,,read-heavy 1-37,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=447&page=0&size=50,116,0,0
+1797956277224,1574,filtre catégorie,200,,read-heavy 1-73,text,true,,25717,204,200,200,http://127.0.0.1:8093/items?categoryId=73&page=0&size=50,1564,0,17
+1797956276397,2410,articles d’une catégorie,200,,read-heavy 1-62,text,true,,25587,204,200,200,http://127.0.0.1:8093/categories/62/items?page=0&size=50,2409,0,519
+1797956278606,209,liste articles,200,,read-heavy 1-122,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,191,0,0
+1797956277395,1431,liste articles,200,,read-heavy 1-110,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1421,0,0
+1797956278742,89,articles d’une catégorie,200,,read-heavy 1-47,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/456/items?page=0&size=50,83,0,0
+1797956276892,1950,liste articles,200,,read-heavy 1-45,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1948,0,0
+1797956278750,94,filtre catégorie,200,,read-heavy 1-111,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=457&page=0&size=50,78,0,0
+1797956277318,1547,filtre catégorie,200,,read-heavy 1-131,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=131&page=0&size=50,1537,0,1
+1797956277260,1610,articles d’une catégorie,200,,read-heavy 1-85,text,true,,25599,204,200,200,http://127.0.0.1:8093/categories/85/items?page=0&size=50,1602,0,20
+1797956277277,1594,liste articles,200,,read-heavy 1-105,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1572,0,2
+1797956277395,1478,liste articles,200,,read-heavy 1-40,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1466,0,0
+1797956278760,118,liste articles,200,,read-heavy 1-182,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,102,0,0
+1797956277334,1545,liste catégories,200,,read-heavy 1-74,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1540,0,0
+1797956277343,1547,articles d’une catégorie,200,,read-heavy 1-196,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/289/items?page=0&size=50,1531,0,0
+1797956278764,136,articles d’une catégorie,200,,read-heavy 1-190,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/462/items?page=0&size=50,123,0,0
+1797956276968,1940,liste articles,200,,read-heavy 1-197,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1934,0,0
+1797956277361,1551,liste articles,200,,read-heavy 1-58,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1537,0,0
+1797956278785,127,liste articles,200,,read-heavy 1-186,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,127,0,0
+1797956277430,1498,liste articles,200,,read-heavy 1-14,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1492,0,0
+1797956277282,1646,liste articles,200,,read-heavy 1-194,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1636,0,6
+1797956276869,2069,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2068,0,0
+1797956276699,2242,articles d’une catégorie,200,,read-heavy 1-193,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/221/items?page=0&size=50,2242,0,0
+1797956277285,1657,liste articles,200,,read-heavy 1-189,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1630,0,1
+1797956277402,1541,filtre catégorie,200,,read-heavy 1-86,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=293&page=0&size=50,1541,0,0
+1797956277281,1664,articles d’une catégorie,200,,read-heavy 1-41,text,true,,25577,204,200,200,http://127.0.0.1:8093/categories/41/items?page=0&size=50,1648,0,5
+1797956277011,1944,articles d’une catégorie,200,,read-heavy 1-103,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/259/items?page=0&size=50,1939,0,0
+1797956277361,1596,liste articles,200,,read-heavy 1-102,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1584,0,0
+1797956278809,156,liste articles,200,,read-heavy 1-200,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,136,0,0
+1797956277330,1642,liste articles,200,,read-heavy 1-150,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1622,0,6
+1797956276374,2602,liste articles,200,,read-heavy 1-170,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2597,0,564
+1797956276964,2022,liste articles,200,,read-heavy 1-22,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2004,0,0
+1797956278867,128,liste articles,200,,read-heavy 1-131,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,95,0,0
+1797956278914,89,liste articles,200,,read-heavy 1-58,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,84,0,0
+1797956277273,1735,liste articles,200,,read-heavy 1-173,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1721,0,1
+1797956278944,70,liste articles,200,,read-heavy 1-86,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,68,0,0
+1797956276363,2658,liste articles,200,,read-heavy 1-123,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2654,0,614
+1797956278957,73,articles d’une catégorie,200,,read-heavy 1-103,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/494/items?page=0&size=50,58,0,0
+1797956276369,2662,liste articles,200,,read-heavy 1-175,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2647,0,609
+1797956277565,1477,articles d’une catégorie,200,,read-heavy 1-88,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/322/items?page=0&size=50,1457,0,0
+1797956277558,1489,liste articles,200,,read-heavy 1-87,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1487,0,0
+1797956277533,1519,articles d’une catégorie,200,,read-heavy 1-179,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/316/items?page=0&size=50,1497,0,0
+1797956279015,43,liste articles,200,,read-heavy 1-86,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,42,0,0
+1797956279013,56,filtre catégorie,200,,read-heavy 1-173,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=502&page=0&size=50,56,0,0
+1797956278996,75,liste articles,200,,read-heavy 1-131,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,72,0,0
+1797956278930,226,liste articles,200,,read-heavy 1-194,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,122,0,0
+1797956277468,1693,liste articles,200,,read-heavy 1-198,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1591,0,0
+1797956278939,235,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,233,0,0
+1797956278917,266,liste articles,200,,read-heavy 1-197,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,157,0,0
+1797956277428,1760,liste articles,200,,read-heavy 1-118,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1638,0,0
+1797956278946,243,liste articles,200,,read-heavy 1-41,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,229,0,0
+1797956279044,149,articles d’une catégorie,200,,read-heavy 1-88,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/507/items?page=0&size=50,149,0,0
+1797956276991,2214,liste articles,200,,read-heavy 1-162,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2195,0,1
+1797956279081,139,liste articles,200,,read-heavy 1-173,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,137,0,0
+1797956279031,190,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,164,0,0
+1797956276992,2236,liste articles,200,,read-heavy 1-188,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2176,0,1
+1797956278966,263,filtre catégorie,200,,read-heavy 1-200,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=496&page=0&size=50,234,0,0
+1797956277688,1545,filtre catégorie,200,,read-heavy 1-52,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=327&page=0&size=50,1543,0,0
+1797956277700,1554,articles d’une catégorie,200,,read-heavy 1-55,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/330/items?page=0&size=50,1541,0,0
+1797956276729,2533,liste articles,200,,read-heavy 1-30,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2503,0,1
+1797956278944,321,liste articles,200,,read-heavy 1-189,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,303,0,0
+1797956277701,1572,liste articles,200,,read-heavy 1-112,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1539,0,0
+1797956279032,242,articles d’une catégorie,200,,read-heavy 1-175,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/506/items?page=0&size=50,198,0,0
+1797956277693,1585,articles d’une catégorie,200,,read-heavy 1-36,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/328/items?page=0&size=50,1558,0,0
+1797956279059,225,liste articles,200,,read-heavy 1-86,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,204,0,0
+1797956279162,141,liste catégories,200,,read-heavy 1-198,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,120,0,0
+1797956277049,2257,liste articles,200,,read-heavy 1-25,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2237,0,1
+1797956276396,2913,liste catégories,200,,read-heavy 1-24,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2904,0,529
+1797956279059,239,filtre catégorie,200,,read-heavy 1-179,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=509&page=0&size=50,239,0,0
+1797956279235,76,filtre catégorie,200,,read-heavy 1-103,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=522&page=0&size=50,75,0,0
+1797956279256,69,articles d’une catégorie,200,,read-heavy 1-55,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/526/items?page=0&size=50,59,0,0
+1797956279208,142,liste articles,200,,read-heavy 1-162,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,122,0,0
+1797956277887,1465,filtre catégorie,200,,read-heavy 1-96,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=354&page=0&size=50,1465,0,0
+1797956277786,1566,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1558,0,0
+1797956277698,1664,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1664,0,0
+1797956277800,1564,liste articles,200,,read-heavy 1-177,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1561,0,0
+1797956279230,135,liste articles,200,,read-heavy 1-200,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,115,0,0
+1797956279267,108,liste articles,200,,read-heavy 1-189,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,90,0,0
+1797956279180,198,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,188,0,0
+1797956277839,1557,liste articles,200,,read-heavy 1-163,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1556,0,0
+1797956279264,138,filtre catégorie,200,,read-heavy 1-30,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=527&page=0&size=50,125,0,0
+1797956279222,185,liste articles,200,,read-heavy 1-173,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,177,0,0
+1797956277839,1569,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1558,0,0
+1797956277051,2365,liste articles,200,,read-heavy 1-7,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2332,0,1
+1797956279304,111,liste articles,200,,read-heavy 1-198,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,104,0,0
+1797956277935,1489,articles d’une catégorie,200,,read-heavy 1-154,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/357/items?page=0&size=50,1472,0,0
+1797956279310,136,filtre catégorie,200,,read-heavy 1-24,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=535&page=0&size=50,125,0,0
+1797956277022,2429,liste catégories,200,,read-heavy 1-13,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2399,0,1
+1797956276787,2669,liste articles,200,,read-heavy 1-3,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2669,0,0
+1797956277060,2398,liste catégories,200,,read-heavy 1-21,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2398,0,1
+1797956279379,82,articles d’une catégorie,200,,read-heavy 1-80,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/546/items?page=0&size=50,74,0,0
+1797956279411,58,liste catégories,200,,read-heavy 1-173,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,48,0,0
+1797956279339,137,liste articles,200,,read-heavy 1-55,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,130,0,0
+1797956277054,2436,liste articles,200,,read-heavy 1-65,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2436,0,0
+1797956277038,2466,liste articles,200,,read-heavy 1-11,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2466,0,0
+1797956277121,2385,liste articles,200,,read-heavy 1-180,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2360,0,3
+1797956277847,1663,liste articles,200,,read-heavy 1-107,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1605,0,0
+1797956277075,2437,liste articles,200,,read-heavy 1-140,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2434,0,0
+1797956278122,1396,filtre catégorie,200,,read-heavy 1-174,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=376&page=0&size=50,1379,0,0
+1797956277133,2392,articles d’une catégorie,200,,read-heavy 1-90,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/261/items?page=0&size=50,2374,0,0
+1797956278117,1414,liste articles,200,,read-heavy 1-145,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1393,0,0
+1797956279366,173,liste articles,200,,read-heavy 1-177,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,138,0,0
+1797956278141,1400,filtre catégorie,200,,read-heavy 1-136,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=383&page=0&size=50,1378,0,0
+1797956276375,3172,articles d’une catégorie,200,,read-heavy 1-49,text,true,,25581,204,200,200,http://127.0.0.1:8093/categories/49/items?page=0&size=50,3127,0,470
+1797956279354,195,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,191,0,0
+1797956279400,154,articles d’une catégorie,200,,read-heavy 1-163,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/547/items?page=0&size=50,133,0,0
+1797956279425,133,liste articles,200,,read-heavy 1-154,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,123,0,0
+1797956279457,113,liste catégories,200,,read-heavy 1-3,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,86,0,0
+1797956276679,2896,articles d’une catégorie,200,,read-heavy 1-57,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/214/items?page=0&size=50,2869,0,0
+1797956277206,2369,articles d’une catégorie,200,,read-heavy 1-27,text,true,,25570,204,200,200,http://127.0.0.1:8093/categories/28/items?page=0&size=50,2341,0,12
+1797956278085,1501,liste articles,200,,read-heavy 1-98,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1483,0,0
+1797956279508,81,filtre catégorie,200,,read-heavy 1-180,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=563&page=0&size=50,64,0,0
+1797956279462,143,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,126,0,0
+1797956277262,2345,filtre catégorie,200,,read-heavy 1-124,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=124&page=0&size=50,2345,0,1
+1797956277192,2420,liste catégories,200,,read-heavy 1-115,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2392,0,0
+1797956279527,149,liste catégories,200,,read-heavy 1-90,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,59,0,0
+1797956278263,1420,filtre catégorie,200,,read-heavy 1-199,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=393&page=0&size=50,1332,0,0
+1797956278310,1383,filtre catégorie,200,,read-heavy 1-144,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=399&page=0&size=50,1374,0,0
+1797956279593,117,articles d’une catégorie,200,,read-heavy 1-98,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/578/items?page=0&size=50,111,0,0
+1797956279511,205,liste articles,200,,read-heavy 1-107,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,180,0,0
+1797956279547,184,liste catégories,200,,read-heavy 1-145,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,184,0,0
+1797956277153,2583,liste articles,200,,read-heavy 1-71,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2556,0,0
+1797956279541,199,articles d’une catégorie,200,,read-heavy 1-177,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/569/items?page=0&size=50,176,0,0
+1797956278218,1527,liste articles,200,,read-heavy 1-159,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1527,0,0
+1797956278270,1479,filtre catégorie,200,,read-heavy 1-169,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=394&page=0&size=50,1475,0,0
+1797956278324,1426,filtre catégorie,200,,read-heavy 1-31,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=401&page=0&size=50,1417,0,0
+1797956277958,1792,filtre catégorie,200,,read-heavy 1-114,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=363&page=0&size=50,1775,0,0
+1797956279555,204,liste articles,200,,read-heavy 1-163,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,186,0,0
+1797956278351,1437,filtre catégorie,200,,read-heavy 1-18,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=407&page=0&size=50,1394,0,0
+1797956276847,2942,liste articles,200,,read-heavy 1-138,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2920,0,0
+1797956279548,244,liste articles,200,,read-heavy 1-49,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,244,0,0
+1797956278403,1406,liste articles,200,,read-heavy 1-101,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1402,0,0
+1797956277252,2574,liste articles,200,,read-heavy 1-51,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2548,0,0
+1797956278250,1587,liste articles,200,,read-heavy 1-10,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1577,0,0
+1797956278307,1535,liste catégories,200,,read-heavy 1-20,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1525,0,0
+1797956279608,239,liste articles,200,,read-heavy 1-124,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,224,0,0
+1797956278334,1515,filtre catégorie,200,,read-heavy 1-161,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=403&page=0&size=50,1489,0,0
+1797956279592,271,liste articles,200,,read-heavy 1-27,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,239,0,0
+1797956278287,1587,liste articles,200,,read-heavy 1-184,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1556,0,0
+1797956277208,2677,filtre catégorie,200,,read-heavy 1-63,text,true,,25712,204,200,200,http://127.0.0.1:8093/items?categoryId=63&page=0&size=50,2656,0,2
+1797956278294,1601,liste articles,200,,read-heavy 1-137,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1601,0,0
+1797956277266,2631,liste articles,200,,read-heavy 1-81,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2595,0,0
+1797956277188,2715,liste articles,200,,read-heavy 1-133,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2690,0,0
+1797956278432,1474,articles d’une catégorie,200,,read-heavy 1-54,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/416/items?page=0&size=50,1474,0,0
+1797956279813,97,liste articles,200,,read-heavy 1-101,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,84,0,0
+1797956278353,1558,filtre catégorie,200,,read-heavy 1-84,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=406&page=0&size=50,1522,0,0
+1797956279850,74,articles d’une catégorie,200,,read-heavy 1-161,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/604/items?page=0&size=50,69,0,0
+1797956276399,3537,liste articles,200,,read-heavy 1-128,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3489,0,453
+1797956276379,3559,liste articles,200,,read-heavy 1-155,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3537,0,466
+1797956279833,105,articles d’une catégorie,200,,read-heavy 1-51,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/600/items?page=0&size=50,89,0,0
+1797956278474,1468,articles d’une catégorie,200,,read-heavy 1-97,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/423/items?page=0&size=50,1448,0,0
+1797956279732,228,liste articles,200,,read-heavy 1-145,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,201,0,0
+1797956277235,2738,liste articles,200,,read-heavy 1-66,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2713,0,0
+1797956278519,1454,liste articles,200,,read-heavy 1-168,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1440,0,0
+1797956278527,1462,liste articles,200,,read-heavy 1-6,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1458,0,0
+1797956279886,110,filtre catégorie,200,,read-heavy 1-63,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=607&page=0&size=50,104,0,0
+1797956279753,253,liste articles,200,,read-heavy 1-114,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,197,0,0
+1797956278448,1559,liste articles,200,,read-heavy 1-191,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1532,0,0
+1797956276412,3601,liste catégories,200,,read-heavy 1-8,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3572,0,424
+1797956279926,99,filtre catégorie,200,,read-heavy 1-161,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=614&page=0&size=50,96,0,0
+1797956278492,1548,filtre catégorie,200,,read-heavy 1-50,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=425&page=0&size=50,1518,0,0
+1797956277180,2864,liste articles,200,,read-heavy 1-28,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2863,0,1
+1797956278521,1523,filtre catégorie,200,,read-heavy 1-152,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=430&page=0&size=50,1492,0,0
+1797956277141,2894,liste articles,200,,read-heavy 1-92,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2893,0,1
+1797956277146,2913,articles d’une catégorie,200,,read-heavy 1-12,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/263/items?page=0&size=50,2848,0,0
+1797956277140,2930,liste articles,200,,read-heavy 1-178,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2911,0,0
+1797956279896,284,articles d’une catégorie,200,,read-heavy 1-137,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/608/items?page=0&size=50,168,0,0
+1797956277312,2886,filtre catégorie,200,,read-heavy 1-78,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=285&page=0&size=50,2881,0,0
+1797956277251,2955,liste articles,200,,read-heavy 1-2,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2802,0,0
+1797956277395,2814,articles d’une catégorie,200,,read-heavy 1-61,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/294/items?page=0&size=50,2814,0,0
+1797956277333,2880,liste articles,200,,read-heavy 1-60,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2880,0,1
+1797956278700,1535,liste catégories,200,,read-heavy 1-147,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1525,0,0
+1797956276390,3847,liste articles,200,,read-heavy 1-135,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3847,0,491
+1797956277293,2948,liste articles,200,,read-heavy 1-143,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2948,0,0
+1797956280060,196,filtre catégorie,200,,read-heavy 1-12,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=632&page=0&size=50,187,0,0
+1797956279998,281,filtre catégorie,200,,read-heavy 1-63,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=623&page=0&size=50,252,0,0
+1797956279993,289,liste articles,200,,read-heavy 1-6,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,254,0,0
+1797956280045,244,filtre catégorie,200,,read-heavy 1-28,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=629&page=0&size=50,218,0,0
+1797956279961,334,liste articles,200,,read-heavy 1-145,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,311,0,0
+1797956277357,2939,filtre catégorie,200,,read-heavy 1-130,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=130&page=0&size=50,2931,0,8
+1797956278726,1571,liste catégories,200,,read-heavy 1-26,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1537,0,0
+1797956278684,1613,filtre catégorie,200,,read-heavy 1-142,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=448&page=0&size=50,1613,0,0
+1797956278615,1683,liste articles,200,,read-heavy 1-195,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1681,0,0
+1797956277287,3019,liste articles,200,,read-heavy 1-23,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3004,0,0
+1797956277245,3162,liste articles,200,,read-heavy 1-119,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3048,0,1
+1797956280008,406,liste articles,200,,read-heavy 1-191,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,406,0,0
+1797956278805,1613,liste articles,200,,read-heavy 1-73,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1611,0,0
+1797956277302,3121,articles d’une catégorie,200,,read-heavy 1-183,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/283/items?page=0&size=50,3009,0,0
+1797956276380,4048,filtre catégorie,200,,read-heavy 1-109,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=109&page=0&size=50,4048,0,533
+1797956277359,3070,articles d’une catégorie,200,,read-heavy 1-9,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/233/items?page=0&size=50,3067,0,0
+1797956277266,3166,liste articles,200,,read-heavy 1-108,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3146,0,12
+1797956277288,3144,articles d’une catégorie,200,,read-heavy 1-69,text,true,,25591,204,200,200,http://127.0.0.1:8093/categories/69/items?page=0&size=50,3137,0,0
+1797956278808,1630,articles d’une catégorie,200,,read-heavy 1-62,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/470/items?page=0&size=50,1630,0,0
+1797956278728,1716,liste articles,200,,read-heavy 1-95,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1675,0,0
+1797956278761,1690,articles d’une catégorie,200,,read-heavy 1-171,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/460/items?page=0&size=50,1690,0,0
+1797956280283,173,articles d’une catégorie,200,,read-heavy 1-6,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/644/items?page=0&size=50,167,0,0
+1797956280184,276,liste articles,200,,read-heavy 1-137,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,259,0,0
+1797956277490,2971,filtre catégorie,200,,read-heavy 1-141,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=309&page=0&size=50,2949,0,0
+1797956278752,1719,liste articles,200,,read-heavy 1-35,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1662,0,0
+1797956280421,52,articles d’une catégorie,200,,read-heavy 1-119,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/652/items?page=0&size=50,51,0,0
+1797956280424,86,liste catégories,200,,read-heavy 1-183,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,86,0,0
+1797956278872,1639,articles d’une catégorie,200,,read-heavy 1-85,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/477/items?page=0&size=50,1625,0,0
+1797956280419,102,liste articles,200,,read-heavy 1-73,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,99,0,0
+1797956280297,228,articles d’une catégorie,200,,read-heavy 1-26,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/648/items?page=0&size=50,204,0,0
+1797956280433,121,articles d’une catégorie,200,,read-heavy 1-108,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/658/items?page=0&size=50,89,0,0
+1797956278845,1709,liste articles,200,,read-heavy 1-111,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1695,0,0
+1797956278762,1795,liste articles,200,,read-heavy 1-33,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1768,0,0
+1797956278881,1679,articles d’une catégorie,200,,read-heavy 1-74,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/481/items?page=0&size=50,1659,0,0
+1797956276981,3586,liste catégories,200,,read-heavy 1-17,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3576,0,1
+1797956280556,28,filtre catégorie,200,,read-heavy 1-108,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=672&page=0&size=50,26,0,0
+1797956280416,173,liste articles,200,,read-heavy 1-191,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,173,0,0
+1797956278823,1772,liste articles,200,,read-heavy 1-122,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1753,0,0
+1797956278892,1708,liste articles,200,,read-heavy 1-196,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1695,0,0
+1797956278934,1671,liste catégories,200,,read-heavy 1-14,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1640,0,0
+1797956278901,1713,filtre catégorie,200,,read-heavy 1-190,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=483&page=0&size=50,1713,0,0
+1797956277546,3079,liste articles,200,,read-heavy 1-39,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3072,0,0
+1797956280296,333,liste articles,200,,read-heavy 1-145,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,312,0,0
+1797956278967,1665,filtre catégorie,200,,read-heavy 1-102,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=495&page=0&size=50,1656,0,0
+1797956277541,3093,liste articles,200,,read-heavy 1-167,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3087,0,0
+1797956280445,190,liste articles,200,,read-heavy 1-95,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,161,0,0
+1797956278879,1756,liste articles,200,,read-heavy 1-182,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1746,0,0
+1797956276994,3643,liste articles,200,,read-heavy 1-79,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3613,0,0
+1797956278919,1718,liste articles,200,,read-heavy 1-186,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1718,0,0
+1797956277506,3132,liste catégories,200,,read-heavy 1-77,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3121,0,0
+1797956280511,146,liste articles,200,,read-heavy 1-183,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,146,0,0
+1797956277481,3182,liste catégories,200,,read-heavy 1-70,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3172,0,0
+1797956278987,1672,liste catégories,200,,read-heavy 1-22,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1669,0,0
+1797956277508,3170,liste articles,200,,read-heavy 1-32,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3167,0,0
+1797956280644,37,articles d’une catégorie,200,,read-heavy 1-145,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/684/items?page=0&size=50,35,0,0
+1797956277531,3155,liste articles,200,,read-heavy 1-192,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3139,0,0
+1797956279005,1684,articles d’une catégorie,200,,read-heavy 1-58,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/501/items?page=0&size=50,1676,0,0
+1797956280586,110,liste articles,200,,read-heavy 1-108,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,96,0,0
+1797956277455,3256,filtre catégorie,200,,read-heavy 1-82,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=303&page=0&size=50,3235,0,0
+1797956279033,1680,filtre catégorie,200,,read-heavy 1-123,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=504&page=0&size=50,1674,0,0
+1797956276992,3727,liste articles,200,,read-heavy 1-64,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3721,0,0
+1797956277705,3017,liste articles,200,,read-heavy 1-134,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3017,0,0
+1797956277656,3072,articles d’une catégorie,200,,read-heavy 1-127,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/323/items?page=0&size=50,3065,0,0
+1797956279184,1551,articles d’une catégorie,200,,read-heavy 1-197,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/516/items?page=0&size=50,1548,0,0
+1797956277468,3267,filtre catégorie,200,,read-heavy 1-121,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=305&page=0&size=50,3257,0,0
+1797956278977,1764,liste articles,200,,read-heavy 1-170,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1735,0,0
+1797956277711,3049,articles d’une catégorie,200,,read-heavy 1-187,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/334/items?page=0&size=50,3006,0,0
+1797956280633,134,liste articles,200,,read-heavy 1-102,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,117,0,0
+1797956277490,3282,liste articles,200,,read-heavy 1-76,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3282,0,0
+1797956277706,3080,liste articles,200,,read-heavy 1-34,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3046,0,0
+1797956279229,1565,liste articles,200,,read-heavy 1-188,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1559,0,0
+1797956280682,127,articles d’une catégorie,200,,read-heavy 1-145,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/696/items?page=0&size=50,95,0,0
+1797956280680,130,liste articles,200,,read-heavy 1-32,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,119,0,0
+1797956277671,3147,liste articles,200,,read-heavy 1-139,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3130,0,0
+1797956280730,94,filtre catégorie,200,,read-heavy 1-127,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=704&page=0&size=50,78,0,0
+1797956277719,3105,liste articles,200,,read-heavy 1-126,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3089,0,0
+1797956277824,3002,filtre catégorie,200,,read-heavy 1-29,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=346&page=0&size=50,2996,0,0
+1797956277774,3058,liste articles,200,,read-heavy 1-120,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3045,0,0
+1797956277719,3181,liste articles,200,,read-heavy 1-43,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3107,0,0
+1797956279307,1615,liste catégories,200,,read-heavy 1-25,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1614,0,0
+1797956277760,3171,liste articles,200,,read-heavy 1-4,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3141,0,0
+1797956279312,1626,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1626,0,0
+1797956276994,3954,liste articles,200,,read-heavy 1-166,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3938,0,1
+1797956279310,1651,filtre catégorie,200,,read-heavy 1-112,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=529&page=0&size=50,1632,0,0
+1797956280939,31,filtre catégorie,200,,read-heavy 1-103,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=723&page=0&size=50,28,0,0
+1797956276719,4252,liste articles,200,,read-heavy 1-160,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4211,0,0
+1797956280720,256,liste articles,200,,read-heavy 1-64,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,220,0,0
+1797956280827,151,liste articles,200,,read-heavy 1-126,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,142,0,0
+1797956279200,1787,liste articles,200,,read-heavy 1-41,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1750,0,0
+1797956280697,292,liste articles,200,,read-heavy 1-108,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,292,0,0
+1797956277866,3126,liste articles,200,,read-heavy 1-19,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3126,0,0
+1797956280833,160,filtre catégorie,200,,read-heavy 1-120,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=719&page=0&size=50,160,0,0
+1797956277849,3148,liste articles,200,,read-heavy 1-91,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3127,0,0
+1797956277827,3176,liste articles,200,,read-heavy 1-75,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3121,0,0
+1797956280773,231,liste articles,200,,read-heavy 1-76,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,214,0,0
+1797956279311,1694,articles d’une catégorie,200,,read-heavy 1-179,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/536/items?page=0&size=50,1662,0,0
+1797956279285,1729,liste articles,200,,read-heavy 1-86,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1667,0,0
+1797956277977,3039,articles d’une catégorie,200,,read-heavy 1-132,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/365/items?page=0&size=50,3017,0,0
+1797956278124,2899,liste catégories,200,,read-heavy 1-116,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2882,0,0
+1797956277950,3079,filtre catégorie,200,,read-heavy 1-146,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=360&page=0&size=50,3065,0,0
+1797956279306,1729,liste articles,200,,read-heavy 1-175,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1728,0,0
+1797956280972,74,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,70,0,0
+1797956277126,3934,liste articles,200,,read-heavy 1-93,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3896,0,5
+1797956278144,2936,filtre catégorie,200,,read-heavy 1-157,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=384&page=0&size=50,2922,0,0
+1797956278083,2999,liste articles,200,,read-heavy 1-42,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2995,0,0
+1797956280979,107,liste articles,200,,read-heavy 1-126,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,107,0,0
+1797956278120,2975,articles d’une catégorie,200,,read-heavy 1-100,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/375/items?page=0&size=50,2962,0,0
+1797956279364,1736,filtre catégorie,200,,read-heavy 1-67,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=542&page=0&size=50,1725,0,0
+1797956279366,1750,liste articles,200,,read-heavy 1-200,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1736,0,0
+1797956278237,2883,liste articles,200,,read-heavy 1-46,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2882,0,0
+1797956279377,1745,liste articles,200,,read-heavy 1-189,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1745,0,0
+1797956280972,158,liste articles,200,,read-heavy 1-160,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,146,0,0
+1797956280998,132,articles d’une catégorie,200,,read-heavy 1-120,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/733/items?page=0&size=50,109,0,0
+1797956279417,1722,liste articles,200,,read-heavy 1-7,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1712,0,0
+1797956281002,144,liste catégories,200,,read-heavy 1-108,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,116,0,0
+1797956279478,1671,articles d’une catégorie,200,,read-heavy 1-55,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/560/items?page=0&size=50,1652,0,0
+1797956279448,1711,liste articles,200,,read-heavy 1-24,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1689,0,0
+1797956281006,154,liste articles,200,,read-heavy 1-179,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,125,0,0
+1797956280977,183,liste articles,200,,read-heavy 1-64,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,162,0,0
+1797956277209,3962,filtre catégorie,200,,read-heavy 1-89,text,true,,25725,204,200,200,http://127.0.0.1:8093/items?categoryId=89&page=0&size=50,3942,0,4
+1797956278117,3073,filtre catégorie,200,,read-heavy 1-172,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=367&page=0&size=50,3069,0,0
+1797956281048,147,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,142,0,0
+1797956278336,2863,liste articles,200,,read-heavy 1-165,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2860,0,0
+1797956281085,115,liste articles,200,,read-heavy 1-42,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,103,0,0
+1797956279505,1689,liste articles,200,,read-heavy 1-11,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1689,0,0
+1797956279559,1662,liste catégories,200,,read-heavy 1-154,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1636,0,0
+1797956278234,2989,liste articles,200,,read-heavy 1-181,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2979,0,0
+1797956281160,63,filtre catégorie,200,,read-heavy 1-24,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=758&page=0&size=50,63,0,0
+1797956279542,1697,liste articles,200,,read-heavy 1-136,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1664,0,0
+1797956278319,2925,articles d’une catégorie,200,,read-heavy 1-153,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/400/items?page=0&size=50,2875,0,0
+1797956279524,1723,liste articles,200,,read-heavy 1-174,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1704,0,0
+1797956281101,154,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,140,0,0
+1797956281150,105,filtre catégorie,200,,read-heavy 1-55,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=757&page=0&size=50,80,0,0
+1797956278139,3131,liste articles,200,,read-heavy 1-1,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3131,0,0
+1797956278337,2968,liste articles,200,,read-heavy 1-148,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2968,0,0
+1797956279550,1756,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1705,0,0
+1797956279746,1561,liste catégories,200,,read-heavy 1-159,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1561,0,0
+1797956279741,1568,articles d’une catégorie,200,,read-heavy 1-177,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/590/items?page=0&size=50,1568,0,0
+1797956281174,140,liste articles,200,,read-heavy 1-179,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,140,0,0
+1797956281201,115,articles d’une catégorie,200,,read-heavy 1-11,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/766/items?page=0&size=50,73,0,0
+1797956281226,92,filtre catégorie,200,,read-heavy 1-181,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=768&page=0&size=50,89,0,0
+1797956279711,1684,liste catégories,200,,read-heavy 1-98,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1595,0,0
+1797956279607,1795,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1712,0,0
+1797956279729,1673,filtre catégorie,200,,read-heavy 1-107,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=587&page=0&size=50,1578,0,0
+1797956277251,4151,liste articles,200,,read-heavy 1-5,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4019,0,0
+1797956281193,214,liste articles,200,,read-heavy 1-172,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,208,0,0
+1797956278387,3032,liste articles,200,,read-heavy 1-113,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3013,0,0
+1797956279790,1654,liste articles,200,,read-heavy 1-18,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1654,0,0
+1797956279697,1749,liste articles,200,,read-heavy 1-144,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1739,0,0
+1797956277140,4317,liste articles,200,,read-heavy 1-185,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4288,0,1
+1797956279751,1717,filtre catégorie,200,,read-heavy 1-31,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=593&page=0&size=50,1677,0,0
+1797956281322,154,articles d’une catégorie,200,,read-heavy 1-179,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/780/items?page=0&size=50,148,0,0
+1797956278376,3103,liste articles,200,,read-heavy 1-129,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3057,0,0
+1797956279794,1695,filtre catégorie,200,,read-heavy 1-49,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=598&page=0&size=50,1682,0,0
+1797956281241,255,liste articles,200,,read-heavy 1-136,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,233,0,0
+1797956279590,1915,liste articles,200,,read-heavy 1-180,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1868,0,0
+1797956278469,3039,articles d’une catégorie,200,,read-heavy 1-68,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/422/items?page=0&size=50,3023,0,0
+1797956281257,253,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,253,0,0
+1797956278474,3037,liste articles,200,,read-heavy 1-83,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3030,0,0
+1797956281307,207,liste articles,200,,read-heavy 1-38,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,179,0,0
+1797956278538,2991,articles d’une catégorie,200,,read-heavy 1-125,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/433/items?page=0&size=50,2973,0,0
+1797956278414,3124,filtre catégorie,200,,read-heavy 1-117,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=415&page=0&size=50,3093,0,0
+1797956279875,1671,liste articles,200,,read-heavy 1-184,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1658,0,0
+1797956281308,241,filtre catégorie,200,,read-heavy 1-159,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=778&page=0&size=50,232,0,0
+1797956279790,1761,liste articles,200,,read-heavy 1-138,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1749,0,0
+1797956281317,245,liste articles,200,,read-heavy 1-11,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,228,0,0
+1797956279870,1713,liste articles,200,,read-heavy 1-27,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1713,0,0
+1797956281506,83,articles d’une catégorie,200,,read-heavy 1-180,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/797/items?page=0&size=50,67,0,0
+1797956278562,3041,filtre catégorie,200,,read-heavy 1-53,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=436&page=0&size=50,3032,0,0
+1797956278578,3029,filtre catégorie,200,,read-heavy 1-59,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=438&page=0&size=50,3010,0,0
+1797956281512,95,filtre catégorie,200,,read-heavy 1-83,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=800&page=0&size=50,77,0,0
+1797956279938,1671,articles d’une catégorie,200,,read-heavy 1-128,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/615/items?page=0&size=50,1662,0,0
+1797956281445,173,articles d’une catégorie,200,,read-heavy 1-18,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/789/items?page=0&size=50,165,0,0
+1797956279951,1669,articles d’une catégorie,200,,read-heavy 1-97,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/618/items?page=0&size=50,1633,0,0
+1797956280026,1599,articles d’une catégorie,200,,read-heavy 1-161,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/627/items?page=0&size=50,1573,0,0
+1797956281477,162,liste articles,200,,read-heavy 1-179,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,140,0,0
+1797956278610,3031,filtre catégorie,200,,read-heavy 1-94,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=443&page=0&size=50,3017,0,0
+1797956281447,197,liste articles,200,,read-heavy 1-144,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,167,0,0
+1797956278551,3101,liste articles,200,,read-heavy 1-158,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3067,0,0
+1797956281408,247,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,247,0,0
+1797956280014,1648,articles d’une catégorie,200,,read-heavy 1-8,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/626/items?page=0&size=50,1608,0,0
+1797956279940,1730,liste articles,200,,read-heavy 1-155,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1703,0,0
+1797956281509,162,liste articles,200,,read-heavy 1-68,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,147,0,0
+1797956281608,63,articles d’une catégorie,200,,read-heavy 1-59,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/811/items?page=0&size=50,56,0,0
+1797956281604,94,liste articles,200,,read-heavy 1-53,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,82,0,0
+1797956276391,5310,liste articles,200,,read-heavy 1-176,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,5291,0,524
+1797956280072,1639,articles d’une catégorie,200,,read-heavy 1-178,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/633/items?page=0&size=50,1610,0,0
+1797956281597,117,filtre catégorie,200,,read-heavy 1-27,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=808&page=0&size=50,107,0,0
+1797956280045,1666,articles d’une catégorie,200,,read-heavy 1-152,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/630/items?page=0&size=50,1657,0,0
+1797956278694,3042,liste articles,200,,read-heavy 1-44,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3019,0,0
+1797956280051,1694,liste articles,200,,read-heavy 1-92,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1683,0,0
+1797956278692,3055,liste articles,200,,read-heavy 1-149,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3055,0,0
+1797956281621,127,filtre catégorie,200,,read-heavy 1-97,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=815&page=0&size=50,110,0,0
+1797956280223,1529,liste articles,200,,read-heavy 1-60,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1528,0,0
+1797956278670,3084,liste articles,200,,read-heavy 1-56,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3053,0,0
+1797956280258,1504,liste catégories,200,,read-heavy 1-12,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1503,0,0
+1797956281640,129,liste articles,200,,read-heavy 1-179,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,114,0,0
+1797956280200,1573,liste articles,200,,read-heavy 1-78,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1573,0,0
+1797956280208,1562,liste articles,200,,read-heavy 1-2,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1550,0,0
+1797956281699,87,liste articles,200,,read-heavy 1-53,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,78,0,0
+1797956281705,81,liste articles,200,,read-heavy 1-176,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,80,0,0
+1797956281664,129,articles d’une catégorie,200,,read-heavy 1-8,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/822/items?page=0&size=50,120,0,0
+1797956281656,152,liste articles,200,,read-heavy 1-80,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,147,0,0
+1797956278781,3033,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3025,0,0
+1797956278833,2984,liste articles,200,,read-heavy 1-47,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2973,0,0
+1797956281787,35,filtre catégorie,200,,read-heavy 1-176,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=842&page=0&size=50,32,0,0
+1797956281712,167,filtre catégorie,200,,read-heavy 1-178,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=828&page=0&size=50,105,0,0
+1797956278817,3094,filtre catégorie,200,,read-heavy 1-104,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=465&page=0&size=50,2994,0,0
+1797956278874,3043,liste catégories,200,,read-heavy 1-40,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3034,0,0
+1797956280433,1484,articles d’une catégorie,200,,read-heavy 1-69,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/659/items?page=0&size=50,1379,0,0
+1797956278804,3115,filtre catégorie,200,,read-heavy 1-72,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=467&page=0&size=50,3003,0,0
+1797956280475,1443,articles d’une catégorie,200,,read-heavy 1-119,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/667/items?page=0&size=50,1442,0,0
+1797956280311,1614,liste catégories,200,,read-heavy 1-23,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1600,0,0
+1797956278799,3134,liste articles,200,,read-heavy 1-37,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3110,0,0
+1797956281748,185,articles d’une catégorie,200,,read-heavy 1-149,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/833/items?page=0&size=50,171,0,0
+1797956278878,3061,articles d’une catégorie,200,,read-heavy 1-105,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/478/items?page=0&size=50,3046,0,0
+1797956280439,1504,liste articles,200,,read-heavy 1-62,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1503,0,0
+1797956280513,1440,filtre catégorie,200,,read-heavy 1-85,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=669&page=0&size=50,1438,0,0
+1797956280462,1498,liste articles,200,,read-heavy 1-6,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1497,0,0
+1797956281715,251,liste articles,200,,read-heavy 1-27,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,213,0,0
+1797956281737,241,liste articles,200,,read-heavy 1-44,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,222,0,0
+1797956278845,3218,liste articles,200,,read-heavy 1-45,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3117,0,0
+1797956281912,152,liste articles,200,,read-heavy 1-104,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,151,0,0
+1797956281758,314,liste articles,200,,read-heavy 1-60,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,215,0,0
+1797956281918,156,liste articles,200,,read-heavy 1-69,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,155,0,0
+1797956280430,1649,filtre catégorie,200,,read-heavy 1-9,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=657&page=0&size=50,1545,0,0
+1797956280564,1515,articles d’une catégorie,200,,read-heavy 1-111,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/673/items?page=0&size=50,1414,0,0
+1797956280593,1493,filtre catégorie,200,,read-heavy 1-191,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=678&page=0&size=50,1493,0,0
+1797956280472,1622,filtre catégorie,200,,read-heavy 1-35,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=666&page=0&size=50,1600,0,0
+1797956277444,4654,articles d’une catégorie,200,,read-heavy 1-151,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/302/items?page=0&size=50,4633,0,0
+1797956280527,1573,liste articles,200,,read-heavy 1-26,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1555,0,0
+1797956281934,169,articles d’une catégorie,200,,read-heavy 1-149,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/855/items?page=0&size=50,144,0,0
+1797956280620,1503,articles d’une catégorie,200,,read-heavy 1-190,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/682/items?page=0&size=50,1503,0,0
+1797956280635,1491,liste articles,200,,read-heavy 1-95,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1488,0,0
+1797956280561,1574,liste articles,200,,read-heavy 1-74,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1559,0,0
+1797956280462,1674,articles d’une catégorie,200,,read-heavy 1-141,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/665/items?page=0&size=50,1658,0,0
+1797956282099,39,liste catégories,200,,read-heavy 1-151,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,35,0,0
+1797956280638,1503,filtre catégorie,200,,read-heavy 1-77,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=691&page=0&size=50,1466,0,0
+1797956280606,1538,liste catégories,200,,read-heavy 1-14,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1538,0,0
+1797956282075,69,articles d’une catégorie,200,,read-heavy 1-69,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/866/items?page=0&size=50,62,0,0
+1797956280661,1497,articles d’une catégorie,200,,read-heavy 1-183,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/692/items?page=0&size=50,1489,0,0
+1797956281822,336,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,277,0,0
+1797956281979,186,liste articles,200,,read-heavy 1-44,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,168,0,0
+1797956280665,1508,articles d’une catégorie,200,,read-heavy 1-70,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/693/items?page=0&size=50,1499,0,0
+1797956281967,214,articles d’une catégorie,200,,read-heavy 1-27,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/861/items?page=0&size=50,214,0,0
+1797956282142,45,liste catégories,200,,read-heavy 1-77,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,45,0,0
+1797956281934,265,liste articles,200,,read-heavy 1-37,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,247,0,0
+1797956282080,121,liste articles,200,,read-heavy 1-9,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,121,0,0
+1797956281823,379,liste articles,200,,read-heavy 1-176,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,318,0,0
+1797956282127,79,liste articles,200,,read-heavy 1-95,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,79,0,0
+1797956279049,3157,liste articles,200,,read-heavy 1-87,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3134,0,0
+1797956282136,71,liste catégories,200,,read-heavy 1-74,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,71,0,0
+1797956282080,139,liste articles,200,,read-heavy 1-111,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,128,0,0
+1797956279190,3030,articles d’une catégorie,200,,read-heavy 1-118,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/517/items?page=0&size=50,3013,0,0
+1797956282095,127,liste catégories,200,,read-heavy 1-35,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,121,0,0
+1797956282188,45,liste catégories,200,,read-heavy 1-77,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,45,0,0
+1797956282174,66,articles d’une catégorie,200,,read-heavy 1-70,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/885/items?page=0&size=50,50,0,0
+1797956279234,3009,liste catégories,200,,read-heavy 1-52,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2989,0,0
+1797956280736,1512,filtre catégorie,200,,read-heavy 1-121,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=706&page=0&size=50,1506,0,0
+1797956282173,78,articles d’une catégorie,200,,read-heavy 1-15,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/883/items?page=0&size=50,53,0,0
+1797956280714,1544,articles d’une catégorie,200,,read-heavy 1-123,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/701/items?page=0&size=50,1516,0,0
+1797956280736,1524,liste articles,200,,read-heavy 1-197,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1503,0,0
+1797956280768,1507,liste articles,200,,read-heavy 1-102,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1502,0,0
+1797956282200,80,filtre catégorie,200,,read-heavy 1-37,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=888&page=0&size=50,75,0,0
+1797956279195,3092,articles d’une catégorie,200,,read-heavy 1-88,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/519/items?page=0&size=50,3052,0,0
+1797956280712,1586,filtre catégorie,200,,read-heavy 1-82,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=700&page=0&size=50,1585,0,0
+1797956280811,1495,filtre catégorie,200,,read-heavy 1-145,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=713&page=0&size=50,1484,0,0
+1797956279279,3033,liste articles,200,,read-heavy 1-36,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3016,0,0
+1797956282202,112,articles d’une catégorie,200,,read-heavy 1-176,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/890/items?page=0&size=50,112,0,0
+1797956282064,266,liste articles,200,,read-heavy 1-45,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,261,0,0
+1797956279353,2983,articles d’une catégorie,200,,read-heavy 1-96,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/540/items?page=0&size=50,2978,0,0
+1797956282222,115,liste articles,200,,read-heavy 1-35,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,108,0,0
+1797956280923,1417,liste articles,200,,read-heavy 1-25,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1399,0,0
+1797956282182,162,liste articles,200,,read-heavy 1-27,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,161,0,0
+1797956280826,1522,filtre catégorie,200,,read-heavy 1-127,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=716&page=0&size=50,1506,0,0
+1797956279352,2999,articles d’une catégorie,200,,read-heavy 1-162,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/539/items?page=0&size=50,2979,0,0
+1797956280933,1420,filtre catégorie,200,,read-heavy 1-4,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=722&page=0&size=50,1415,0,0
+1797956282244,183,liste articles,200,,read-heavy 1-52,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,178,0,0
+1797956282137,299,liste articles,200,,read-heavy 1-141,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,288,0,0
+1797956282252,195,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,195,0,0
+1797956279471,2991,liste articles,200,,read-heavy 1-173,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2991,0,0
+1797956282202,267,liste articles,200,,read-heavy 1-9,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,153,0,0
+1797956282221,249,liste articles,200,,read-heavy 1-118,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,246,0,0
+1797956280950,1523,articles d’une catégorie,200,,read-heavy 1-166,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/724/items?page=0&size=50,1507,0,0
+1797956279416,3063,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3028,0,0
+1797956279404,3078,liste articles,200,,read-heavy 1-30,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3064,0,0
+1797956280962,1521,liste articles,200,,read-heavy 1-112,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1495,0,0
+1797956279421,3111,filtre catégorie,200,,read-heavy 1-198,text,true,,25687,205,200,200,http://127.0.0.1:8093/items?categoryId=552&page=0&size=50,3051,0,0
+1797956279459,3074,liste catégories,200,,read-heavy 1-21,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,3045,0,0
+1797956282341,196,filtre catégorie,200,,read-heavy 1-25,text,true,,25726,205,200,200,http://127.0.0.1:8093/items?categoryId=914&page=0&size=50,166,0,0
+1797956281007,1550,filtre catégorie,200,,read-heavy 1-91,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=734&page=0&size=50,1542,0,0
+1797956279453,3106,articles d’une catégorie,200,,read-heavy 1-13,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/555/items?page=0&size=50,3050,0,0
+1797956281036,1527,articles d’une catégorie,200,,read-heavy 1-175,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/742/items?page=0&size=50,1527,0,0
+1797956281030,1534,liste articles,200,,read-heavy 1-146,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1527,0,0
+1797956282448,133,filtre catégorie,200,,read-heavy 1-15,text,true,,25721,205,200,200,http://127.0.0.1:8093/items?categoryId=921&page=0&size=50,133,0,0
+1797956282354,233,liste articles,200,,read-heavy 1-4,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,222,0,0
+1797956282338,251,liste articles,200,,read-heavy 1-35,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,213,0,0
+1797956281122,1476,liste catégories,200,,read-heavy 1-46,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,1476,0,0
+1797956278134,4471,liste articles,200,,read-heavy 1-48,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4448,0,0
+1797956282437,174,articles d’une catégorie,200,,read-heavy 1-141,text,true,,25599,205,200,200,http://127.0.0.1:8093/categories/920/items?page=0&size=50,174,0,0
+1797956281024,1589,liste articles,200,,read-heavy 1-116,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1582,0,0
+1797956282464,153,liste catégories,200,,read-heavy 1-173,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,153,0,0
+1797956282338,280,liste articles,200,,read-heavy 1-96,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,264,0,0
+1797956281087,1541,liste articles,200,,read-heavy 1-126,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1528,0,0
+1797956281096,1538,filtre catégorie,200,,read-heavy 1-100,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=748&page=0&size=50,1521,0,0
+1797956279491,3143,liste articles,200,,read-heavy 1-65,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3143,0,0
+1797956282483,156,filtre catégorie,200,,read-heavy 1-30,text,true,,25718,205,200,200,http://127.0.0.1:8093/items?categoryId=927&page=0&size=50,119,0,0
+1797956278252,4391,liste articles,200,,read-heavy 1-156,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4389,0,0
+1797956282480,178,liste articles,200,,read-heavy 1-99,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,150,0,0
+1797956282565,93,articles d’une catégorie,200,,read-heavy 1-146,text,true,,25590,205,200,200,http://127.0.0.1:8093/categories/935/items?page=0&size=50,93,0,0
+1797956281117,1552,liste articles,200,,read-heavy 1-200,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1551,0,0
+1797956282538,132,filtre catégorie,200,,read-heavy 1-25,text,true,,25716,205,200,200,http://127.0.0.1:8093/items?categoryId=931&page=0&size=50,100,0,0
+1797956281201,1481,filtre catégorie,200,,read-heavy 1-42,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=765&page=0&size=50,1475,0,0
+1797956279686,3012,liste catégories,200,,read-heavy 1-90,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,2987,0,0
+1797956281200,1499,filtre catégorie,200,,read-heavy 1-165,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=764&page=0&size=50,1483,0,0
+1797956282606,99,liste articles,200,,read-heavy 1-48,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,93,0,0
+1797956279572,3139,filtre catégorie,200,,read-heavy 1-3,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=575&page=0&size=50,3139,0,0
+1797956282582,140,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,136,0,0
+1797956281132,1597,liste articles,200,,read-heavy 1-120,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1587,0,0
+1797956282560,172,liste articles,200,,read-heavy 1-13,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,171,0,0
+1797956279577,3164,filtre catégorie,200,,read-heavy 1-57,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=577&page=0&size=50,3104,0,0
+1797956281230,1512,articles d’une catégorie,200,,read-heavy 1-24,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/769/items?page=0&size=50,1501,0,0
+1797956281172,1578,liste articles,200,,read-heavy 1-89,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1550,0,0
+1797956281148,1617,liste articles,200,,read-heavy 1-108,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1591,0,0
+1797956282671,102,articles d’une catégorie,200,,read-heavy 1-25,text,true,,25531,205,200,200,http://127.0.0.1:8093/categories/953/items?page=0&size=50,83,0,0
+1797956279761,3020,articles d’une catégorie,200,,read-heavy 1-163,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/595/items?page=0&size=50,2991,0,0
+1797956282700,83,liste articles,200,,read-heavy 1-165,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,73,0,0
+1797956279737,3050,liste articles,200,,read-heavy 1-71,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3021,0,0
+1797956281196,1601,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1589,0,0
+1797956279614,3194,liste articles,200,,read-heavy 1-115,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3166,0,0
+1797956279838,2970,liste articles,200,,read-heavy 1-10,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2970,0,0
+1797956281255,1555,filtre catégorie,200,,read-heavy 1-174,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=772&page=0&size=50,1514,0,0
+1797956282733,77,articles d’une catégorie,200,,read-heavy 1-13,text,true,,25577,205,200,200,http://127.0.0.1:8093/categories/961/items?page=0&size=50,51,0,0
+1797956282640,178,liste articles,200,,read-heavy 1-100,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,155,0,0
+1797956282726,96,liste articles,200,,read-heavy 1-15,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,96,0,0
+1797956279843,2979,liste articles,200,,read-heavy 1-20,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2959,0,0
+1797956282683,166,filtre catégorie,200,,read-heavy 1-42,text,true,,25656,205,200,200,http://127.0.0.1:8093/items?categoryId=954&page=0&size=50,135,0,0
+1797956281273,1587,liste articles,200,,read-heavy 1-1,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1560,0,0
+1797956279751,3111,liste articles,200,,read-heavy 1-169,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3093,0,0
+1797956282782,89,liste articles,200,,read-heavy 1-163,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,81,0,0
+1797956281310,1575,articles d’une catégorie,200,,read-heavy 1-177,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/779/items?page=0&size=50,1553,0,0
+1797956282742,144,filtre catégorie,200,,read-heavy 1-57,text,true,,25702,205,200,200,http://127.0.0.1:8093/items?categoryId=962&page=0&size=50,115,0,0
+1797956281397,1491,liste articles,200,,read-heavy 1-98,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1457,0,0
+1797956281458,1440,articles d’une catégorie,200,,read-heavy 1-185,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/791/items?page=0&size=50,1431,0,0
+1797956281409,1501,liste articles,200,,read-heavy 1-172,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1483,0,0
+1797956282784,131,liste articles,200,,read-heavy 1-108,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,106,0,0
+1797956281403,1520,liste articles,200,,read-heavy 1-107,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1494,0,0
+1797956279908,3018,articles d’une catégorie,200,,read-heavy 1-54,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/611/items?page=0&size=50,2982,0,0
+1797956279975,2964,filtre catégorie,200,,read-heavy 1-168,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=620&page=0&size=50,2964,0,0
+1797956282811,137,filtre catégorie,200,,read-heavy 1-174,text,true,,25696,205,200,200,http://127.0.0.1:8093/items?categoryId=974&page=0&size=50,98,0,0
+1797956282774,176,liste catégories,200,,read-heavy 1-25,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,138,0,0
+1797956282819,132,filtre catégorie,200,,read-heavy 1-100,text,true,,25694,205,200,200,http://127.0.0.1:8093/items?categoryId=975&page=0&size=50,110,0,0
+1797956279904,3054,liste articles,200,,read-heavy 1-133,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3006,0,0
+1797956282871,92,articles d’une catégorie,200,,read-heavy 1-169,text,true,,25569,205,200,200,http://127.0.0.1:8093/categories/980/items?page=0&size=50,72,0,0
+1797956277685,5295,liste articles,500,,read-heavy 1-16,text,false,,339,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,5288,0,0
+1797956279912,3069,filtre catégorie,200,,read-heavy 1-84,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=613&page=0&size=50,3064,0,0
+1797956282802,182,liste articles,200,,read-heavy 1-103,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,160,0,0
+1797956281552,1432,articles d’une catégorie,200,,read-heavy 1-138,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/806/items?page=0&size=50,1426,0,0
+1797956281481,1506,liste articles,200,,read-heavy 1-129,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1493,0,0
+1797956277901,5085,liste articles,500,,read-heavy 1-164,text,false,,339,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,5085,0,0
+1797956281511,1486,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1468,0,0
+1797956282809,196,liste articles,200,,read-heavy 1-115,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,186,0,0
+1797956282985,31,filtre catégorie,200,,read-heavy 1-138,text,true,,25682,205,200,200,http://127.0.0.1:8093/items?categoryId=999&page=0&size=50,28,0,0
+1797956282951,74,articles d’une catégorie,200,,read-heavy 1-25,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/992/items?page=0&size=50,60,0,0
+1797956281531,1514,liste articles,200,,read-heavy 1-125,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1511,0,0
+1797956282887,159,liste catégories,200,,read-heavy 1-57,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,159,0,0
+1797956281559,1488,liste articles,200,,read-heavy 1-159,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1482,0,0
+1797956282964,94,articles d’une catégorie,200,,read-heavy 1-169,text,true,,25560,205,200,200,http://127.0.0.1:8093/categories/995/items?page=0&size=50,76,0,0
+1797956282927,132,liste catégories,200,,read-heavy 1-107,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,93,0,0
+1797956282872,202,liste articles,200,,read-heavy 1-163,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,202,0,0
+1797956281547,1530,liste articles,200,,read-heavy 1-184,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1513,0,0
+1797956282940,147,articles d’une catégorie,200,,read-heavy 1-168,text,true,,25564,205,200,200,http://127.0.0.1:8093/categories/990/items?page=0&size=50,102,0,0
+1797956281595,1498,liste articles,200,,read-heavy 1-180,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1464,0,0
+1797956282994,111,liste articles,200,,read-heavy 1-164,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,109,0,11
+1797956278736,4374,liste articles,200,,read-heavy 1-106,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,4364,0,0
+1797956280056,3081,liste articles,200,,read-heavy 1-50,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3021,0,0
+1797956281644,1494,filtre catégorie,200,,read-heavy 1-94,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=818&page=0&size=50,1461,0,0
+1797956280009,3142,liste articles,200,,read-heavy 1-114,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3126,0,0
+1797956280238,2913,liste articles,200,,read-heavy 1-147,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2885,0,0
+1797956283003,155,liste articles,200,,read-heavy 1-67,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,155,0,0
+1797956280216,2955,liste articles,200,,read-heavy 1-61,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2923,0,0
+1797956281619,1559,filtre catégorie,200,,read-heavy 1-18,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=814&page=0&size=50,1527,0,0
+1797956283106,73,liste articles,200,,read-heavy 1-164,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,66,0,0
+1797956283047,156,liste articles,200,,read-heavy 1-57,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,143,0,0
+1797956280290,2922,filtre catégorie,200,,read-heavy 1-28,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=645&page=0&size=50,2908,0,0
+1797956280298,2905,liste articles,200,,read-heavy 1-142,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2882,0,0
+1797956283138,79,liste catégories,200,,read-heavy 1-50,text,true,,22382,195,200,200,http://127.0.0.1:8093/categories?page=0&size=50,59,0,0
+1797956283059,133,filtre catégorie,200,,read-heavy 1-169,text,true,,25699,206,200,200,http://127.0.0.1:8093/items?categoryId=1009&page=0&size=50,115,0,0
+1797956283111,76,liste articles,200,,read-heavy 1-106,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,73,0,0
+1797956281672,1538,liste articles,200,,read-heavy 1-59,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1512,0,0
+1797956283152,75,articles d’une catégorie,200,,read-heavy 1-147,text,true,,25581,206,200,200,http://127.0.0.1:8093/categories/1020/items?page=0&size=50,71,0,0
+1797956281787,1442,articles d’une catégorie,200,,read-heavy 1-53,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/841/items?page=0&size=50,1442,0,0
+1797956280238,2972,liste articles,200,,read-heavy 1-135,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2952,0,0
+1797956280281,2935,liste articles,200,,read-heavy 1-63,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,2917,0,0
+1797956283047,215,liste articles,200,,read-heavy 1-159,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,176,0,0
+1797956281769,1500,liste articles,200,,read-heavy 1-12,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1500,0,0
+1797956280562,2724,filtre catégorie,200,,read-heavy 1-33,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=674&page=0&size=50,2724,0,0
+1797956280568,2732,filtre catégorie,200,,read-heavy 1-17,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=676&page=0&size=50,2732,0,0
+1797956280299,3107,liste articles,200,,read-heavy 1-195,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,3006,0,0
+1797956281809,1610,articles d’une catégorie,200,,read-heavy 1-80,text,true,,25613,205,200,200,http://127.0.0.1:8093/categories/844/items?page=0&size=50,1610,0,0
+1797956281944,1475,liste articles,200,,read-heavy 1-62,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1471,0,0
+1797956281880,1543,liste articles,200,,read-heavy 1-178,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1440,0,0
+1797956283172,256,filtre catégorie,200,,read-heavy 1-61,text,true,,25706,206,200,200,http://127.0.0.1:8093/items?categoryId=1022&page=0&size=50,113,0,0
+1797956281926,1504,articles d’une catégorie,200,,read-heavy 1-23,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/854/items?page=0&size=50,1493,0,0
+1797956281746,1684,liste articles,200,,read-heavy 1-92,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1539,0,0
+1797956281755,1691,liste articles,200,,read-heavy 1-56,text,true,,25124,190,200,200,http://127.0.0.1:8093/items?page=0&size=50,1550,0,0
+1797956280438,3014,articles d’une catégorie,200,,read-heavy 1-109,text,true,,25563,205,200,200,http://127.0.0.1:8093/categories/656/items?page=0&size=50,2850,0,0
+1797956281775,1681,filtre catégorie,200,,read-heavy 1-2,text,true,,25737,205,200,200,http://127.0.0.1:8093/items?categoryId=840&page=0&size=50,1656,0,0
+1797956283210,230,articles d’une catégorie,200,,read-heavy 1-164,text,true,,25583,206,200,200,http://127.0.0.1:8093/categories/1024/items?page=0&size=50,84,0,0
+1797956278942,4518,articles d’une catégorie,200,,read-heavy 1-193,text,true,,25613,205,199,199,http://127.0.0.1:8093/categories/490/items?page=0&size=50,4516,0,0
+1797956280522,2949,filtre catégorie,200,,read-heavy 1-73,text,true,,25737,205,199,199,http://127.0.0.1:8093/items?categoryId=670&page=0&size=50,2923,0,0
+1797956283192,285,liste articles,200,,read-heavy 1-18,text,true,,25124,190,199,199,http://127.0.0.1:8093/items?page=0&size=50,272,0,0
+1797956278973,4508,filtre catégorie,200,,read-heavy 1-150,text,true,,25737,205,198,198,http://127.0.0.1:8093/items?categoryId=497&page=0&size=50,4488,0,0
+1797956283270,216,filtre catégorie,200,,read-heavy 1-12,text,true,,25713,206,198,198,http://127.0.0.1:8093/items?categoryId=1037&page=0&size=50,180,0,0
+1797956280461,3026,liste articles,200,,read-heavy 1-137,text,true,,25124,190,198,198,http://127.0.0.1:8093/items?page=0&size=50,3002,0,0
+1797956283213,279,liste articles,200,,read-heavy 1-57,text,true,,25124,190,197,197,http://127.0.0.1:8093/items?page=0&size=50,261,0,0
+1797956283413,80,liste articles,200,,read-heavy 1-195,text,true,,25124,190,197,197,http://127.0.0.1:8093/items?page=0&size=50,70,0,0
+1797956282101,1429,filtre catégorie,200,,read-heavy 1-26,text,true,,25737,205,197,197,http://127.0.0.1:8093/items?categoryId=872&page=0&size=50,1427,0,0
+1797956283447,107,articles d’une catégorie,200,,read-heavy 1-56,text,true,,25594,206,196,196,http://127.0.0.1:8093/categories/1047/items?page=0&size=50,74,0,0
+1797956280601,2953,articles d’une catégorie,200,,read-heavy 1-196,text,true,,25613,205,196,196,http://127.0.0.1:8093/categories/680/items?page=0&size=50,2933,0,0
+1797956280627,2928,liste articles,200,,read-heavy 1-39,text,true,,25124,190,196,196,http://127.0.0.1:8093/items?page=0&size=50,2903,0,0
+1797956279073,4486,articles d’une catégorie,200,,read-heavy 1-131,text,true,,25613,205,195,195,http://127.0.0.1:8093/categories/512/items?page=0&size=50,4459,0,0
+1797956282083,1483,liste articles,200,,read-heavy 1-60,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,1469,0,0
+1797956281940,1629,liste articles,200,,read-heavy 1-105,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,1581,0,0
+1797956280635,2937,filtre catégorie,200,,read-heavy 1-167,text,true,,25737,205,195,195,http://127.0.0.1:8093/items?categoryId=686&page=0&size=50,2908,0,0
+1797956283453,120,liste articles,200,,read-heavy 1-109,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,116,0,0
+1797956283422,160,liste articles,200,,read-heavy 1-62,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,118,0,0
+1797956283429,156,liste articles,200,,read-heavy 1-61,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,127,0,0
+1797956283472,122,liste articles,200,,read-heavy 1-73,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,106,0,0
+1797956281954,1641,liste articles,200,,read-heavy 1-85,text,true,,25124,190,195,195,http://127.0.0.1:8093/items?page=0&size=50,1602,0,0
+1797956282145,1469,articles d’une catégorie,200,,read-heavy 1-14,text,true,,25613,205,195,195,http://127.0.0.1:8093/categories/880/items?page=0&size=50,1460,0,0
+1797956279158,4461,liste articles,200,,read-heavy 1-194,text,true,,25124,190,194,194,http://127.0.0.1:8093/items?page=0&size=50,4457,0,0
+1797956280638,2983,filtre catégorie,200,,read-heavy 1-186,text,true,,25737,205,194,194,http://127.0.0.1:8093/items?categoryId=690&page=0&size=50,2965,0,0
+1797956283424,197,liste articles,200,,read-heavy 1-178,text,true,,25124,190,194,194,http://127.0.0.1:8093/items?page=0&size=50,197,0,0
+1797956280638,2987,liste articles,200,,read-heavy 1-79,text,true,,25124,190,194,194,http://127.0.0.1:8093/items?page=0&size=50,2969,0,0
+1797956282107,1526,liste articles,200,,read-heavy 1-149,text,true,,25124,190,194,194,http://127.0.0.1:8093/items?page=0&size=50,1505,0,0
+1797956280688,2945,filtre catégorie,200,,read-heavy 1-192,text,true,,25737,205,194,194,http://127.0.0.1:8093/items?categoryId=697&page=0&size=50,2939,0,0
+1797956282150,1492,filtre catégorie,200,,read-heavy 1-69,text,true,,25737,205,194,194,http://127.0.0.1:8093/items?categoryId=881&page=0&size=50,1492,0,0
+1797956282125,1527,liste articles,200,,read-heavy 1-190,text,true,,25124,190,193,193,http://127.0.0.1:8093/items?page=0&size=50,1527,0,0
+1797956283570,99,liste articles,200,,read-heavy 1-105,text,true,,25124,190,193,193,http://127.0.0.1:8093/items?page=0&size=50,94,0,0
+1797956280723,2949,articles d’une catégorie,200,,read-heavy 1-134,text,true,,25563,205,193,193,http://127.0.0.1:8093/categories/703/items?page=0&size=50,2916,0,0
+1797956280787,2890,filtre catégorie,200,,read-heavy 1-34,text,true,,25737,205,193,193,http://127.0.0.1:8093/items?categoryId=711&page=0&size=50,2885,0,0
+1797956283586,93,filtre catégorie,200,,read-heavy 1-61,text,true,,25729,206,192,192,http://127.0.0.1:8093/items?categoryId=1069&page=0&size=50,93,0,0
+1797956282159,1521,liste articles,200,,read-heavy 1-183,text,true,,25124,190,191,191,http://127.0.0.1:8093/items?page=0&size=50,1493,0,0
+1797956280827,2862,liste catégories,200,,read-heavy 1-29,text,true,,22382,195,191,191,http://127.0.0.1:8093/categories?page=0&size=50,2856,0,0
+1797956280666,3024,liste articles,200,,read-heavy 1-22,text,true,,25124,190,191,191,http://127.0.0.1:8093/items?page=0&size=50,3010,0,0
+1797956280762,2930,liste catégories,200,,read-heavy 1-187,text,true,,22382,195,190,190,http://127.0.0.1:8093/categories?page=0&size=50,2919,0,0
+1797956283573,119,filtre catégorie,200,,read-heavy 1-167,text,true,,25728,206,190,190,http://127.0.0.1:8093/items?categoryId=1066&page=0&size=50,119,0,0
+1797956280812,2886,filtre catégorie,200,,read-heavy 1-32,text,true,,25737,205,189,189,http://127.0.0.1:8093/items?categoryId=714&page=0&size=50,2871,0,0
+1797956283560,141,liste articles,200,,read-heavy 1-56,text,true,,25124,190,188,188,http://127.0.0.1:8093/items?page=0&size=50,114,0,0
+1797956282139,1567,liste articles,200,,read-heavy 1-151,text,true,,25124,190,187,187,http://127.0.0.1:8093/items?page=0&size=50,1544,0,0
+1797956280742,2965,liste articles,200,,read-heavy 1-170,text,true,,25124,190,187,187,http://127.0.0.1:8093/items?page=0&size=50,2955,0,0
+1797956282241,1484,liste catégories,200,,read-heavy 1-70,text,true,,22382,195,187,187,http://127.0.0.1:8093/categories?page=0&size=50,1479,0,0
+1797956283682,59,liste catégories,200,,read-heavy 1-105,text,true,,22382,195,186,186,http://127.0.0.1:8093/categories?page=0&size=50,51,0,0
+1797956283634,120,liste articles,200,,read-heavy 1-192,text,true,,25124,190,185,185,http://127.0.0.1:8093/items?page=0&size=50,85,0,0
+1797956282235,1521,liste articles,200,,read-heavy 1-77,text,true,,25124,190,185,185,http://127.0.0.1:8093/items?page=0&size=50,1503,0,0
+1797956282207,1549,liste articles,200,,read-heavy 1-95,text,true,,25124,190,185,185,http://127.0.0.1:8093/items?page=0&size=50,1505,0,0
+1797956283681,90,liste articles,200,,read-heavy 1-183,text,true,,25124,190,183,183,http://127.0.0.1:8093/items?page=0&size=50,84,0,0
+1797956280819,2953,articles d’une catégorie,200,,read-heavy 1-139,text,true,,25613,205,183,183,http://127.0.0.1:8093/categories/715/items?page=0&size=50,2919,0,0
+1797956282299,1474,filtre catégorie,200,,read-heavy 1-82,text,true,,25679,205,183,183,http://127.0.0.1:8093/items?categoryId=907&page=0&size=50,1474,0,0
+1797956283692,81,articles d’une catégorie,200,,read-heavy 1-187,text,true,,25615,206,183,183,http://127.0.0.1:8093/categories/1088/items?page=0&size=50,65,0,0
+1797956283692,90,articles d’une catégorie,200,,read-heavy 1-167,text,true,,25615,206,182,182,http://127.0.0.1:8093/categories/1089/items?page=0&size=50,83,0,0
+1797956282326,1462,liste articles,200,,read-heavy 1-176,text,true,,25124,190,182,182,http://127.0.0.1:8093/items?page=0&size=50,1460,0,0
+1797956280902,2886,liste articles,200,,read-heavy 1-43,text,true,,25124,190,182,182,http://127.0.0.1:8093/items?page=0&size=50,2860,0,0
+1797956280993,2797,articles d’une catégorie,200,,read-heavy 1-19,text,true,,25613,205,181,181,http://127.0.0.1:8093/categories/732/items?page=0&size=50,2788,0,0
+1797956282307,1487,filtre catégorie,200,,read-heavy 1-145,text,true,,25679,205,181,181,http://127.0.0.1:8093/items?categoryId=908&page=0&size=50,1441,0,0
+1797956283673,137,liste articles,200,,read-heavy 1-134,text,true,,25124,190,181,181,http://127.0.0.1:8093/items?page=0&size=50,114,0,0
+1797956281005,2810,filtre catégorie,200,,read-heavy 1-75,text,true,,25737,205,181,181,http://127.0.0.1:8093/items?categoryId=736&page=0&size=50,2784,0,0
+1797956282261,1560,liste articles,200,,read-heavy 1-197,text,true,,25124,190,180,180,http://127.0.0.1:8093/items?page=0&size=50,1537,0,0
+1797956282277,1551,liste articles,200,,read-heavy 1-102,text,true,,25124,190,179,179,http://127.0.0.1:8093/items?page=0&size=50,1550,0,0
+1797956282352,1478,articles d’une catégorie,200,,read-heavy 1-162,text,true,,25599,205,178,178,http://127.0.0.1:8093/categories/917/items?page=0&size=50,1456,0,0
+1797956282220,1612,liste articles,200,,read-heavy 1-111,text,true,,25124,190,178,178,http://127.0.0.1:8093/items?page=0&size=50,1600,0,0
+1797956281017,2831,liste articles,200,,read-heavy 1-132,text,true,,25124,190,177,177,http://127.0.0.1:8093/items?page=0&size=50,2825,0,0
+1797956283755,99,liste articles,200,,read-heavy 1-192,text,true,,25124,190,176,176,http://127.0.0.1:8093/items?page=0&size=50,87,0,0
+1797956283789,71,liste articles,200,,read-heavy 1-176,text,true,,25124,190,176,176,http://127.0.0.1:8093/items?page=0&size=50,69,0,0
+1797956282471,1390,liste articles,200,,read-heavy 1-118,text,true,,25124,190,176,176,http://127.0.0.1:8093/items?page=0&size=50,1390,0,0
+1797956282349,1512,liste articles,200,,read-heavy 1-45,text,true,,25124,190,176,176,http://127.0.0.1:8093/items?page=0&size=50,1497,0,0
+1797956280988,2878,filtre catégorie,200,,read-heavy 1-41,text,true,,25737,205,175,175,http://127.0.0.1:8093/items?categoryId=730&page=0&size=50,2878,0,0
+1797956282345,1522,liste catégories,200,,read-heavy 1-27,text,true,,22382,195,175,175,http://127.0.0.1:8093/categories?page=0&size=50,1478,0,0
+1797956283772,96,liste articles,200,,read-heavy 1-183,text,true,,25124,190,175,175,http://127.0.0.1:8093/items?page=0&size=50,95,0,0
+1797956281005,2865,filtre catégorie,200,,read-heavy 1-76,text,true,,25737,205,174,174,http://127.0.0.1:8093/items?categoryId=735&page=0&size=50,2860,0,0
+1797956282534,1357,articles d’une catégorie,200,,read-heavy 1-21,text,true,,25594,205,171,171,http://127.0.0.1:8093/categories/930/items?page=0&size=50,1350,0,0
+1797956282429,1464,liste catégories,200,,read-heavy 1-52,text,true,,22382,195,170,170,http://127.0.0.1:8093/categories?page=0&size=50,1401,0,0
+1797956282599,1302,filtre catégorie,200,,read-heavy 1-46,text,true,,25712,205,169,169,http://127.0.0.1:8093/items?categoryId=939&page=0&size=50,1302,0,0
+1797956281132,2771,articles d’une catégorie,200,,read-heavy 1-160,text,true,,25563,205,168,168,http://127.0.0.1:8093/categories/753/items?page=0&size=50,2764,0,0
+1797956282500,1419,liste articles,200,,read-heavy 1-112,text,true,,25124,190,168,168,http://127.0.0.1:8093/items?page=0&size=50,1415,0,0
+1797956279513,4409,articles d’une catégorie,200,,read-heavy 1-140,text,true,,25613,205,167,167,http://127.0.0.1:8093/categories/565/items?page=0&size=50,4389,0,0
+1797956278828,5094,articles d’une catégorie,500,,read-heavy 1-110,text,false,,354,205,167,167,http://127.0.0.1:8093/categories/472/items?page=0&size=50,5094,0,0
+1797956283811,112,liste articles,200,,read-heavy 1-134,text,true,,25124,190,165,165,http://127.0.0.1:8093/items?page=0&size=50,104,0,0
+1797956279689,4235,articles d’une catégorie,200,,read-heavy 1-199,text,true,,25613,205,164,164,http://127.0.0.1:8093/categories/584/items?page=0&size=50,4215,0,0
+1797956282558,1394,articles d’une catégorie,200,,read-heavy 1-91,text,true,,25593,205,164,164,http://127.0.0.1:8093/categories/932/items?page=0&size=50,1387,0,0
+1797956283869,89,liste articles,200,,read-heavy 1-183,text,true,,25124,190,163,163,http://127.0.0.1:8093/items?page=0&size=50,83,0,0
+1797956283823,144,liste articles,200,,read-heavy 1-197,text,true,,25124,190,163,163,http://127.0.0.1:8093/items?page=0&size=50,140,0,0
+1797956282590,1378,liste articles,200,,read-heavy 1-35,text,true,,25124,190,163,163,http://127.0.0.1:8093/items?page=0&size=50,1356,0,0
+1797956283774,200,liste articles,200,,read-heavy 1-187,text,true,,25124,190,162,162,http://127.0.0.1:8093/items?page=0&size=50,181,0,0
+1797956283861,122,liste articles,200,,read-heavy 1-176,text,true,,25124,190,162,162,http://127.0.0.1:8093/items?page=0&size=50,122,0,0
+1797956282618,1367,articles d’une catégorie,200,,read-heavy 1-173,text,true,,25586,205,161,161,http://127.0.0.1:8093/categories/943/items?page=0&size=50,1348,0,0
+1797956281141,2857,liste articles,200,,read-heavy 1-7,text,true,,25124,190,160,160,http://127.0.0.1:8093/items?page=0&size=50,2854,0,0
+1797956282635,1365,articles d’une catégorie,200,,read-heavy 1-65,text,true,,25584,205,159,159,http://127.0.0.1:8093/categories/947/items?page=0&size=50,1341,0,0
+1797956282588,1414,liste articles,200,,read-heavy 1-4,text,true,,25124,190,158,158,http://127.0.0.1:8093/items?page=0&size=50,1414,0,0
+1797956282564,1440,filtre catégorie,200,,read-heavy 1-175,text,true,,25716,205,157,157,http://127.0.0.1:8093/items?categoryId=934&page=0&size=50,1431,0,0
+1797956282614,1398,filtre catégorie,200,,read-heavy 1-116,text,true,,25712,205,156,156,http://127.0.0.1:8093/items?categoryId=942&page=0&size=50,1385,0,0
+1797956281175,2842,liste articles,200,,read-heavy 1-64,text,true,,25124,190,155,155,http://127.0.0.1:8093/items?page=0&size=50,2831,0,0
+1797956282474,1547,liste articles,200,,read-heavy 1-166,text,true,,25124,190,154,154,http://127.0.0.1:8093/items?page=0&size=50,1536,0,0
+1797956283855,170,liste articles,200,,read-heavy 1-192,text,true,,25124,190,153,153,http://127.0.0.1:8093/items?page=0&size=50,161,0,0
+1797956282646,1390,filtre catégorie,200,,read-heavy 1-156,text,true,,25707,205,152,152,http://127.0.0.1:8093/items?categoryId=949&page=0&size=50,1390,0,0
+1797956281260,2786,liste articles,200,,read-heavy 1-55,text,true,,25124,190,151,151,http://127.0.0.1:8093/items?page=0&size=50,2780,0,0
+1797956281315,2733,articles d’une catégorie,200,,read-heavy 1-148,text,true,,25613,205,150,150,http://127.0.0.1:8093/categories/776/items?page=0&size=50,2716,0,0
+1797956281222,2828,filtre catégorie,200,,read-heavy 1-154,text,true,,25737,205,149,149,http://127.0.0.1:8093/items?categoryId=767&page=0&size=50,2828,0,0
+1797956283959,99,filtre catégorie,200,,read-heavy 1-183,text,true,,25744,206,148,148,http://127.0.0.1:8093/items?categoryId=1133&page=0&size=50,99,0,0
+1797956281246,2823,filtre catégorie,200,,read-heavy 1-153,text,true,,25737,205,147,147,http://127.0.0.1:8093/items?categoryId=771&page=0&size=50,2823,0,0
+1797956279861,4214,articles d’une catégorie,200,,read-heavy 1-124,text,true,,25563,205,146,146,http://127.0.0.1:8093/categories/603/items?page=0&size=50,4193,0,0
+1797956283925,152,liste articles,200,,read-heavy 1-199,text,true,,25124,190,145,145,http://127.0.0.1:8093/items?page=0&size=50,133,0,0
+1797956282640,1438,liste articles,200,,read-heavy 1-30,text,true,,25124,190,144,144,http://127.0.0.1:8093/items?page=0&size=50,1424,0,0
+1797956281403,2680,liste articles,200,,read-heavy 1-5,text,true,,25124,190,143,143,http://127.0.0.1:8093/items?page=0&size=50,2668,0,0
+1797956283977,111,liste articles,200,,read-heavy 1-187,text,true,,25124,190,142,142,http://127.0.0.1:8093/items?page=0&size=50,101,0,0
+1797956282701,1405,articles d’une catégorie,200,,read-heavy 1-90,text,true,,25530,205,141,141,http://127.0.0.1:8093/categories/955/items?page=0&size=50,1396,0,0
+1797956282706,1400,filtre catégorie,200,,read-heavy 1-48,text,true,,25653,205,141,141,http://127.0.0.1:8093/items?categoryId=957&page=0&size=50,1395,0,0
+1797956282752,1356,liste catégories,200,,read-heavy 1-89,text,true,,22382,195,139,139,http://127.0.0.1:8093/categories?page=0&size=50,1349,0,0
+1797956281421,2687,liste catégories,200,,read-heavy 1-113,text,true,,22382,195,139,139,http://127.0.0.1:8093/categories?page=0&size=50,2660,0,0
+1797956282743,1383,articles d’une catégorie,200,,read-heavy 1-24,text,true,,25576,205,137,137,http://127.0.0.1:8093/categories/963/items?page=0&size=50,1362,0,0
+1797956282797,1342,liste catégories,200,,read-heavy 1-165,text,true,,22382,195,136,136,http://127.0.0.1:8093/categories?page=0&size=50,1325,0,0
+1797956279912,4228,liste articles,200,,read-heavy 1-101,text,true,,25124,190,135,135,http://127.0.0.1:8093/items?page=0&size=50,4227,0,0
+1797956283968,173,liste articles,200,,read-heavy 1-197,text,true,,25124,190,134,134,http://127.0.0.1:8093/items?page=0&size=50,156,0,0
+1797956282659,1494,liste articles,200,,read-heavy 1-99,text,true,,25124,190,133,133,http://127.0.0.1:8093/items?page=0&size=50,1487,0,0
+1797956282731,1424,liste catégories,200,,read-heavy 1-120,text,true,,22382,195,132,132,http://127.0.0.1:8093/categories?page=0&size=50,1393,0,0
+1797956282806,1352,filtre catégorie,200,,read-heavy 1-71,text,true,,25697,205,131,131,http://127.0.0.1:8093/items?categoryId=969&page=0&size=50,1350,0,0
+1797956281490,2669,filtre catégorie,200,,read-heavy 1-49,text,true,,25737,205,131,131,http://127.0.0.1:8093/items?categoryId=795&page=0&size=50,2659,0,0
+1797956282712,1466,liste articles,200,,read-heavy 1-3,text,true,,25124,190,129,129,http://127.0.0.1:8093/items?page=0&size=50,1450,0,0
+1797956282810,1381,liste articles,200,,read-heavy 1-10,text,true,,25124,190,128,128,http://127.0.0.1:8093/items?page=0&size=50,1366,0,0
+1797956279940,4253,filtre catégorie,200,,read-heavy 1-51,text,true,,25737,205,127,127,http://127.0.0.1:8093/items?categoryId=617&page=0&size=50,4243,0,0
+1797956281497,2701,liste articles,200,,read-heavy 1-136,text,true,,25124,190,126,126,http://127.0.0.1:8093/items?page=0&size=50,2694,0,0
+1797956282863,1342,liste catégories,200,,read-heavy 1-1,text,true,,22382,195,125,125,http://127.0.0.1:8093/categories?page=0&size=50,1330,0,0
+1797956279978,4225,articles d’une catégorie,200,,read-heavy 1-66,text,true,,25613,205,125,125,http://127.0.0.1:8093/categories/621/items?page=0&size=50,4201,0,0
+1797956282811,1402,articles d’une catégorie,200,,read-heavy 1-13,text,true,,25571,205,123,123,http://127.0.0.1:8093/categories/973/items?page=0&size=50,1369,0,0
+1797956281469,2834,liste articles,200,,read-heavy 1-31,text,true,,25124,190,122,122,http://127.0.0.1:8093/items?page=0&size=50,2727,0,0
+1797956282823,1494,liste articles,200,,read-heavy 1-15,text,true,,25124,190,121,121,http://127.0.0.1:8093/items?page=0&size=50,1389,0,0
+1797956279898,4421,liste articles,200,,read-heavy 1-81,text,true,,25124,190,120,120,http://127.0.0.1:8093/items?page=0&size=50,4304,0,0
+1797956282850,1470,liste articles,200,,read-heavy 1-42,text,true,,25124,190,119,119,http://127.0.0.1:8093/items?page=0&size=50,1358,0,0
+1797956281539,2782,filtre catégorie,200,,read-heavy 1-117,text,true,,25687,205,119,119,http://127.0.0.1:8093/items?categoryId=803&page=0&size=50,2676,0,0
+1797956282824,1502,liste articles,200,,read-heavy 1-20,text,true,,25124,190,117,117,http://127.0.0.1:8093/items?page=0&size=50,1495,0,0
+1797956282889,1440,liste catégories,200,,read-heavy 1-98,text,true,,22382,195,116,116,http://127.0.0.1:8093/categories?page=0&size=50,1439,0,0
+1797956281564,2797,liste articles,200,,read-heavy 1-11,text,true,,25124,190,115,115,http://127.0.0.1:8093/items?page=0&size=50,2797,0,0
+1797956282911,1451,liste articles,200,,read-heavy 1-172,text,true,,25124,190,114,114,http://127.0.0.1:8093/items?page=0&size=50,1451,0,0
+1797956282886,1473,liste articles,200,,read-heavy 1-177,text,true,,25124,190,115,115,http://127.0.0.1:8093/items?page=0&size=50,1460,0,0
+1797956282901,1467,filtre catégorie,200,,read-heavy 1-185,text,true,,25689,205,112,112,http://127.0.0.1:8093/items?categoryId=985&page=0&size=50,1456,0,0
+1797956282949,1419,articles d’une catégorie,200,,read-heavy 1-174,text,true,,25562,205,112,112,http://127.0.0.1:8093/categories/991/items?page=0&size=50,1403,0,0
+1797956282927,1442,filtre catégorie,200,,read-heavy 1-54,text,true,,25687,205,111,111,http://127.0.0.1:8093/items?categoryId=989&page=0&size=50,1410,0,0
+1797956281610,2765,liste articles,200,,read-heavy 1-128,text,true,,25124,190,109,109,http://127.0.0.1:8093/items?page=0&size=50,2749,0,0
+1797956281653,2726,liste catégories,200,,read-heavy 1-158,text,true,,22382,195,108,108,http://127.0.0.1:8093/categories?page=0&size=50,2715,0,0
+1797956281609,2771,liste articles,200,,read-heavy 1-83,text,true,,25124,190,108,108,http://127.0.0.1:8093/items?page=0&size=50,2758,0,0
+1797956281515,2883,liste articles,200,,read-heavy 1-38,text,true,,25124,190,106,106,http://127.0.0.1:8093/items?page=0&size=50,2870,0,0
+1797956282919,1479,liste articles,200,,read-heavy 1-108,text,true,,25124,190,106,106,http://127.0.0.1:8093/items?page=0&size=50,1452,0,0
+1797956283006,1394,articles d’une catégorie,200,,read-heavy 1-115,text,true,,25519,206,105,105,http://127.0.0.1:8093/categories/1003/items?page=0&size=50,1381,0,0
+1797956282951,1457,liste articles,200,,read-heavy 1-100,text,true,,25124,190,103,103,http://127.0.0.1:8093/items?page=0&size=50,1455,0,0
+1797956282959,1452,filtre catégorie,200,,read-heavy 1-133,text,true,,25686,205,102,102,http://127.0.0.1:8093/items?categoryId=994&page=0&size=50,1418,0,0
+1797956282982,1430,liste catégories,200,,read-heavy 1-16,text,true,,22382,195,101,101,http://127.0.0.1:8093/categories?page=0&size=50,1427,0,25
+1797956283017,1396,articles d’une catégorie,200,,read-heavy 1-138,text,true,,25521,206,100,100,http://127.0.0.1:8093/categories/1004/items?page=0&size=50,1390,0,0
+1797956282982,1441,liste articles,200,,read-heavy 1-84,text,true,,25124,190,99,99,http://127.0.0.1:8093/items?page=0&size=50,1418,0,0
+1797956283046,1381,articles d’une catégorie,200,,read-heavy 1-125,text,true,,25523,206,99,99,http://127.0.0.1:8093/categories/1006/items?page=0&size=50,1369,0,0
+1797956281671,2761,liste catégories,200,,read-heavy 1-155,text,true,,22382,195,98,98,http://127.0.0.1:8093/categories?page=0&size=50,2756,0,0
+1797956283088,1361,articles d’une catégorie,200,,read-heavy 1-168,text,true,,25577,206,96,96,http://127.0.0.1:8093/categories/1013/items?page=0&size=50,1348,0,0
+1797956281645,2805,liste articles,200,,read-heavy 1-144,text,true,,25124,190,95,95,http://127.0.0.1:8093/items?page=0&size=50,2797,0,0
+1797956281718,2739,articles d’une catégorie,200,,read-heavy 1-152,text,true,,25613,205,94,94,http://127.0.0.1:8093/categories/830/items?page=0&size=50,2724,0,0
+1797956280243,4224,liste articles,200,,read-heavy 1-143,text,true,,25124,190,93,93,http://127.0.0.1:8093/items?page=0&size=50,4199,0,0
+1797956282985,1482,liste articles,200,,read-heavy 1-103,text,true,,25124,190,93,93,http://127.0.0.1:8093/items?page=0&size=50,1481,0,0
+1797956283075,1395,articles d’une catégorie,200,,read-heavy 1-163,text,true,,25576,206,91,91,http://127.0.0.1:8093/categories/1011/items?page=0&size=50,1389,0,0
+1797956281630,2845,liste articles,200,,read-heavy 1-161,text,true,,25124,190,91,91,http://127.0.0.1:8093/items?page=0&size=50,2840,0,0
+1797956282988,1492,liste articles,200,,read-heavy 1-129,text,true,,25124,190,90,90,http://127.0.0.1:8093/items?page=0&size=50,1485,0,0
+1797956283059,1437,liste articles,200,,read-heavy 1-107,text,true,,25124,190,88,88,http://127.0.0.1:8093/items?page=0&size=50,1427,0,0
+1797956283106,1391,filtre catégorie,200,,read-heavy 1-184,text,true,,25701,206,88,88,http://127.0.0.1:8093/items?categoryId=1012&page=0&size=50,1381,0,0
+1797956281749,2761,liste articles,200,,read-heavy 1-97,text,true,,25124,190,86,86,http://127.0.0.1:8093/items?page=0&size=50,2742,0,0
+1797956283094,1417,liste articles,200,,read-heavy 1-180,text,true,,25124,190,85,85,http://127.0.0.1:8093/items?page=0&size=50,1405,0,0
+1797956283026,1488,liste articles,200,,read-heavy 1-25,text,true,,25124,190,84,84,http://127.0.0.1:8093/items?page=0&size=50,1471,0,0
+1797956280297,4220,liste articles,200,,read-heavy 1-130,text,true,,25124,190,83,83,http://127.0.0.1:8093/items?page=0&size=50,4204,0,0
+1797956283138,1379,filtre catégorie,200,,read-heavy 1-94,text,true,,25704,206,83,83,http://127.0.0.1:8093/items?categoryId=1018&page=0&size=50,1357,0,0
+1797956283228,1294,articles d’une catégorie,200,,read-heavy 1-59,text,true,,25585,206,81,81,http://127.0.0.1:8093/categories/1029/items?page=0&size=50,1283,0,0
+1797956281774,2755,articles d’une catégorie,200,,read-heavy 1-78,text,true,,25613,205,80,80,http://127.0.0.1:8093/categories/839/items?page=0&size=50,2737,0,0
+1797956280462,4068,articles d’une catégorie,200,,read-heavy 1-171,text,true,,25613,205,79,79,http://127.0.0.1:8093/categories/662/items?page=0&size=50,4057,0,0
+1797956281799,2738,liste articles,200,,read-heavy 1-8,text,true,,25124,190,78,78,http://127.0.0.1:8093/items?page=0&size=50,2734,0,0
+1797956283228,1321,filtre catégorie,200,,read-heavy 1-147,text,true,,25710,206,77,77,http://127.0.0.1:8093/items?categoryId=1030&page=0&size=50,1316,0,0
+1797956281672,2877,liste articles,200,,read-heavy 1-68,text,true,,25124,190,77,77,http://127.0.0.1:8093/items?page=0&size=50,2851,0,0
+1797956283152,1400,liste articles,200,,read-heavy 1-114,text,true,,25124,190,76,76,http://127.0.0.1:8093/items?page=0&size=50,1399,0,0
+1797956281770,2784,liste articles,200,,read-heavy 1-179,text,true,,25124,190,75,75,http://127.0.0.1:8093/items?page=0&size=50,2772,0,0
+1797956283213,1341,articles d’une catégorie,200,,read-heavy 1-28,text,true,,25584,206,75,75,http://127.0.0.1:8093/categories/1026/items?page=0&size=50,1324,0,0
+1797956283159,1404,liste articles,200,,read-heavy 1-67,text,true,,25124,190,72,72,http://127.0.0.1:8093/items?page=0&size=50,1389,0,0
+1797956283236,1343,liste articles,200,,read-heavy 1-135,text,true,,25124,190,71,71,http://127.0.0.1:8093/items?page=0&size=50,1332,0,0
+1797956283254,1333,filtre catégorie,200,,read-heavy 1-63,text,true,,25711,206,71,71,http://127.0.0.1:8093/items?categoryId=1033&page=0&size=50,1327,0,0
+1797956283230,1352,liste articles,200,,read-heavy 1-53,text,true,,25124,190,71,71,http://127.0.0.1:8093/items?page=0&size=50,1349,0,0
+1797956281921,2669,filtre catégorie,200,,read-heavy 1-119,text,true,,25687,205,70,70,http://127.0.0.1:8093/items?categoryId=853&page=0&size=50,2657,0,0
+1797956281819,2781,liste articles,200,,read-heavy 1-47,text,true,,25124,190,68,68,http://127.0.0.1:8093/items?page=0&size=50,2771,0,0
+1797956281961,2641,filtre catégorie,200,,read-heavy 1-6,text,true,,25737,205,66,66,http://127.0.0.1:8093/items?categoryId=860&page=0&size=50,2635,0,0
+1797956283255,1349,liste articles,200,,read-heavy 1-50,text,true,,25124,190,65,65,http://127.0.0.1:8093/items?page=0&size=50,1330,0,0
+1797956283262,1343,liste articles,200,,read-heavy 1-169,text,true,,25124,190,64,64,http://127.0.0.1:8093/items?page=0&size=50,1340,0,0
+1797956283431,1175,liste catégories,200,,read-heavy 1-92,text,true,,22382,195,63,63,http://127.0.0.1:8093/categories?page=0&size=50,1170,0,0
+1797956283263,1352,liste articles,200,,read-heavy 1-106,text,true,,25124,190,62,62,http://127.0.0.1:8093/items?page=0&size=50,1341,0,0
+1797956283263,1360,liste articles,200,,read-heavy 1-159,text,true,,25124,190,62,62,http://127.0.0.1:8093/items?page=0&size=50,1360,0,0
+1797956281921,2710,liste articles,200,,read-heavy 1-72,text,true,,25124,190,62,62,http://127.0.0.1:8093/items?page=0&size=50,2705,0,0
+1797956283301,1331,articles d’une catégorie,200,,read-heavy 1-17,text,true,,25590,206,62,62,http://127.0.0.1:8093/categories/1039/items?page=0&size=50,1311,0,0
+1797956282087,2546,articles d’une catégorie,200,,read-heavy 1-191,text,true,,25613,205,62,62,http://127.0.0.1:8093/categories/869/items?page=0&size=50,2542,0,0
+1797956280636,4003,articles d’une catégorie,200,,read-heavy 1-182,text,true,,25613,205,62,62,http://127.0.0.1:8093/categories/688/items?page=0&size=50,3988,0,0
+1797956280596,4046,filtre catégorie,200,,read-heavy 1-122,text,true,,25737,205,61,61,http://127.0.0.1:8093/items?categoryId=679&page=0&size=50,4012,0,0
+1797956283251,1399,liste articles,200,,read-heavy 1-142,text,true,,25124,190,57,57,http://127.0.0.1:8093/items?page=0&size=50,1392,0,0
+1797956281923,2727,liste articles,200,,read-heavy 1-40,text,true,,25124,190,57,57,http://127.0.0.1:8093/items?page=0&size=50,2723,0,0
+1797956283459,1203,filtre catégorie,200,,read-heavy 1-164,text,true,,25670,206,53,53,http://127.0.0.1:8093/items?categoryId=1050&page=0&size=50,1192,0,0
+1797956283420,1242,liste articles,200,,read-heavy 1-80,text,true,,25124,190,53,53,http://127.0.0.1:8093/items?page=0&size=50,1222,0,0
+1797956283494,1171,filtre catégorie,200,,read-heavy 1-195,text,true,,25674,206,52,52,http://127.0.0.1:8093/items?categoryId=1058&page=0&size=50,1159,0,0
+1797956283488,1181,liste catégories,200,,read-heavy 1-137,text,true,,22382,195,51,51,http://127.0.0.1:8093/categories?page=0&size=50,1172,0,0
+1797956283287,1382,liste articles,200,,read-heavy 1-33,text,true,,25124,190,51,51,http://127.0.0.1:8093/items?page=0&size=50,1381,0,0
+1797956283460,1209,filtre catégorie,200,,read-heavy 1-193,text,true,,25670,206,51,51,http://127.0.0.1:8093/items?categoryId=1051&page=0&size=50,1209,0,0
+1797956283431,1241,filtre catégorie,200,,read-heavy 1-23,text,true,,25717,206,47,47,http://127.0.0.1:8093/items?categoryId=1045&page=0&size=50,1218,0,0
+1797956283482,1200,liste articles,200,,read-heavy 1-150,text,true,,25124,190,46,46,http://127.0.0.1:8093/items?page=0&size=50,1200,0,0
+1797956282065,2629,liste articles,200,,read-heavy 1-104,text,true,,25124,190,45,45,http://127.0.0.1:8093/items?page=0&size=50,2617,0,0
+1797956283560,1134,articles d’une catégorie,200,,read-heavy 1-196,text,true,,25601,206,45,45,http://127.0.0.1:8093/categories/1061/items?page=0&size=50,1124,0,0
+1797956283567,1131,filtre catégorie,200,,read-heavy 1-60,text,true,,25727,206,43,43,http://127.0.0.1:8093/items?categoryId=1064&page=0&size=50,1118,0,0
+1797956282166,2534,liste catégories,200,,read-heavy 1-44,text,true,,22382,195,42,42,http://127.0.0.1:8093/categories?page=0&size=50,2503,0,0
+1797956283595,1108,filtre catégorie,200,,read-heavy 1-73,text,true,,25730,206,41,41,http://127.0.0.1:8093/items?categoryId=1070&page=0&size=50,1106,0,0
+1797956280699,4025,liste articles,200,,read-heavy 1-58,text,true,,25124,190,40,40,http://127.0.0.1:8093/items?page=0&size=50,4025,0,0
+1797956282207,2520,liste articles,200,,read-heavy 1-74,text,true,,25124,190,39,39,http://127.0.0.1:8093/items?page=0&size=50,2516,0,0
+1797956283584,1146,articles d’une catégorie,200,,read-heavy 1-62,text,true,,25605,206,38,38,http://127.0.0.1:8093/categories/1068/items?page=0&size=50,1120,0,0
+1797956282288,2456,articles d’une catégorie,200,,read-heavy 1-88,text,true,,25557,205,37,37,http://127.0.0.1:8093/categories/906/items?page=0&size=50,2453,0,0
+1797956283560,1186,liste articles,200,,read-heavy 1-131,text,true,,25124,190,36,36,http://127.0.0.1:8093/items?page=0&size=50,1172,0,0
+1797956283634,1113,filtre catégorie,200,,read-heavy 1-149,text,true,,25733,206,36,36,http://127.0.0.1:8093/items?categoryId=1077&page=0&size=50,1112,0,0
+1797956283626,1121,articles d’une catégorie,200,,read-heavy 1-79,text,true,,25609,206,36,36,http://127.0.0.1:8093/categories/1076/items?page=0&size=50,1121,0,0
+1797956283574,1176,filtre catégorie,200,,read-heavy 1-109,text,true,,25728,206,36,36,http://127.0.0.1:8093/items?categoryId=1067&page=0&size=50,1149,0,0
+1797956282207,2544,filtre catégorie,200,,read-heavy 1-87,text,true,,25737,205,34,34,http://127.0.0.1:8093/items?categoryId=892&page=0&size=50,2544,0,0
+1797956282268,2483,liste catégories,200,,read-heavy 1-123,text,true,,22382,195,34,34,http://127.0.0.1:8093/categories?page=0&size=50,2483,0,0
+1797956283493,1259,liste articles,200,,read-heavy 1-57,text,true,,25124,190,34,34,http://127.0.0.1:8093/items?page=0&size=50,1235,0,0
+1797956280797,3968,liste articles,200,,read-heavy 1-188,text,true,,25124,190,29,29,http://127.0.0.1:8093/items?page=0&size=50,3959,0,0
+1797956283595,1179,liste articles,200,,read-heavy 1-85,text,true,,25124,190,28,28,http://127.0.0.1:8093/items?page=0&size=50,1165,0,0
+1797956282349,2425,articles d’une catégorie,200,,read-heavy 1-127,text,true,,25601,205,28,28,http://127.0.0.1:8093/categories/916/items?page=0&size=50,2420,0,0
+1797956283622,1155,filtre catégorie,200,,read-heavy 1-186,text,true,,25732,206,27,27,http://127.0.0.1:8093/items?categoryId=1074&page=0&size=50,1155,0,0
+1797956281015,3762,articles d’une catégorie,200,,read-heavy 1-86,text,true,,25613,205,27,27,http://127.0.0.1:8093/categories/738/items?page=0&size=50,3758,0,0
+1797956282250,2529,filtre catégorie,200,,read-heavy 1-121,text,true,,25687,205,24,24,http://127.0.0.1:8093/items?categoryId=900&page=0&size=50,2500,0,0
+1797956283620,1161,liste articles,200,,read-heavy 1-194,text,true,,25124,190,23,23,http://127.0.0.1:8093/items?page=0&size=50,1150,0,0
+1797956283622,1165,liste articles,200,,read-heavy 1-178,text,true,,25124,190,22,22,http://127.0.0.1:8093/items?page=0&size=50,1155,0,0
+1797956282470,2341,articles d’une catégorie,200,,read-heavy 1-9,text,true,,25596,205,21,21,http://127.0.0.1:8093/categories/923/items?page=0&size=50,2334,0,0
+1797956281081,3736,articles d’une catégorie,200,,read-heavy 1-157,text,true,,25613,205,20,20,http://127.0.0.1:8093/categories/745/items?page=0&size=50,3716,0,0
+1797956283773,1050,articles d’une catégorie,200,,read-heavy 1-139,text,true,,25570,206,19,19,http://127.0.0.1:8093/categories/1100/items?page=0&size=50,1029,0,0
+1797956282313,2513,liste articles,200,,read-heavy 1-36,text,true,,25124,190,18,18,http://127.0.0.1:8093/items?page=0&size=50,2513,0,0
+1797956283783,1043,articles d’une catégorie,200,,read-heavy 1-167,text,true,,25570,206,18,18,http://127.0.0.1:8093/categories/1103/items?page=0&size=50,1014,0,0
+1797956281123,3708,articles d’une catégorie,200,,read-heavy 1-189,text,true,,25563,205,17,17,http://127.0.0.1:8093/categories/752/items?page=0&size=50,3702,0,0
+1797956283653,1183,liste articles,200,,read-heavy 1-190,text,true,,25124,190,16,16,http://127.0.0.1:8093/items?page=0&size=50,1133,0,0
+1797956282533,2310,articles d’une catégorie,200,,read-heavy 1-198,text,true,,25593,205,14,14,http://127.0.0.1:8093/categories/929/items?page=0&size=50,2295,0,0
+1797956281062,3784,liste articles,200,,read-heavy 1-93,text,true,,25124,190,13,13,http://127.0.0.1:8093/items?page=0&size=50,3765,0,0
+1797956282629,2227,liste catégories,200,,read-heavy 1-126,text,true,,22382,195,12,12,http://127.0.0.1:8093/categories?page=0&size=50,2224,0,0
+1797956282286,2574,liste articles,200,,read-heavy 1-37,text,true,,25124,190,11,11,http://127.0.0.1:8093/items?page=0&size=50,2561,0,0
+1797956283708,1155,liste articles,200,,read-heavy 1-170,text,true,,25124,190,10,10,http://127.0.0.1:8093/items?page=0&size=50,1149,0,0
+1797956283831,1041,liste articles,200,,read-heavy 1-162,text,true,,25124,190,9,9,http://127.0.0.1:8093/items?page=0&size=50,1041,0,0
+1797956283904,970,articles d’une catégorie,200,,read-heavy 1-160,text,true,,25620,206,8,8,http://127.0.0.1:8093/categories/1126/items?page=0&size=50,950,0,0
+1797956282618,2276,liste articles,200,,read-heavy 1-96,text,true,,25124,190,7,7,http://127.0.0.1:8093/items?page=0&size=50,2254,0,0
+1797956283707,1192,liste articles,200,,read-heavy 1-151,text,true,,25124,190,6,6,http://127.0.0.1:8093/items?page=0&size=50,1174,0,0
+1797956283795,1120,liste articles,200,,read-heavy 1-145,text,true,,25124,190,5,5,http://127.0.0.1:8093/items?page=0&size=50,1099,0,0
+1797956282612,2308,liste articles,200,,read-heavy 1-141,text,true,,25124,190,4,4,http://127.0.0.1:8093/items?page=0&size=50,2284,0,0
+1797956281318,3611,liste articles,200,,read-heavy 1-181,text,true,,25124,190,3,3,http://127.0.0.1:8093/items?page=0&size=50,3608,0,0
+1797956282670,2276,liste articles,200,,read-heavy 1-200,text,true,,25124,190,2,2,http://127.0.0.1:8093/items?page=0&size=50,2269,0,0
+1797956282659,2293,liste articles,200,,read-heavy 1-146,text,true,,25124,190,1,1,http://127.0.0.1:8093/items?page=0&size=50,2285,0,0

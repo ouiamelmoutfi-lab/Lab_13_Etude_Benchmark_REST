@@ -1,0 +1,1136 @@
+# HELP application_ready_time_seconds Time taken for the application to be ready to service requests
+# TYPE application_ready_time_seconds gauge
+application_ready_time_seconds{main_application_class="ma.ensmarrakech.benchmark.DataRestApplication"} 17.869
+# HELP application_started_time_seconds Time taken to start the application
+# TYPE application_started_time_seconds gauge
+application_started_time_seconds{main_application_class="ma.ensmarrakech.benchmark.DataRestApplication"} 17.769
+# HELP disk_free_bytes Usable space for path
+# TYPE disk_free_bytes gauge
+disk_free_bytes{path="/home/kosysh/Documents/My Document/School Documents/ENS MARRAKECH/Lessons/Modules/S3/Programmation_Avancees_et_DevOps/."} 5.46013360128E11
+# HELP disk_total_bytes Total space for path
+# TYPE disk_total_bytes gauge
+disk_total_bytes{path="/home/kosysh/Documents/My Document/School Documents/ENS MARRAKECH/Lessons/Modules/S3/Programmation_Avancees_et_DevOps/."} 1.021431513088E12
+# HELP executor_active_threads The approximate number of threads that are actively executing tasks
+# TYPE executor_active_threads gauge
+executor_active_threads{name="applicationTaskExecutor"} 0.0
+# HELP executor_completed_tasks_total The approximate total number of tasks that have completed execution
+# TYPE executor_completed_tasks_total counter
+executor_completed_tasks_total{name="applicationTaskExecutor"} 0.0
+# HELP executor_pool_core_threads The core number of threads for the pool
+# TYPE executor_pool_core_threads gauge
+executor_pool_core_threads{name="applicationTaskExecutor"} 8.0
+# HELP executor_pool_max_threads The maximum allowed number of threads in the pool
+# TYPE executor_pool_max_threads gauge
+executor_pool_max_threads{name="applicationTaskExecutor"} 2.147483647E9
+# HELP executor_pool_size_threads The current number of threads in the pool
+# TYPE executor_pool_size_threads gauge
+executor_pool_size_threads{name="applicationTaskExecutor"} 0.0
+# HELP executor_queue_remaining_tasks The number of additional elements that this queue can ideally accept without blocking
+# TYPE executor_queue_remaining_tasks gauge
+executor_queue_remaining_tasks{name="applicationTaskExecutor"} 2.147483647E9
+# HELP executor_queued_tasks The approximate number of tasks that are queued for execution
+# TYPE executor_queued_tasks gauge
+executor_queued_tasks{name="applicationTaskExecutor"} 0.0
+# HELP hikaricp_connections Total connections
+# TYPE hikaricp_connections gauge
+hikaricp_connections{pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_acquire_seconds Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds summary
+hikaricp_connections_acquire_seconds_count{pool="HikariPool-1"} 10850
+hikaricp_connections_acquire_seconds_sum{pool="HikariPool-1"} 3289.932010381
+# HELP hikaricp_connections_acquire_seconds_max Connection acquire time
+# TYPE hikaricp_connections_acquire_seconds_max gauge
+hikaricp_connections_acquire_seconds_max{pool="HikariPool-1"} 5.013404094
+# HELP hikaricp_connections_active Active connections
+# TYPE hikaricp_connections_active gauge
+hikaricp_connections_active{pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_creation_seconds Connection creation time
+# TYPE hikaricp_connections_creation_seconds summary
+hikaricp_connections_creation_seconds_count{pool="HikariPool-1"} 12
+hikaricp_connections_creation_seconds_sum{pool="HikariPool-1"} 0.553
+# HELP hikaricp_connections_creation_seconds_max Connection creation time
+# TYPE hikaricp_connections_creation_seconds_max gauge
+hikaricp_connections_creation_seconds_max{pool="HikariPool-1"} 0.104
+# HELP hikaricp_connections_idle Idle connections
+# TYPE hikaricp_connections_idle gauge
+hikaricp_connections_idle{pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_max Max connections
+# TYPE hikaricp_connections_max gauge
+hikaricp_connections_max{pool="HikariPool-1"} 16.0
+# HELP hikaricp_connections_min Min connections
+# TYPE hikaricp_connections_min gauge
+hikaricp_connections_min{pool="HikariPool-1"} 4.0
+# HELP hikaricp_connections_pending Pending threads
+# TYPE hikaricp_connections_pending gauge
+hikaricp_connections_pending{pool="HikariPool-1"} 0.0
+# HELP hikaricp_connections_timeout_total Connection timeout total count
+# TYPE hikaricp_connections_timeout_total counter
+hikaricp_connections_timeout_total{pool="HikariPool-1"} 3.0
+# HELP hikaricp_connections_usage_seconds Connection usage time
+# TYPE hikaricp_connections_usage_seconds summary
+hikaricp_connections_usage_seconds_count{pool="HikariPool-1"} 10847
+hikaricp_connections_usage_seconds_sum{pool="HikariPool-1"} 711.343
+# HELP hikaricp_connections_usage_seconds_max Connection usage time
+# TYPE hikaricp_connections_usage_seconds_max gauge
+hikaricp_connections_usage_seconds_max{pool="HikariPool-1"} 0.588
+# HELP http_server_requests_active_seconds  
+# TYPE http_server_requests_active_seconds histogram
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="120.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="137.438953471"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="160.345445716"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="183.251937961"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="206.158430206"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="229.064922451"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="251.971414696"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="274.877906944"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="366.503875925"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="458.129844906"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="549.755813887"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="641.381782868"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="733.007751849"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="824.63372083"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="916.259689811"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1007.885658792"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1099.511627776"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1466.015503701"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="1832.519379626"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2199.023255551"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2565.527131476"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="2932.031007401"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3298.534883326"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="3665.038759251"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4031.542635176"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="4398.046511104"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="5864.062014805"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="7200.0"} 0
+http_server_requests_active_seconds_bucket{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN",le="+Inf"} 0
+# HELP http_server_requests_active_seconds_gcount  
+# TYPE http_server_requests_active_seconds_gcount gauge
+http_server_requests_active_seconds_gcount{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0
+http_server_requests_active_seconds_gcount{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0
+http_server_requests_active_seconds_gcount{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0
+http_server_requests_active_seconds_gcount{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0
+# HELP http_server_requests_active_seconds_gsum  
+# TYPE http_server_requests_active_seconds_gsum gauge
+http_server_requests_active_seconds_gsum{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_gsum{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_gsum{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_gsum{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+# HELP http_server_requests_active_seconds_max  
+# TYPE http_server_requests_active_seconds_max gauge
+http_server_requests_active_seconds_max{exception="none",method="DELETE",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_max{exception="none",method="GET",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_max{exception="none",method="POST",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+http_server_requests_active_seconds_max{exception="none",method="PUT",outcome="SUCCESS",status="200",uri="UNKNOWN"} 0.0
+# HELP http_server_requests_seconds  
+# TYPE http_server_requests_seconds histogram
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.027962026"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.033554431"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.039146836"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.044739241"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.050331646"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.055924051"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.061516456"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.067108864"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.089478485"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.111848106"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.134217727"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.156587348"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.178956969"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.20132659"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.223696211"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.246065832"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.268435456"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.357913941"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.447392426"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.536870911"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.626349396"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.715827881"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.805306366"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.894784851"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="0.984263336"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="1.073741824"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="1.431655765"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="1.789569706"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="2.147483647"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="2.505397588"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="2.863311529"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="3.22122547"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="3.579139411"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="3.937053352"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="4.294967296"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="5.726623061"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="7.158278826"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="8.589934591"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="10.021590356"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="11.453246121"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="12.884901886"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="14.316557651"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="15.748213416"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="17.179869184"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="22.906492245"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="28.633115306"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="30.0"} 1
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}",le="+Inf"} 1
+http_server_requests_seconds_count{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}"} 1
+http_server_requests_seconds_sum{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}"} 5.056169866
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.001"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.027962026"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.033554431"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.039146836"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.044739241"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.050331646"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.055924051"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.061516456"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.067108864"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.089478485"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.111848106"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.134217727"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.156587348"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.178956969"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.20132659"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.223696211"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.246065832"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.268435456"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.357913941"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.447392426"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.536870911"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.626349396"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.715827881"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.805306366"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.894784851"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="0.984263336"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="1.073741824"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="1.431655765"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="1.789569706"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="2.147483647"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="2.505397588"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="2.863311529"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="3.22122547"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="3.579139411"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="3.937053352"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="4.294967296"} 0
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="5.726623061"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="7.158278826"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="8.589934591"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="10.021590356"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="11.453246121"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="12.884901886"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="14.316557651"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="15.748213416"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="17.179869184"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="22.906492245"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="28.633115306"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="30.0"} 2
+http_server_requests_seconds_bucket{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items",le="+Inf"} 2
+http_server_requests_seconds_count{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items"} 2
+http_server_requests_seconds_sum{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items"} 10.133181788
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.027962026"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.033554431"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.039146836"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.044739241"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.050331646"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.055924051"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.061516456"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.067108864"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.089478485"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.111848106"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.134217727"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.156587348"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.178956969"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.20132659"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.223696211"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.246065832"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.268435456"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.357913941"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.447392426"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.536870911"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.626349396"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.715827881"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.805306366"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.894784851"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="0.984263336"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="1.073741824"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="1.431655765"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="1.789569706"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="2.147483647"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="2.505397588"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="2.863311529"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="3.22122547"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="3.579139411"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="3.937053352"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="4.294967296"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="5.726623061"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="7.158278826"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="8.589934591"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="10.021590356"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="11.453246121"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="12.884901886"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="14.316557651"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="15.748213416"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="17.179869184"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="22.906492245"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="28.633115306"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="30.0"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}",le="+Inf"} 1
+http_server_requests_seconds_count{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}"} 1
+http_server_requests_seconds_sum{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}"} 0.02669057
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.027962026"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.033554431"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.039146836"} 8
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.044739241"} 11
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.050331646"} 17
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.055924051"} 19
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.061516456"} 22
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.067108864"} 28
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.089478485"} 50
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.111848106"} 71
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.134217727"} 87
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.156587348"} 97
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.178956969"} 102
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.20132659"} 105
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.223696211"} 106
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.246065832"} 109
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.268435456"} 113
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.357913941"} 132
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.447392426"} 142
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.536870911"} 165
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.626349396"} 185
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.715827881"} 202
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.805306366"} 217
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.894784851"} 222
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="0.984263336"} 224
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="1.073741824"} 235
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="1.431655765"} 269
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="1.789569706"} 287
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="2.147483647"} 287
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="2.505397588"} 294
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="2.863311529"} 300
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="3.22122547"} 308
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="3.579139411"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="3.937053352"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="4.294967296"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="5.726623061"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="7.158278826"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="8.589934591"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="10.021590356"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="11.453246121"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="12.884901886"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="14.316557651"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="15.748213416"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="17.179869184"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="22.906492245"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="28.633115306"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="30.0"} 309
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories",le="+Inf"} 309
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories"} 309
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories"} 213.999979927
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.022369621"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.027962026"} 2
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.033554431"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.039146836"} 7
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.044739241"} 12
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.050331646"} 19
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.055924051"} 30
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.061516456"} 37
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.067108864"} 51
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.089478485"} 105
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.111848106"} 145
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.134217727"} 176
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.156587348"} 196
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.178956969"} 213
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.20132659"} 220
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.223696211"} 226
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.246065832"} 233
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.268435456"} 240
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.357913941"} 280
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.447392426"} 325
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.536870911"} 374
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.626349396"} 433
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.715827881"} 478
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.805306366"} 514
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.894784851"} 526
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="0.984263336"} 540
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="1.073741824"} 564
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="1.431655765"} 650
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="1.789569706"} 695
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="2.147483647"} 698
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="2.505397588"} 707
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="2.863311529"} 719
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="3.22122547"} 739
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="3.579139411"} 739
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="3.937053352"} 742
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="4.294967296"} 747
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="5.726623061"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="7.158278826"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="8.589934591"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="10.021590356"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="11.453246121"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="12.884901886"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="14.316557651"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="15.748213416"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="17.179869184"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="22.906492245"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="28.633115306"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="30.0"} 751
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}",le="+Inf"} 751
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}"} 751
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}"} 566.51395613
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.027962026"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.033554431"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.039146836"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.044739241"} 2
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.050331646"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.055924051"} 7
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.061516456"} 11
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.067108864"} 17
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.089478485"} 65
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.111848106"} 140
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.134217727"} 233
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.156587348"} 323
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.178956969"} 394
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.20132659"} 460
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.223696211"} 498
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.246065832"} 528
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.268435456"} 553
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.357913941"} 652
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.447392426"} 758
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.536870911"} 868
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.626349396"} 1012
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.715827881"} 1163
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.805306366"} 1252
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.894784851"} 1297
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="0.984263336"} 1333
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="1.073741824"} 1361
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="1.431655765"} 1543
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="1.789569706"} 1681
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="2.147483647"} 1698
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="2.505397588"} 1713
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="2.863311529"} 1749
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="3.22122547"} 1813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="3.579139411"} 1816
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="3.937053352"} 1820
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="4.294967296"} 1828
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="5.726623061"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="7.158278826"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="8.589934591"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="10.021590356"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="11.453246121"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="12.884901886"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="14.316557651"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="15.748213416"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="17.179869184"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="22.906492245"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="28.633115306"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="30.0"} 1834
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items",le="+Inf"} 1834
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items"} 1834
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items"} 1448.174299489
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.011184809"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.01258291"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.013981011"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.015379112"} 11
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.016777216"} 20
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.022369621"} 72
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.027962026"} 134
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.033554431"} 247
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.039146836"} 371
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.044739241"} 505
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.050331646"} 657
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.055924051"} 812
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.061516456"} 990
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.067108864"} 1151
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.089478485"} 1722
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.111848106"} 2215
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.134217727"} 2586
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.156587348"} 2824
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.178956969"} 3070
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.20132659"} 3277
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.223696211"} 3493
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.246065832"} 3722
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.268435456"} 3905
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.357913941"} 4464
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.447392426"} 4794
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.536870911"} 5073
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.626349396"} 5264
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.715827881"} 5399
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.805306366"} 5495
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.894784851"} 5537
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="0.984263336"} 5569
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="1.073741824"} 5601
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="1.431655765"} 5713
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="1.789569706"} 5762
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="2.147483647"} 5766
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="2.505397588"} 5767
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="2.863311529"} 5784
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="3.22122547"} 5808
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="3.579139411"} 5809
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="3.937053352"} 5810
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="4.294967296"} 5812
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="5.726623061"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="7.158278826"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="8.589934591"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="10.021590356"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="11.453246121"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="12.884901886"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="14.316557651"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="15.748213416"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="17.179869184"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="22.906492245"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="28.633115306"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="30.0"} 5813
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}",le="+Inf"} 5813
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}"} 5813
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}"} 1630.212111314
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003495251"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003844776"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.004194304"} 3
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.005592405"} 9
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.006990506"} 42
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.008388607"} 81
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.009786708"} 114
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.011184809"} 166
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.01258291"} 221
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.013981011"} 288
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.015379112"} 361
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.016777216"} 412
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.022369621"} 606
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.027962026"} 742
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.033554431"} 854
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.039146836"} 916
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.044739241"} 962
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.050331646"} 991
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.055924051"} 1020
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.061516456"} 1042
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.067108864"} 1064
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.089478485"} 1201
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.111848106"} 1276
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.134217727"} 1338
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.156587348"} 1406
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.178956969"} 1472
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.20132659"} 1542
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.223696211"} 1628
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.246065832"} 1692
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.268435456"} 1763
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.357913941"} 1898
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.447392426"} 1977
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.536870911"} 2045
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.626349396"} 2078
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.715827881"} 2106
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.805306366"} 2121
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.894784851"} 2127
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.984263336"} 2132
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.073741824"} 2134
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.431655765"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.789569706"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.147483647"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.505397588"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.863311529"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.22122547"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.579139411"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.937053352"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="4.294967296"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="5.726623061"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="7.158278826"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="8.589934591"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="10.021590356"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="11.453246121"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="12.884901886"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="14.316557651"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="15.748213416"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="17.179869184"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="22.906492245"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="28.633115306"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="30.0"} 2135
+http_server_requests_seconds_bucket{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}",le="+Inf"} 2135
+http_server_requests_seconds_count{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}"} 2135
+http_server_requests_seconds_sum{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}"} 306.548905002
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.027962026"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.033554431"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.039146836"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.044739241"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.050331646"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.055924051"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.061516456"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.067108864"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.089478485"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.111848106"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.134217727"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.156587348"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.178956969"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.20132659"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.223696211"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.246065832"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.268435456"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.357913941"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.447392426"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.536870911"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.626349396"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.715827881"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.805306366"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.894784851"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="0.984263336"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="1.073741824"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="1.431655765"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="1.789569706"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="2.147483647"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="2.505397588"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="2.863311529"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="3.22122547"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="3.579139411"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="3.937053352"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="4.294967296"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="5.726623061"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="7.158278826"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="8.589934591"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="10.021590356"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="11.453246121"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="12.884901886"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="14.316557651"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="15.748213416"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="17.179869184"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="22.906492245"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="28.633115306"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="30.0"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items",le="+Inf"} 1
+http_server_requests_seconds_count{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items"} 1
+http_server_requests_seconds_sum{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items"} 0.101138762
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001048576"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001398101"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.001747626"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002097151"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002446676"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.002796201"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003145726"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003495251"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.003844776"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.004194304"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.005592405"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.006990506"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.008388607"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.009786708"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.011184809"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.01258291"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.013981011"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.015379112"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.016777216"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.022369621"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.027962026"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.033554431"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.039146836"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.044739241"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.050331646"} 0
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.055924051"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.061516456"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.067108864"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.089478485"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.111848106"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.134217727"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.156587348"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.178956969"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.20132659"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.223696211"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.246065832"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.268435456"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.357913941"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.447392426"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.536870911"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.626349396"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.715827881"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.805306366"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.894784851"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="0.984263336"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.073741824"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.431655765"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="1.789569706"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.147483647"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.505397588"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="2.863311529"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.22122547"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.579139411"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="3.937053352"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="4.294967296"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="5.726623061"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="7.158278826"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="8.589934591"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="10.021590356"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="11.453246121"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="12.884901886"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="14.316557651"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="15.748213416"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="17.179869184"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="22.906492245"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="28.633115306"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="30.0"} 1
+http_server_requests_seconds_bucket{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}",le="+Inf"} 1
+http_server_requests_seconds_count{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}"} 1
+http_server_requests_seconds_sum{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}"} 0.055779335
+# HELP http_server_requests_seconds_max  
+# TYPE http_server_requests_seconds_max gauge
+http_server_requests_seconds_max{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/categories/{id}/{property}"} 5.056169866
+http_server_requests_seconds_max{error="CannotCreateTransactionException",exception="CannotCreateTransactionException",method="GET",outcome="SERVER_ERROR",status="500",uri="/items"} 5.111333653
+http_server_requests_seconds_max{error="none",exception="none",method="DELETE",outcome="SUCCESS",status="204",uri="/items/{id}"} 0.02669057
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories"} 3.43956855
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/categories/{id}/{property}"} 4.508334794
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items"} 4.736529217
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/search/{search}"} 4.503232401
+http_server_requests_seconds_max{error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/items/{id}"} 1.430088425
+http_server_requests_seconds_max{error="none",exception="none",method="POST",outcome="SUCCESS",status="201",uri="/items"} 0.101138762
+http_server_requests_seconds_max{error="none",exception="none",method="PUT",outcome="SUCCESS",status="200",uri="/items/{id}"} 0.055779335
+# HELP jdbc_connections_active Current number of active connections that have been allocated from the data source.
+# TYPE jdbc_connections_active gauge
+jdbc_connections_active{name="dataSource"} 0.0
+# HELP jdbc_connections_idle Number of established but idle connections.
+# TYPE jdbc_connections_idle gauge
+jdbc_connections_idle{name="dataSource"} 16.0
+# HELP jdbc_connections_max Maximum number of active connections that can be allocated at the same time.
+# TYPE jdbc_connections_max gauge
+jdbc_connections_max{name="dataSource"} 16.0
+# HELP jdbc_connections_min Minimum number of idle connections in the pool.
+# TYPE jdbc_connections_min gauge
+jdbc_connections_min{name="dataSource"} 4.0
+# HELP jvm_info JVM version info
+# TYPE jvm_info gauge
+jvm_info{runtime="OpenJDK Runtime Environment",vendor="Microsoft",version="21.0.12.1+1-LTS"} 1
+# HELP jvm_buffer_count_buffers An estimate of the number of buffers in the pool
+# TYPE jvm_buffer_count_buffers gauge
+jvm_buffer_count_buffers{id="direct"} 211.0
+jvm_buffer_count_buffers{id="mapped"} 0.0
+jvm_buffer_count_buffers{id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_buffer_memory_used_bytes An estimate of the memory that the Java virtual machine is using for this buffer pool
+# TYPE jvm_buffer_memory_used_bytes gauge
+jvm_buffer_memory_used_bytes{id="direct"} 1730560.0
+jvm_buffer_memory_used_bytes{id="mapped"} 0.0
+jvm_buffer_memory_used_bytes{id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_buffer_total_capacity_bytes An estimate of the total capacity of the buffers in this pool
+# TYPE jvm_buffer_total_capacity_bytes gauge
+jvm_buffer_total_capacity_bytes{id="direct"} 1730560.0
+jvm_buffer_total_capacity_bytes{id="mapped"} 0.0
+jvm_buffer_total_capacity_bytes{id="mapped - 'non-volatile memory'"} 0.0
+# HELP jvm_classes_loaded_classes The number of classes that are currently loaded in the Java virtual machine
+# TYPE jvm_classes_loaded_classes gauge
+jvm_classes_loaded_classes 16746.0
+# HELP jvm_classes_unloaded_classes_total The total number of classes unloaded since the Java virtual machine has started execution
+# TYPE jvm_classes_unloaded_classes_total counter
+jvm_classes_unloaded_classes_total 0.0
+# HELP jvm_compilation_time_ms_total The approximate accumulated elapsed time spent in compilation
+# TYPE jvm_compilation_time_ms_total counter
+jvm_compilation_time_ms_total{compiler="HotSpot 64-Bit Tiered Compilers"} 160278.0
+# HELP jvm_gc_concurrent_phase_time_seconds Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds summary
+jvm_gc_concurrent_phase_time_seconds_count{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 6
+jvm_gc_concurrent_phase_time_seconds_sum{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 0.179
+# HELP jvm_gc_concurrent_phase_time_seconds_max Time spent in concurrent phase
+# TYPE jvm_gc_concurrent_phase_time_seconds_max gauge
+jvm_gc_concurrent_phase_time_seconds_max{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 0.091
+# HELP jvm_gc_live_data_size_bytes Size of long-lived heap memory pool after reclamation
+# TYPE jvm_gc_live_data_size_bytes gauge
+jvm_gc_live_data_size_bytes 5.7941312E7
+# HELP jvm_gc_max_data_size_bytes Max size of long-lived heap memory pool
+# TYPE jvm_gc_max_data_size_bytes gauge
+jvm_gc_max_data_size_bytes 1.073741824E9
+# HELP jvm_gc_memory_allocated_bytes_total Incremented for an increase in the size of the (young) heap memory pool after one GC to before the next
+# TYPE jvm_gc_memory_allocated_bytes_total counter
+jvm_gc_memory_allocated_bytes_total 2.0259536856E10
+# HELP jvm_gc_memory_promoted_bytes_total Count of positive increases in the size of the old generation memory pool before GC to after GC
+# TYPE jvm_gc_memory_promoted_bytes_total counter
+jvm_gc_memory_promoted_bytes_total 5.4983112E7
+# HELP jvm_gc_overhead An approximation of the percent of CPU time used by GC activities over the last lookback period or since monitoring began, whichever is shorter, in the range [0..1]
+# TYPE jvm_gc_overhead gauge
+jvm_gc_overhead 0.026908915322858544
+# HELP jvm_gc_pause_seconds Time spent in GC pause
+# TYPE jvm_gc_pause_seconds summary
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 1
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 0.007
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 91
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 2.334
+# HELP jvm_gc_pause_seconds_max Time spent in GC pause
+# TYPE jvm_gc_pause_seconds_max gauge
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 0.007
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 0.092
+# HELP jvm_memory_committed_bytes The amount of memory in bytes that is committed for the Java virtual machine to use
+# TYPE jvm_memory_committed_bytes gauge
+jvm_memory_committed_bytes{area="heap",id="G1 Eden Space"} 3.0408704E8
+jvm_memory_committed_bytes{area="heap",id="G1 Old Gen"} 1.81403648E8
+jvm_memory_committed_bytes{area="heap",id="G1 Survivor Space"} 3145728.0
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 2555904.0
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.1927552E7
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 3.5454976E7
+jvm_memory_committed_bytes{area="nonheap",id="Compressed Class Space"} 1.1862016E7
+jvm_memory_committed_bytes{area="nonheap",id="Metaspace"} 8.8604672E7
+# HELP jvm_memory_max_bytes The maximum amount of memory in bytes that can be used for memory management
+# TYPE jvm_memory_max_bytes gauge
+jvm_memory_max_bytes{area="heap",id="G1 Eden Space"} -1.0
+jvm_memory_max_bytes{area="heap",id="G1 Old Gen"} 1.073741824E9
+jvm_memory_max_bytes{area="heap",id="G1 Survivor Space"} -1.0
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 5836800.0
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.22912768E8
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 1.22908672E8
+jvm_memory_max_bytes{area="nonheap",id="Compressed Class Space"} 1.073741824E9
+jvm_memory_max_bytes{area="nonheap",id="Metaspace"} -1.0
+# HELP jvm_memory_usage_after_gc The percentage of long-lived heap pool used after the last GC event, in the range [0..1]
+# TYPE jvm_memory_usage_after_gc gauge
+jvm_memory_usage_after_gc{area="heap",pool="long-lived"} 0.06204996258020401
+# HELP jvm_memory_used_bytes The amount of used memory
+# TYPE jvm_memory_used_bytes gauge
+jvm_memory_used_bytes{area="heap",id="G1 Eden Space"} 1.4680064E8
+jvm_memory_used_bytes{area="heap",id="G1 Old Gen"} 6.662564E7
+jvm_memory_used_bytes{area="heap",id="G1 Survivor Space"} 3122624.0
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 1959040.0
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.1903616E7
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 2.9590272E7
+jvm_memory_used_bytes{area="nonheap",id="Compressed Class Space"} 1.1348552E7
+jvm_memory_used_bytes{area="nonheap",id="Metaspace"} 8.7584272E7
+# HELP jvm_threads_daemon_threads The current number of live daemon threads
+# TYPE jvm_threads_daemon_threads gauge
+jvm_threads_daemon_threads 223.0
+# HELP jvm_threads_live_threads The current number of live threads including both daemon and non-daemon threads
+# TYPE jvm_threads_live_threads gauge
+jvm_threads_live_threads 230.0
+# HELP jvm_threads_peak_threads The peak live thread count since the Java virtual machine started or peak was reset
+# TYPE jvm_threads_peak_threads gauge
+jvm_threads_peak_threads 230.0
+# HELP jvm_threads_started_threads_total The total number of application threads started in the JVM
+# TYPE jvm_threads_started_threads_total counter
+jvm_threads_started_threads_total 237.0
+# HELP jvm_threads_states_threads The current number of threads
+# TYPE jvm_threads_states_threads gauge
+jvm_threads_states_threads{state="blocked"} 0.0
+jvm_threads_states_threads{state="new"} 0.0
+jvm_threads_states_threads{state="runnable"} 9.0
+jvm_threads_states_threads{state="terminated"} 0.0
+jvm_threads_states_threads{state="timed-waiting"} 209.0
+jvm_threads_states_threads{state="waiting"} 12.0
+# HELP logback_events_total Number of log events that were enabled by the effective log level
+# TYPE logback_events_total counter
+logback_events_total{level="debug"} 0.0
+logback_events_total{level="error"} 6.0
+logback_events_total{level="info"} 15.0
+logback_events_total{level="trace"} 0.0
+logback_events_total{level="warn"} 3.0
+# HELP process_cpu_time_ns_total The "cpu time" used by the Java Virtual Machine process
+# TYPE process_cpu_time_ns_total counter
+process_cpu_time_ns_total 1.9741E11
+# HELP process_cpu_usage The "recent cpu usage" for the Java Virtual Machine process
+# TYPE process_cpu_usage gauge
+process_cpu_usage 0.3664671985815603
+# HELP process_files_max_files The maximum file descriptor count
+# TYPE process_files_max_files gauge
+process_files_max_files 524288.0
+# HELP process_files_open_files The open file descriptor count
+# TYPE process_files_open_files gauge
+process_files_open_files 33.0
+# HELP process_start_time_seconds Start time of the process since unix epoch.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.797956215526E9
+# HELP process_uptime_seconds The uptime of the Java virtual machine
+# TYPE process_uptime_seconds gauge
+process_uptime_seconds 106.915
+# HELP spring_data_repository_invocations_seconds Duration of repository invocations
+# TYPE spring_data_repository_invocations_seconds summary
+spring_data_repository_invocations_seconds_count{exception="None",method="deleteById",repository="ItemRepository",state="SUCCESS"} 1
+spring_data_repository_invocations_seconds_sum{exception="None",method="deleteById",repository="ItemRepository",state="SUCCESS"} 0.003397917
+spring_data_repository_invocations_seconds_count{exception="None",method="findAll",repository="CategoryRepository",state="SUCCESS"} 309
+spring_data_repository_invocations_seconds_sum{exception="None",method="findAll",repository="CategoryRepository",state="SUCCESS"} 8.476257908
+spring_data_repository_invocations_seconds_count{exception="None",method="findAll",repository="ItemRepository",state="SUCCESS"} 1834
+spring_data_repository_invocations_seconds_sum{exception="None",method="findAll",repository="ItemRepository",state="SUCCESS"} 134.774827271
+spring_data_repository_invocations_seconds_count{exception="None",method="findByCategoryId",repository="ItemRepository",state="SUCCESS"} 5813
+spring_data_repository_invocations_seconds_sum{exception="None",method="findByCategoryId",repository="ItemRepository",state="SUCCESS"} 1328.335892278
+spring_data_repository_invocations_seconds_count{exception="None",method="findById",repository="CategoryRepository",state="SUCCESS"} 753
+spring_data_repository_invocations_seconds_sum{exception="None",method="findById",repository="CategoryRepository",state="SUCCESS"} 7.170760136
+spring_data_repository_invocations_seconds_count{exception="None",method="findById",repository="ItemRepository",state="SUCCESS"} 2137
+spring_data_repository_invocations_seconds_sum{exception="None",method="findById",repository="ItemRepository",state="SUCCESS"} 14.999823984
+spring_data_repository_invocations_seconds_count{exception="None",method="save",repository="ItemRepository",state="SUCCESS"} 2
+spring_data_repository_invocations_seconds_sum{exception="None",method="save",repository="ItemRepository",state="SUCCESS"} 0.033483511
+# HELP spring_data_repository_invocations_seconds_max Duration of repository invocations
+# TYPE spring_data_repository_invocations_seconds_max gauge
+spring_data_repository_invocations_seconds_max{exception="None",method="deleteById",repository="ItemRepository",state="SUCCESS"} 0.003397917
+spring_data_repository_invocations_seconds_max{exception="None",method="findAll",repository="CategoryRepository",state="SUCCESS"} 0.170712857
+spring_data_repository_invocations_seconds_max{exception="None",method="findAll",repository="ItemRepository",state="SUCCESS"} 0.267958247
+spring_data_repository_invocations_seconds_max{exception="None",method="findByCategoryId",repository="ItemRepository",state="SUCCESS"} 4.443965378
+spring_data_repository_invocations_seconds_max{exception="None",method="findById",repository="CategoryRepository",state="SUCCESS"} 0.147543002
+spring_data_repository_invocations_seconds_max{exception="None",method="findById",repository="ItemRepository",state="SUCCESS"} 0.106836746
+spring_data_repository_invocations_seconds_max{exception="None",method="save",repository="ItemRepository",state="SUCCESS"} 0.031450857
+# HELP system_cpu_count The number of processors available to the Java virtual machine
+# TYPE system_cpu_count gauge
+system_cpu_count 4.0
+# HELP system_cpu_usage The "recent cpu usage" of the system the application is running in
+# TYPE system_cpu_usage gauge
+system_cpu_usage 0.9926869806094183
+# HELP system_load_average_1m The sum of the number of runnable entities queued to available processors and the number of runnable entities running on the available processors averaged over a period of time
+# TYPE system_load_average_1m gauge
+system_load_average_1m 39.8857421875
+# HELP tomcat_sessions_active_current_sessions  
+# TYPE tomcat_sessions_active_current_sessions gauge
+tomcat_sessions_active_current_sessions 0.0
+# HELP tomcat_sessions_active_max_sessions  
+# TYPE tomcat_sessions_active_max_sessions gauge
+tomcat_sessions_active_max_sessions 0.0
+# HELP tomcat_sessions_alive_max_seconds  
+# TYPE tomcat_sessions_alive_max_seconds gauge
+tomcat_sessions_alive_max_seconds 0.0
+# HELP tomcat_sessions_created_sessions_total  
+# TYPE tomcat_sessions_created_sessions_total counter
+tomcat_sessions_created_sessions_total 0.0
+# HELP tomcat_sessions_expired_sessions_total  
+# TYPE tomcat_sessions_expired_sessions_total counter
+tomcat_sessions_expired_sessions_total 0.0
+# HELP tomcat_sessions_rejected_sessions_total  
+# TYPE tomcat_sessions_rejected_sessions_total counter
+tomcat_sessions_rejected_sessions_total 0.0
